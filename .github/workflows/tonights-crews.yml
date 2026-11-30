@@ -6,9 +6,11 @@ name: Update tonight's crews
 # WHAT THIS COMMITS -- read before enabling. This is the first automation in the
 # repo that writes to it, so the blast radius is deliberately tiny:
 #
-#   * It commits EXACTLY ONE PATH: data/tonights-crews.json. The commit step
-#     stages that file by name (`git add data/tonights-crews.json`) and nothing
-#     else, so no other change can ride along.
+#   * It commits ONLY THESE PATHS, staged by name: data/tonights-crews.json,
+#     data/crews-archive/ (one copy per game day), and the three files
+#     scripts/refresh_tonight_section.py touches -- index.html (only its
+#     crews <section>), sitemap.xml and data/sitemap-hashes.json (only the
+#     root URL's entry). No other change can ride along.
 #   * If the file's content matches what is already committed (ignoring the
 #     generated_at timestamp, which changes on every run), it makes NO COMMIT
 #     AT ALL and pushes nothing. A dark night in-season, or a re-run of the
@@ -51,7 +53,7 @@ on:
         default: true
 
 permissions:
-  contents: write   # to commit data/tonights-crews.json
+  contents: write   # to commit the crews JSON, archive and home page block
   pages: write      # to request a Pages build after the commit
 
 concurrency:
@@ -120,19 +122,29 @@ jobs:
               print("Fresh fetch differs from committed file; it will be committed.")
           PY
 
+      - name: Re-render the home page's crews block and archive the day
+        # The JSON alone only reaches visitors whose browser runs app.js. This
+        # re-renders the server copy of the one <section> in index.html (same
+        # renderer as the full build), moves the root URL's sitemap <lastmod>
+        # only if index.html really changed, and keeps a per-day copy in
+        # data/crews-archive/. Stdlib only, no network.
+        run: python3 scripts/refresh_tonight_section.py
+
       - name: Show what changed
         id: diff
+        env:
+          PATHS: data/tonights-crews.json data/crews-archive index.html sitemap.xml data/sitemap-hashes.json
         run: |
           # `git status --porcelain`, not `git diff`: on the first ever run the
           # file is UNTRACKED, and git diff reports no change for an untracked
           # path -- which would silently skip the first commit forever.
-          if [ -z "$(git status --porcelain -- data/tonights-crews.json)" ]; then
+          if [ -z "$(git status --porcelain -- $PATHS)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No change to data/tonights-crews.json -- nothing to commit."
+            echo "No change to $PATHS -- nothing to commit."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
             echo "Change to be committed:"
-            git status --porcelain -- data/tonights-crews.json
+            git status --porcelain -- $PATHS
             git --no-pager diff -- data/tonights-crews.json | head -80
           fi
 
@@ -141,8 +153,8 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Stage this one path only -- never `git add -A`.
-          git add data/tonights-crews.json
+          # Stage these named paths only -- never `git add -A`.
+          git add data/tonights-crews.json data/crews-archive index.html sitemap.xml data/sitemap-hashes.json
           GAME_DATE=$(python3 -c 'import json;print(json.load(open("data/tonights-crews.json"))["date"])')
           git commit -m "Update tonight's officiating crews ($GAME_DATE)"
           # Rebase onto whatever landed while the job ran, then push.
