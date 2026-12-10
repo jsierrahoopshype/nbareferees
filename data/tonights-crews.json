@@ -1,83 +1,10 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-09T00:36:35Z",
-  "source": "https://official.nba.com/wp-json/api/v1/get-game-officials?date=2026-12-08",
-  "game_count": 2,
-  "games": [
-    {
-      "away": "BOS",
-      "home": "ATL",
-      "tipoff_et": "",
-      "crew": [
-        {
-          "name": "Ben Taylor",
-          "slug": "ben-taylor",
-          "official_code": "202049"
-        },
-        {
-          "name": "Mitchell Ervin",
-          "slug": "mitchell-ervin",
-          "official_code": "203591"
-        },
-        {
-          "name": "Marat Kogut",
-          "slug": "marat-kogut",
-          "official_code": "201245"
-        }
-      ],
-      "game_id": "0022601229",
-      "game_code": "20261208/BOSATL"
-    },
-    {
-      "away": "SAS",
-      "home": "MEM",
-      "tipoff_et": "",
-      "crew": [
-        {
-          "name": "Tony Brothers",
-          "slug": "tony-brothers",
-          "official_code": "1146"
-        },
-        {
-          "name": "JB DeRosa",
-          "slug": "jb-derosa",
-          "official_code": "1155"
-        },
-        {
-          "name": "Natalie Sago",
-          "slug": "natalie-sago",
-          "official_code": "1627541"
-        }
-      ],
-      "game_id": "0022601230",
-      "game_code": "20261208/SASMEM"
-    }
-  ],
-  "official_code_index": {
-    "202049": {
-      "name": "Ben Taylor",
-      "slug": "ben-taylor"
-    },
-    "203591": {
-      "name": "Mitchell Ervin",
-      "slug": "mitchell-ervin"
-    },
-    "201245": {
-      "name": "Marat Kogut",
-      "slug": "marat-kogut"
-    },
-    "1146": {
-      "name": "Tony Brothers",
-      "slug": "tony-brothers"
-    },
-    "1155": {
-      "name": "JB DeRosa",
-      "slug": "jb-derosa"
-    },
-    "1627541": {
-      "name": "Natalie Sago",
-      "slug": "natalie-sago"
-    }
-  },
-  "unmatched": []
+  "date": "2026-12-09",
+  "generated_at": "2026-12-10T04:59:08Z",
+  "source": "https://official.nba.com/wp-json/api/v1/get-game-officials?date=2026-12-09",
+  "game_count": 0,
+  "games": [],
+  "official_code_index": {},
+  "unmatched": [],
+  "note": "No games on this date (off-season or a dark night). app.js keeps the server-rendered fallback."
 }
