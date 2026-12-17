@@ -10,17 +10,17 @@
       "espn"
     ],
     "first_season": "2024-25",
-    "last_season": "2025-26",
-    "games_total": 4,
-    "games_rs": 4,
+    "last_season": "2026-27",
+    "games_total": 7,
+    "games_rs": 7,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 4,
-    "seasons_active": 2,
-    "quality_per_season": 2.0,
+    "quality_total": 7,
+    "seasons_active": 3,
+    "quality_per_season": 2.33,
     "per_season": {
       "2024-25": {
         "rs": 2,
@@ -33,19 +33,25 @@
         "po": 0,
         "pi": 0,
         "total": 2
+      },
+      "2026-27": {
+        "rs": 3,
+        "po": 0,
+        "pi": 0,
+        "total": 3
       }
     }
   },
   "team_records": [
     {
       "team_abbr": "LAC",
-      "games": 2,
+      "games": 3,
       "wins": 1,
-      "losses": 1,
-      "win_pct": 0.5,
-      "home_games": 1,
+      "losses": 2,
+      "win_pct": 0.33,
+      "home_games": 2,
       "home_wins": 0,
-      "avg_margin_for_team": -4.0
+      "avg_margin_for_team": -11.0
     },
     {
       "team_abbr": "DEN",
@@ -106,41 +112,91 @@
       "home_games": 0,
       "home_wins": 0,
       "avg_margin_for_team": -11.0
+    },
+    {
+      "team_abbr": "MEM",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": -4.0
+    },
+    {
+      "team_abbr": "IND",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 4.0
+    },
+    {
+      "team_abbr": "UTA",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 25.0
+    },
+    {
+      "team_abbr": "MIN",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 1,
+      "home_wins": 1,
+      "avg_margin_for_team": 26.0
+    },
+    {
+      "team_abbr": "BKN",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": -26.0
     }
   ],
   "whistle_profile": {
     "rs": {
-      "n": 4,
-      "n_boxscore": 4,
-      "avg_total_points": 221.0,
-      "avg_total_fta": 44.0,
-      "avg_total_pf": 41.75,
-      "home_win_pct": 0.5,
-      "avg_abs_margin": 11.5,
+      "n": 7,
+      "n_boxscore": 7,
+      "avg_total_points": 227.29,
+      "avg_total_fta": 43.14,
+      "avg_total_pf": 41.14,
+      "home_win_pct": 0.43,
+      "avg_abs_margin": 14.43,
       "ot_games": 0,
       "ot_rate": 0.0,
       "expected": {
-        "avg_total_points": 228.58,
-        "avg_total_fta": 45.12,
-        "avg_total_pf": 38.43,
-        "avg_abs_margin": 12.96,
-        "home_win_pct": 0.55,
+        "avg_total_points": 227.19,
+        "avg_total_fta": 46.36,
+        "avg_total_pf": 40.28,
+        "avg_abs_margin": 12.75,
+        "home_win_pct": 0.53,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": -7.58,
-        "avg_total_fta": -1.12,
-        "avg_total_pf": 3.32,
-        "avg_abs_margin": -1.46,
-        "home_win_pct": -0.05,
+        "avg_total_points": 0.1,
+        "avg_total_fta": -3.22,
+        "avg_total_pf": 0.86,
+        "avg_abs_margin": 1.68,
+        "home_win_pct": -0.1,
         "ot_rate": -0.04
       },
-      "avg_total_points_qualifying": 127,
-      "avg_total_fta_qualifying": 127,
-      "avg_total_pf_qualifying": 127,
-      "avg_abs_margin_qualifying": 127,
-      "home_win_pct_qualifying": 127,
-      "ot_rate_qualifying": 127,
+      "avg_total_points_qualifying": 128,
+      "avg_total_fta_qualifying": 128,
+      "avg_total_pf_qualifying": 128,
+      "avg_abs_margin_qualifying": 128,
+      "home_win_pct_qualifying": 128,
+      "ot_rate_qualifying": 128,
       "avg_total_points_pctile": null,
       "avg_total_points_rank": null,
       "avg_total_fta_pctile": null,
@@ -201,6 +257,46 @@
     }
   },
   "season_splits": [
+    {
+      "season": "2026-27",
+      "games_rs": 3,
+      "games_po": 0,
+      "games_pi": 0,
+      "stats": {
+        "rs": {
+          "avg_total_points": {
+            "value": 235.67,
+            "league": 225.34,
+            "diff": 10.33
+          },
+          "avg_total_fta": {
+            "value": 42.0,
+            "league": 48.01,
+            "diff": -6.01
+          },
+          "avg_total_pf": {
+            "value": 40.33,
+            "league": 42.74,
+            "diff": -2.41
+          },
+          "avg_abs_margin": {
+            "value": 18.33,
+            "league": 12.46,
+            "diff": 5.87
+          },
+          "home_win_pct": {
+            "value": 0.33,
+            "league": 0.51,
+            "diff": -0.18
+          },
+          "ot_rate": {
+            "value": 0.0,
+            "league": 0.04,
+            "diff": -0.04
+          }
+        }
+      }
+    },
     {
       "season": "2025-26",
       "games_rs": 2,
@@ -302,6 +398,15 @@
       "player_slug": "nikola-jokic"
     },
     {
+      "player_name": "Brice Sensabaugh",
+      "pts": 40,
+      "team_abbr": "UTA",
+      "opp_abbr": "LAC",
+      "game_date": "2026-11-17",
+      "game_id": "401910006",
+      "player_slug": "brice-sensabaugh"
+    },
+    {
       "player_name": "Norman Powell",
       "pts": 37,
       "team_abbr": "LAC",
@@ -311,6 +416,15 @@
       "player_slug": "norman-powell"
     },
     {
+      "player_name": "Jaden McDaniels",
+      "pts": 34,
+      "team_abbr": "MIN",
+      "opp_abbr": "BKN",
+      "game_date": "2026-11-23",
+      "game_id": "401910040",
+      "player_slug": "jaden-mcdaniels"
+    },
+    {
       "player_name": "Karl-Anthony Towns",
       "pts": 33,
       "team_abbr": "NYK",
@@ -318,6 +432,24 @@
       "game_date": "2025-11-03",
       "game_id": "401810014",
       "player_slug": "karl-anthony-towns"
+    },
+    {
+      "player_name": "Keyonte George",
+      "pts": 30,
+      "team_abbr": "UTA",
+      "opp_abbr": "LAC",
+      "game_date": "2026-11-17",
+      "game_id": "401910006",
+      "player_slug": "keyonte-george"
+    },
+    {
+      "player_name": "Julius Randle",
+      "pts": 29,
+      "team_abbr": "BKN",
+      "opp_abbr": "MIN",
+      "game_date": "2026-11-23",
+      "game_id": "401910040",
+      "player_slug": "julius-randle"
     },
     {
       "player_name": "Tyrese Maxey",
@@ -392,6 +524,42 @@
       "player_slug": "evan-mobley"
     },
     {
+      "player_name": "Cedric Coward",
+      "pts": 23,
+      "team_abbr": "MEM",
+      "opp_abbr": "IND",
+      "game_date": "2026-11-04",
+      "game_id": "401909927",
+      "player_slug": "cedric-coward"
+    },
+    {
+      "player_name": "Ty Jerome",
+      "pts": 23,
+      "team_abbr": "MEM",
+      "opp_abbr": "IND",
+      "game_date": "2026-11-04",
+      "game_id": "401909927",
+      "player_slug": "ty-jerome"
+    },
+    {
+      "player_name": "Brook Lopez",
+      "pts": 23,
+      "team_abbr": "LAC",
+      "opp_abbr": "UTA",
+      "game_date": "2026-11-17",
+      "game_id": "401910006",
+      "player_slug": "brook-lopez"
+    },
+    {
+      "player_name": "Ayo Dosunmu",
+      "pts": 23,
+      "team_abbr": "MIN",
+      "opp_abbr": "BKN",
+      "game_date": "2026-11-23",
+      "game_id": "401910040",
+      "player_slug": "ayo-dosunmu"
+    },
+    {
       "player_name": "Jamal Murray",
       "pts": 22,
       "team_abbr": "DEN",
@@ -401,112 +569,40 @@
       "player_slug": "jamal-murray"
     },
     {
-      "player_name": "Alex Sarr",
-      "pts": 19,
-      "team_abbr": "WAS",
-      "opp_abbr": "NYK",
-      "game_date": "2025-11-03",
-      "game_id": "401810014",
-      "player_slug": "alex-sarr"
+      "player_name": "Andrew Nembhard",
+      "pts": 22,
+      "team_abbr": "IND",
+      "opp_abbr": "MEM",
+      "game_date": "2026-11-04",
+      "game_id": "401909927",
+      "player_slug": "andrew-nembhard"
     },
     {
-      "player_name": "Kelly Oubre Jr.",
-      "pts": 19,
-      "team_abbr": "PHI",
-      "opp_abbr": "CLE",
-      "game_date": "2025-11-05",
-      "game_id": "401810026",
-      "player_slug": "kelly-oubre-jr"
+      "player_name": "Pascal Siakam",
+      "pts": 20,
+      "team_abbr": "IND",
+      "opp_abbr": "MEM",
+      "game_date": "2026-11-04",
+      "game_id": "401909927",
+      "player_slug": "pascal-siakam"
     },
     {
-      "player_name": "Luguentz Dort",
-      "pts": 16,
-      "team_abbr": "OKC",
-      "opp_abbr": "LAC",
-      "game_date": "2024-11-02",
-      "game_id": "401704716",
-      "player_slug": "luguentz-dort"
+      "player_name": "Rui Hachimura",
+      "pts": 20,
+      "team_abbr": "LAC",
+      "opp_abbr": "UTA",
+      "game_date": "2026-11-17",
+      "game_id": "401910006",
+      "player_slug": "rui-hachimura"
     },
     {
-      "player_name": "OG Anunoby",
-      "pts": 16,
-      "team_abbr": "NYK",
-      "opp_abbr": "WAS",
-      "game_date": "2025-11-03",
-      "game_id": "401810014",
-      "player_slug": "og-anunoby"
-    },
-    {
-      "player_name": "Jalen Brunson",
-      "pts": 16,
-      "team_abbr": "NYK",
-      "opp_abbr": "WAS",
-      "game_date": "2025-11-03",
-      "game_id": "401810014",
-      "player_slug": "jalen-brunson"
-    },
-    {
-      "player_name": "Trendon Watford",
-      "pts": 16,
-      "team_abbr": "PHI",
-      "opp_abbr": "CLE",
-      "game_date": "2025-11-05",
-      "game_id": "401810026",
-      "player_slug": "trendon-watford"
-    },
-    {
-      "player_name": "Jalen Williams",
-      "pts": 15,
-      "team_abbr": "OKC",
-      "opp_abbr": "LAC",
-      "game_date": "2024-11-02",
-      "game_id": "401704716",
-      "player_slug": "jalen-williams"
-    },
-    {
-      "player_name": "Kyshawn George",
-      "pts": 15,
-      "team_abbr": "WAS",
-      "opp_abbr": "NYK",
-      "game_date": "2025-11-03",
-      "game_id": "401810014",
-      "player_slug": "kyshawn-george"
-    },
-    {
-      "player_name": "Bilal Coulibaly",
-      "pts": 15,
-      "team_abbr": "WAS",
-      "opp_abbr": "NYK",
-      "game_date": "2025-11-03",
-      "game_id": "401810014",
-      "player_slug": "bilal-coulibaly"
-    },
-    {
-      "player_name": "Corey Kispert",
-      "pts": 15,
-      "team_abbr": "WAS",
-      "opp_abbr": "NYK",
-      "game_date": "2025-11-03",
-      "game_id": "401810014",
-      "player_slug": "corey-kispert"
-    },
-    {
-      "player_name": "Jordan Clarkson",
-      "pts": 15,
-      "team_abbr": "NYK",
-      "opp_abbr": "WAS",
-      "game_date": "2025-11-03",
-      "game_id": "401810014",
-      "player_slug": "jordan-clarkson"
-    },
-    {
-      "player_name": "Sam Merrill",
-      "pts": 14,
-      "team_abbr": "CLE",
-      "opp_abbr": "PHI",
-      "game_date": "2025-11-05",
-      "game_id": "401810026",
-      "player_slug": "sam-merrill"
+      "player_name": "Darius Garland",
+      "pts": 20,
+      "team_abbr": "LAC",
+      "opp_abbr": "UTA",
+      "game_date": "2026-11-17",
+      "game_id": "401910006",
+      "player_slug": "darius-garland"
     }
   ],
   "player_swings": [],
@@ -515,6 +611,11 @@
     {
       "name": "Ben Taylor",
       "slug": "ben-taylor",
+      "games": 2
+    },
+    {
+      "name": "Andy Nagy",
+      "slug": "andy-nagy",
       "games": 1
     },
     {
@@ -528,13 +629,8 @@
       "games": 1
     },
     {
-      "name": "Justin Van Duyne",
-      "slug": "justin-van-duyne",
-      "games": 1
-    },
-    {
-      "name": "Kevin Cutler",
-      "slug": "kevin-cutler",
+      "name": "James Williams",
+      "slug": "james-williams",
       "games": 1
     }
   ]

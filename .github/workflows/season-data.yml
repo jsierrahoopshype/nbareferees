@@ -1,0 +1,155 @@
+name: Update season data
+
+# Daily in-season job that adds the previous day's finished games, with their
+# officials and box scores, to the site's data and rebuilds the pages.
+#
+# WHY THIS EXISTS. Until December 2026 no automation did this. The "Update
+# tonight's crews" job only refreshes the home page's tonight module
+# (data/tonights-crews.json); the season data (source-data/games.csv.gz,
+# officials.csv.gz, player_logs/) was only ever extended by hand, by running
+# scripts/local/fetch_espn_seasons.py on a laptop, and that script's season
+# list ended at 2025-26. So the site stopped at the 2026 Finals while the
+# crews job stayed green every day.
+#
+# WHAT IT DOES, in order:
+#   1. Fetch every unfinished game day up to YESTERDAY (US Eastern) from ESPN,
+#      the same source and script as every ESPN-era season (resume-safe: days
+#      already in source-data/_espn_progress.json are skipped).
+#   2. If games.csv.gz did not change, stop there: no rebuild, no commit.
+#   3. Otherwise rebuild data/ (build.py) and the pages (render_pages.py).
+#      Sitemap <lastmod> moves only for pages whose content hash changed.
+#   4. Commit the generated paths listed below, by name.
+#   5. THE GATE: check_season_update.py asks ESPN which games were final
+#      yesterday. If it was a game day and any of them is not in the data with
+#      its officials, the run FAILS (red). A second run on a day that already
+#      has its games is a green no-op.
+#
+# Schedule: 10:37 and 12:37 UTC (5:37/7:37am ET in winter, 6:37/8:37am ET in
+# summer), October through June. Late West Coast games end around 1am ET, and
+# both runs finish before the crews job starts at 14:07 UTC, so the two jobs
+# never push at the same time. The second run is a retry for a day ESPN was
+# slow to finalize.
+
+on:
+  schedule:
+    - cron: '37 10,12 * 10,11,12,1,2,3,4,5,6 *'
+  workflow_dispatch:
+    inputs:
+      through:
+        description: 'Last game date to add, YYYY-MM-DD (blank = yesterday, US Eastern)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write   # to commit the refreshed data and pages
+  pages: write      # to request a Pages build after the commit
+
+concurrency:
+  group: season-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install pinned packages
+        run: python -m pip install --disable-pip-version-check -r scripts/requirements-season.txt
+
+      - name: Pick the date
+        id: date
+        # The input comes in through the environment, never interpolated into
+        # the script, and must be a real YYYY-MM-DD date.
+        env:
+          INPUT_THROUGH: ${{ inputs.through }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime, os, re, sys
+          sys.path.insert(0, "scripts")
+          from fetch_tonights_crews import us_eastern_today
+          raw = (os.environ.get("INPUT_THROUGH") or "").strip()
+          if raw:
+              if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
+                  sys.exit("through must be YYYY-MM-DD")
+              d = datetime.date.fromisoformat(raw)
+          else:
+              d = us_eastern_today() - datetime.timedelta(days=1)
+          print("through=" + d.isoformat())
+          PY
+
+      - name: Fetch finished games from ESPN
+        env:
+          THROUGH: ${{ steps.date.outputs.through }}
+        run: python3 scripts/local/fetch_espn_seasons.py --through "$THROUGH"
+
+      - name: Did the game data change?
+        id: games
+        run: |
+          if [ -z "$(git status --porcelain -- source-data/games.csv.gz source-data/officials.csv.gz)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new games: skipping the rebuild."
+            # The fetch rewrites its own report and progress file on every run;
+            # with no new games those are not worth a commit.
+            git checkout -- source-data
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Rebuild data
+        if: steps.games.outputs.changed == 'true'
+        run: python3 scripts/build.py
+
+      - name: Re-render pages
+        if: steps.games.outputs.changed == 'true'
+        run: python3 scripts/render_pages.py
+
+      - name: Commit and push
+        if: steps.games.outputs.changed == 'true'
+        env:
+          THROUGH: ${{ steps.date.outputs.through }}
+          PATHS: >-
+            source-data data assets index.html sitemap.xml referee team player
+            matchup crews leaderboard eras debuts compare swings team-officials sources
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Stage these generated paths only; scripts, workflows and docs never ride along.
+          git add -A -- $PATHS
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git commit -q -m "Add games through $THROUGH"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+          done
+          echo "::error::Push failed after 3 attempts."
+          exit 1
+
+      - name: Request a Pages build
+        if: steps.games.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -sS -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds" \
+            -w '\nHTTP %{http_code}\n' || true
+
+      - name: Fail if a game day is missing from the data
+        if: always()
+        env:
+          THROUGH: ${{ steps.date.outputs.through }}
+        run: |
+          set -o pipefail
+          python3 scripts/check_season_update.py --date "$THROUGH" | tee -a "$GITHUB_STEP_SUMMARY"

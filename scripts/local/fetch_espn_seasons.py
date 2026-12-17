@@ -155,7 +155,30 @@ SEASONS = [
     {"label": "2023-24", "start": "2023-10-24", "end": "2024-06-25", "types": {2, 3, 5}},
     {"label": "2024-25", "start": "2024-10-22", "end": "2025-06-25", "types": {2, 3, 5}},
     {"label": "2025-26", "start": "2025-10-21", "end": "2026-06-25", "types": {2, 3, 5}},
+    {"label": "2026-27", "start": "2026-10-20", "end": "2027-06-25", "types": {2, 3, 5}},
 ]
+
+
+def _add_later_seasons(seasons, today=None):
+    """Append every season after the last listed one, up to the season that
+    contains today, so a new season is never silently skipped again.
+
+    Until December 2026 this list ended at 2025-26 and nothing added the next
+    season: the walk below is capped at each season's "end", so 2026-27 games
+    were never fetched, and the site stopped at the 2026 Finals. A season is
+    taken to start on October 1 (generous; empty dates cost one call and
+    return nothing), with the same Oct 20 -> Jun 25 window as the ones above."""
+    today = today or datetime.date.today()
+    current_start_year = today.year if today.month >= 10 else today.year - 1
+    last_start_year = int(seasons[-1]["label"][:4])
+    for y in range(last_start_year + 1, current_start_year + 1):
+        seasons.append({"label": "%d-%02d" % (y, (y + 1) % 100),
+                        "start": "%d-10-20" % y, "end": "%d-06-25" % (y + 1),
+                        "types": {2, 3, 5}})
+    return seasons
+
+
+_add_later_seasons(SEASONS)
 
 SEASON_TYPE_LABELS = {
     2: ("Regular Season", "RS"),
@@ -1199,9 +1222,15 @@ def dates_only(seasons=None, apply_changes=False, reset_progress=False):
     return 0
 
 
-def main():
+def main(through=None):
+    """through: last game date (YYYY-MM-DD, US Eastern) to walk. Set by the
+    daily GitHub Actions run to yesterday's Eastern date, so it only ever adds
+    finished game days. With it, a game that is not final (postponed, still
+    in progress) is NOT written as a 0-0 row; the date is left not-done and
+    retried next run. Without it, behavior is exactly as before."""
     os.makedirs(PLAYER_LOGS_DIR, exist_ok=True)
     today = datetime.date.today()
+    cap = datetime.date.fromisoformat(through) if through else today
     dates_done = load_progress()
     print("Resume: {} dates already completed.".format(len(dates_done)))
 
@@ -1242,7 +1271,9 @@ def main():
     for season in SEASONS:
         label = season["label"]
         start = datetime.date.fromisoformat(season["start"])
-        end = min(datetime.date.fromisoformat(season["end"]), today)
+        end = min(datetime.date.fromisoformat(season["end"]), today, cap)
+        if start > end:
+            continue
         types = season["types"]
         print("\n=== Season {} ({} .. {}), ESPN types {} ===".format(
             label, start, end, sorted(types)))
@@ -1290,10 +1321,11 @@ def main():
                     exhibition_skipped.append(
                         (row["game_id"], row["away_team_abbr"], row["home_team_abbr"]))
                     continue
-                game_rows.append(row)
 
                 status = (((ev.get("status") or {}).get("type")) or {})
                 completed = status.get("completed") or status.get("state") == "post"
+                if not (through and not completed):
+                    game_rows.append(row)
                 if not completed:
                     all_complete = False
                     continue
@@ -1365,6 +1397,10 @@ if __name__ == "__main__":
                          "seasons with no cached timestamp (1993-94..2002-03, 2012-13).")
     ap.add_argument("--apply", action="store_true",
                     help="With --dates-only: actually write games.csv.gz. Dry run without it.")
+    ap.add_argument("--through", default="",
+                    help="Last game date to walk (YYYY-MM-DD). Only final games are "
+                         "written. Used by the daily Actions run with yesterday's "
+                         "US Eastern date.")
     ap.add_argument("--reset-progress", action="store_true",
                     help="With --dates-only: also clear those dates from "
                          "_espn_progress.json. NOT needed for --dates-only itself, which "
@@ -1381,4 +1417,4 @@ if __name__ == "__main__":
                                     apply_changes=cli.apply,
                                     reset_progress=cli.reset_progress))
     else:
-        main()
+        main(through=cli.through or None)

@@ -63,7 +63,19 @@ DATA = os.path.join(REPO, "data")
 OVERRIDE_CSV = os.path.join(DATA, "referee_identity_overrides.csv")
 
 SEASON_FLOOR_YEAR = 1993          # 1993-94 is the first in-scope season (ESPN 1990s backfill)
-CURRENT_SEASON = "2025-26"        # "active" == worked this season
+# "active" == worked this season. The newest season label in games.csv.gz,
+# so a new season rolls over by itself once its games are fetched (this was
+# a hard-coded "2025-26", one of the two reasons 2026-27 never appeared).
+def _newest_season(default="2025-26"):
+    try:
+        seasons = pd.read_csv(os.path.join(SRC, "games.csv.gz"), usecols=["season"],
+                              dtype=str)["season"].dropna()
+        return max(seasons, key=lambda x: int(x[:4])) if len(seasons) else default
+    except Exception:  # noqa: BLE001 - fall back rather than block the build
+        return default
+
+
+CURRENT_SEASON = _newest_season()
 OT_MIN_THRESHOLD = 505            # total player-minutes/game; clean gap in data at 505
 SWING_MIN_GAMES = 15              # min games under a ref to report a player swing
 SWING_TOP_N = 50
@@ -2056,7 +2068,9 @@ def build_player_pages(all_swings, entities, seg_to_entity, pl, gm, game_crew):
 
         top_games = []
         if grp is not None:
-            for _, row in grp.sort_values("pts", ascending=False).head(PLAYER_TOP_GAMES).iterrows():
+            for _, row in grp.sort_values(["pts", "game_date", "game_id"],
+                                                  ascending=[False, True, True],
+                                                  kind="mergesort").head(PLAYER_TOP_GAMES).iterrows():
                 top_games.append({
                     "pts": int(row["pts"]), "reb": int(row["reb"]), "ast": int(row["ast"]),
                     "team_abbr": row["team_abbr"], "opp_abbr": row["opp"],
@@ -3819,7 +3833,10 @@ def build_dashboard(referees_index, details, gm, pl, game_crew, off_ref, leaderb
     pl_g["slug"] = pl_g["seg_id"].map(lambda s: (seg_to_entity.get(s) or {}).get("slug"))
     pl_g["name"] = pl_g["seg_id"].map(lambda s: (seg_to_entity.get(s) or {}).get("display"))
 
-    top10 = pl_g.sort_values("pts", ascending=False).head(10)
+    # Ties broken by date then game id: a bare sort on pts left tied games in
+    # an order that differed by CPU, so every rebuild reshuffled them.
+    top10 = pl_g.sort_values(["pts", "game_date", "game_id"], ascending=[False, True, True],
+                             kind="mergesort").head(10)
     top_scoring_games = [{
         "player_name": row["name"] or row["player_name"], "player_slug": row["slug"],
         "pts": int(row["pts"]), "team_abbr": row["team_abbr"], "opp_abbr": row["opp_abbr"],

@@ -225,6 +225,10 @@
           '</div></div>'+sigHtml;
       }
 
+    }catch(e){/* card keeps its server-rendered plain message */}
+    // Each card fills on its own, so one failing leaves the other two working
+    // and itself on the plain message rendered in the HTML (never "Loading…").
+    try{
       var mm=("0"+(now.getMonth()+1)).slice(-2), dd=("0"+now.getDate()).slice(-2);
       var entry=dateIndex[mm+"-"+dd];
       var onDate=document.getElementById("ondate-card");
@@ -239,6 +243,8 @@
           ' — '+escHtml(entry.date)+fallbackNote;
       }
 
+    }catch(e){/* card keeps its server-rendered plain message */}
+    try{
       // Birthdays widget (same family as On this date, opposite direction:
       // data/dashboard.json's birthdays is precomputed so every one of the
       // 366 calendar days already carries either a real birthday or the

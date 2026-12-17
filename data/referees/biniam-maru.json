@@ -10,17 +10,17 @@
       "espn"
     ],
     "first_season": "2023-24",
-    "last_season": "2025-26",
-    "games_total": 43,
-    "games_rs": 43,
+    "last_season": "2026-27",
+    "games_total": 53,
+    "games_rs": 53,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 43,
-    "seasons_active": 3,
-    "quality_per_season": 14.33,
+    "quality_total": 53,
+    "seasons_active": 4,
+    "quality_per_season": 13.25,
     "per_season": {
       "2023-24": {
         "rs": 2,
@@ -39,39 +39,75 @@
         "po": 0,
         "pi": 0,
         "total": 39
+      },
+      "2026-27": {
+        "rs": 10,
+        "po": 0,
+        "pi": 0,
+        "total": 10
       }
     }
   },
   "team_records": [
     {
       "team_abbr": "ATL",
-      "games": 9,
-      "wins": 5,
+      "games": 10,
+      "wins": 6,
       "losses": 4,
-      "win_pct": 0.56,
-      "home_games": 5,
-      "home_wins": 2,
-      "avg_margin_for_team": 5.44
+      "win_pct": 0.6,
+      "home_games": 6,
+      "home_wins": 3,
+      "avg_margin_for_team": 5.2
     },
     {
       "team_abbr": "DET",
-      "games": 6,
-      "wins": 1,
-      "losses": 5,
-      "win_pct": 0.17,
+      "games": 9,
+      "wins": 3,
+      "losses": 6,
+      "win_pct": 0.33,
       "home_games": 4,
       "home_wins": 0,
-      "avg_margin_for_team": -5.5
+      "avg_margin_for_team": -2.11
     },
     {
       "team_abbr": "CLE",
-      "games": 5,
+      "games": 6,
       "wins": 3,
-      "losses": 2,
-      "win_pct": 0.6,
+      "losses": 3,
+      "win_pct": 0.5,
       "home_games": 2,
       "home_wins": 1,
-      "avg_margin_for_team": 0.0
+      "avg_margin_for_team": -3.17
+    },
+    {
+      "team_abbr": "WAS",
+      "games": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 0.2,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": -13.6
+    },
+    {
+      "team_abbr": "IND",
+      "games": 5,
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 0.2,
+      "home_games": 2,
+      "home_wins": 1,
+      "avg_margin_for_team": -7.4
+    },
+    {
+      "team_abbr": "NYK",
+      "games": 5,
+      "wins": 4,
+      "losses": 1,
+      "win_pct": 0.8,
+      "home_games": 4,
+      "home_wins": 3,
+      "avg_margin_for_team": 17.0
     },
     {
       "team_abbr": "BOS",
@@ -82,16 +118,6 @@
       "home_games": 2,
       "home_wins": 2,
       "avg_margin_for_team": 16.2
-    },
-    {
-      "team_abbr": "WAS",
-      "games": 4,
-      "wins": 1,
-      "losses": 3,
-      "win_pct": 0.25,
-      "home_games": 1,
-      "home_wins": 0,
-      "avg_margin_for_team": -15.25
     },
     {
       "team_abbr": "PHI",
@@ -124,24 +150,34 @@
       "avg_margin_for_team": -2.25
     },
     {
-      "team_abbr": "IND",
+      "team_abbr": "SAS",
+      "games": 4,
+      "wins": 2,
+      "losses": 2,
+      "win_pct": 0.5,
+      "home_games": 2,
+      "home_wins": 1,
+      "avg_margin_for_team": 0.75
+    },
+    {
+      "team_abbr": "BKN",
+      "games": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_pct": 0.25,
+      "home_games": 2,
+      "home_wins": 0,
+      "avg_margin_for_team": -8.25
+    },
+    {
+      "team_abbr": "SAC",
       "games": 4,
       "wins": 0,
       "losses": 4,
       "win_pct": 0.0,
-      "home_games": 1,
+      "home_games": 2,
       "home_wins": 0,
-      "avg_margin_for_team": -12.75
-    },
-    {
-      "team_abbr": "NYK",
-      "games": 4,
-      "wins": 3,
-      "losses": 1,
-      "win_pct": 0.75,
-      "home_games": 3,
-      "home_wins": 2,
-      "avg_margin_for_team": 16.5
+      "avg_margin_for_team": -27.0
     },
     {
       "team_abbr": "UTA",
@@ -164,14 +200,24 @@
       "avg_margin_for_team": 12.33
     },
     {
-      "team_abbr": "SAC",
+      "team_abbr": "DEN",
       "games": 3,
-      "wins": 0,
-      "losses": 3,
-      "win_pct": 0.0,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 0.33,
+      "home_games": 2,
+      "home_wins": 1,
+      "avg_margin_for_team": -3.33
+    },
+    {
+      "team_abbr": "POR",
+      "games": 3,
+      "wins": 3,
+      "losses": 0,
+      "win_pct": 1.0,
       "home_games": 1,
-      "home_wins": 0,
-      "avg_margin_for_team": -31.67
+      "home_wins": 1,
+      "avg_margin_for_team": 9.33
     },
     {
       "team_abbr": "TOR",
@@ -182,6 +228,26 @@
       "home_games": 2,
       "home_wins": 0,
       "avg_margin_for_team": -17.33
+    },
+    {
+      "team_abbr": "MIL",
+      "games": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 0.33,
+      "home_games": 2,
+      "home_wins": 1,
+      "avg_margin_for_team": -12.67
+    },
+    {
+      "team_abbr": "CHA",
+      "games": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_pct": 0.67,
+      "home_games": 1,
+      "home_wins": 1,
+      "avg_margin_for_team": 2.0
     },
     {
       "team_abbr": "HOU",
@@ -214,26 +280,6 @@
       "avg_margin_for_team": -13.5
     },
     {
-      "team_abbr": "SAS",
-      "games": 2,
-      "wins": 2,
-      "losses": 0,
-      "win_pct": 1.0,
-      "home_games": 1,
-      "home_wins": 1,
-      "avg_margin_for_team": 11.0
-    },
-    {
-      "team_abbr": "BKN",
-      "games": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_pct": 0.5,
-      "home_games": 1,
-      "home_wins": 0,
-      "avg_margin_for_team": -7.0
-    },
-    {
       "team_abbr": "MIN",
       "games": 2,
       "wins": 1,
@@ -242,26 +288,6 @@
       "home_games": 0,
       "home_wins": 0,
       "avg_margin_for_team": 2.0
-    },
-    {
-      "team_abbr": "DEN",
-      "games": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_pct": 0.5,
-      "home_games": 2,
-      "home_wins": 1,
-      "avg_margin_for_team": 7.5
-    },
-    {
-      "team_abbr": "POR",
-      "games": 2,
-      "wins": 2,
-      "losses": 0,
-      "win_pct": 1.0,
-      "home_games": 1,
-      "home_wins": 1,
-      "avg_margin_for_team": 7.5
     },
     {
       "team_abbr": "MIA",
@@ -274,14 +300,14 @@
       "avg_margin_for_team": -15.5
     },
     {
-      "team_abbr": "MIL",
+      "team_abbr": "GSW",
       "games": 2,
-      "wins": 0,
-      "losses": 2,
-      "win_pct": 0.0,
-      "home_games": 1,
-      "home_wins": 0,
-      "avg_margin_for_team": -22.5
+      "wins": 2,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 2,
+      "home_wins": 2,
+      "avg_margin_for_team": 29.5
     },
     {
       "team_abbr": "PHX",
@@ -304,59 +330,49 @@
       "avg_margin_for_team": 16.0
     },
     {
-      "team_abbr": "GSW",
+      "team_abbr": "LAC",
       "games": 1,
       "wins": 1,
       "losses": 0,
       "win_pct": 1.0,
       "home_games": 1,
       "home_wins": 1,
-      "avg_margin_for_team": 34.0
-    },
-    {
-      "team_abbr": "CHA",
-      "games": 1,
-      "wins": 1,
-      "losses": 0,
-      "win_pct": 1.0,
-      "home_games": 0,
-      "home_wins": 0,
-      "avg_margin_for_team": 7.0
+      "avg_margin_for_team": 8.0
     }
   ],
   "whistle_profile": {
     "rs": {
-      "n": 43,
-      "n_boxscore": 43,
-      "avg_total_points": 234.63,
-      "avg_total_fta": 48.74,
-      "avg_total_pf": 39.88,
-      "home_win_pct": 0.47,
-      "avg_abs_margin": 15.28,
+      "n": 53,
+      "n_boxscore": 53,
+      "avg_total_points": 233.26,
+      "avg_total_fta": 48.0,
+      "avg_total_pf": 39.7,
+      "home_win_pct": 0.51,
+      "avg_abs_margin": 14.74,
       "ot_games": 1,
       "ot_rate": 0.02,
       "expected": {
-        "avg_total_points": 230.18,
-        "avg_total_fta": 46.58,
-        "avg_total_pf": 39.45,
-        "avg_abs_margin": 13.17,
-        "home_win_pct": 0.55,
+        "avg_total_points": 229.27,
+        "avg_total_fta": 46.85,
+        "avg_total_pf": 40.07,
+        "avg_abs_margin": 13.04,
+        "home_win_pct": 0.54,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": 4.45,
-        "avg_total_fta": 2.16,
-        "avg_total_pf": 0.43,
-        "avg_abs_margin": 2.11,
-        "home_win_pct": -0.08,
+        "avg_total_points": 3.99,
+        "avg_total_fta": 1.15,
+        "avg_total_pf": -0.37,
+        "avg_abs_margin": 1.7,
+        "home_win_pct": -0.03,
         "ot_rate": -0.02
       },
-      "avg_total_points_qualifying": 127,
-      "avg_total_fta_qualifying": 127,
-      "avg_total_pf_qualifying": 127,
-      "avg_abs_margin_qualifying": 127,
-      "home_win_pct_qualifying": 127,
-      "ot_rate_qualifying": 127,
+      "avg_total_points_qualifying": 128,
+      "avg_total_fta_qualifying": 128,
+      "avg_total_pf_qualifying": 128,
+      "avg_abs_margin_qualifying": 128,
+      "home_win_pct_qualifying": 128,
+      "ot_rate_qualifying": 128,
       "avg_total_points_pctile": null,
       "avg_total_points_rank": null,
       "avg_total_fta_pctile": null,
@@ -417,6 +433,46 @@
     }
   },
   "season_splits": [
+    {
+      "season": "2026-27",
+      "games_rs": 10,
+      "games_po": 0,
+      "games_pi": 0,
+      "stats": {
+        "rs": {
+          "avg_total_points": {
+            "value": 227.4,
+            "league": 225.34,
+            "diff": 2.06
+          },
+          "avg_total_fta": {
+            "value": 44.8,
+            "league": 48.01,
+            "diff": -3.21
+          },
+          "avg_total_pf": {
+            "value": 38.9,
+            "league": 42.74,
+            "diff": -3.84
+          },
+          "avg_abs_margin": {
+            "value": 12.4,
+            "league": 12.46,
+            "diff": -0.06
+          },
+          "home_win_pct": {
+            "value": 0.7,
+            "league": 0.51,
+            "diff": 0.19
+          },
+          "ot_rate": {
+            "value": 0.0,
+            "league": 0.04,
+            "diff": -0.04
+          }
+        }
+      }
+    },
     {
       "season": "2025-26",
       "games_rs": 39,
@@ -603,6 +659,15 @@
       "player_slug": "joel-embiid"
     },
     {
+      "player_name": "Brandon Miller",
+      "pts": 39,
+      "team_abbr": "CHA",
+      "opp_abbr": "WAS",
+      "game_date": "2026-10-26",
+      "game_id": "401909868",
+      "player_slug": "brandon-miller"
+    },
+    {
       "player_name": "Luka Doncic",
       "pts": 37,
       "team_abbr": "LAL",
@@ -628,6 +693,15 @@
       "game_date": "2025-10-27",
       "game_id": "401809245",
       "player_slug": "donovan-mitchell"
+    },
+    {
+      "player_name": "Deni Avdija",
+      "pts": 34,
+      "team_abbr": "POR",
+      "opp_abbr": "SAC",
+      "game_date": "2026-11-13",
+      "game_id": "401909303",
+      "player_slug": "deni-avdija"
     },
     {
       "player_name": "Fred VanVleet",
@@ -729,6 +803,15 @@
       "player_slug": "donovan-mitchell"
     },
     {
+      "player_name": "Aaron Nesmith",
+      "pts": 32,
+      "team_abbr": "IND",
+      "opp_abbr": "DET",
+      "game_date": "2026-12-13",
+      "game_id": "401910100",
+      "player_slug": "aaron-nesmith"
+    },
+    {
       "player_name": "Jalen Green",
       "pts": 31,
       "team_abbr": "HOU",
@@ -736,33 +819,6 @@
       "game_date": "2023-12-29",
       "game_id": "401585062",
       "player_slug": "jalen-green"
-    },
-    {
-      "player_name": "Anthony Black",
-      "pts": 31,
-      "team_abbr": "ORL",
-      "opp_abbr": "PHI",
-      "game_date": "2025-11-25",
-      "game_id": "401809800",
-      "player_slug": "anthony-black"
-    },
-    {
-      "player_name": "Keyonte George",
-      "pts": 31,
-      "team_abbr": "UTA",
-      "opp_abbr": "DET",
-      "game_date": "2025-12-26",
-      "game_id": "401810285",
-      "player_slug": "keyonte-george"
-    },
-    {
-      "player_name": "LeBron James",
-      "pts": 31,
-      "team_abbr": "LAL",
-      "opp_abbr": "ATL",
-      "game_date": "2026-01-13",
-      "game_id": "401810424",
-      "player_slug": "lebron-james"
     }
   ],
   "player_swings": [],
@@ -774,6 +830,11 @@
       "games": 11
     },
     {
+      "name": "Marc Davis",
+      "slug": "marc-davis",
+      "games": 8
+    },
+    {
       "name": "Jacyn Goble",
       "slug": "jacyn-goble",
       "games": 5
@@ -781,11 +842,6 @@
     {
       "name": "Dedric Taylor",
       "slug": "dedric-taylor",
-      "games": 4
-    },
-    {
-      "name": "Marc Davis",
-      "slug": "marc-davis",
       "games": 4
     },
     {
