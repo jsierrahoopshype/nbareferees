@@ -10,23 +10,29 @@
       "espn"
     ],
     "first_season": "2025-26",
-    "last_season": "2025-26",
-    "games_total": 3,
-    "games_rs": 3,
+    "last_season": "2026-27",
+    "games_total": 7,
+    "games_rs": 7,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 3,
-    "seasons_active": 1,
-    "quality_per_season": 3.0,
+    "quality_total": 7,
+    "seasons_active": 2,
+    "quality_per_season": 3.5,
     "per_season": {
       "2025-26": {
         "rs": 3,
         "po": 0,
         "pi": 0,
         "total": 3
+      },
+      "2026-27": {
+        "rs": 4,
+        "po": 0,
+        "pi": 0,
+        "total": 4
       }
     }
   },
@@ -90,41 +96,121 @@
       "home_games": 0,
       "home_wins": 0,
       "avg_margin_for_team": -8.0
+    },
+    {
+      "team_abbr": "BKN",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": -7.0
+    },
+    {
+      "team_abbr": "CHA",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 7.0
+    },
+    {
+      "team_abbr": "HOU",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": -10.0
+    },
+    {
+      "team_abbr": "MIN",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 10.0
+    },
+    {
+      "team_abbr": "MIL",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": -7.0
+    },
+    {
+      "team_abbr": "ATL",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 7.0
+    },
+    {
+      "team_abbr": "CHI",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": -12.0
+    },
+    {
+      "team_abbr": "CLE",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 12.0
     }
   ],
   "whistle_profile": {
     "rs": {
-      "n": 3,
-      "n_boxscore": 3,
-      "avg_total_points": 227.0,
-      "avg_total_fta": 47.0,
-      "avg_total_pf": 39.33,
-      "home_win_pct": 1.0,
-      "avg_abs_margin": 21.0,
+      "n": 7,
+      "n_boxscore": 7,
+      "avg_total_points": 222.43,
+      "avg_total_fta": 48.29,
+      "avg_total_pf": 42.86,
+      "home_win_pct": 0.43,
+      "avg_abs_margin": 14.14,
       "ot_games": 0,
       "ot_rate": 0.0,
       "expected": {
-        "avg_total_points": 230.47,
-        "avg_total_fta": 46.91,
-        "avg_total_pf": 39.67,
-        "avg_abs_margin": 13.23,
-        "home_win_pct": 0.55,
+        "avg_total_points": 227.54,
+        "avg_total_fta": 47.54,
+        "avg_total_pf": 41.42,
+        "avg_abs_margin": 12.79,
+        "home_win_pct": 0.53,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": -3.47,
-        "avg_total_fta": 0.09,
-        "avg_total_pf": -0.34,
-        "avg_abs_margin": 7.77,
-        "home_win_pct": 0.45,
+        "avg_total_points": -5.11,
+        "avg_total_fta": 0.75,
+        "avg_total_pf": 1.44,
+        "avg_abs_margin": 1.35,
+        "home_win_pct": -0.1,
         "ot_rate": -0.04
       },
-      "avg_total_points_qualifying": 127,
-      "avg_total_fta_qualifying": 127,
-      "avg_total_pf_qualifying": 127,
-      "avg_abs_margin_qualifying": 127,
-      "home_win_pct_qualifying": 127,
-      "ot_rate_qualifying": 127,
+      "avg_total_points_qualifying": 128,
+      "avg_total_fta_qualifying": 128,
+      "avg_total_pf_qualifying": 128,
+      "avg_abs_margin_qualifying": 128,
+      "home_win_pct_qualifying": 128,
+      "ot_rate_qualifying": 128,
       "avg_total_points_pctile": null,
       "avg_total_points_rank": null,
       "avg_total_fta_pctile": null,
@@ -186,6 +272,46 @@
   },
   "season_splits": [
     {
+      "season": "2026-27",
+      "games_rs": 4,
+      "games_po": 0,
+      "games_pi": 0,
+      "stats": {
+        "rs": {
+          "avg_total_points": {
+            "value": 219.0,
+            "league": 225.34,
+            "diff": -6.34
+          },
+          "avg_total_fta": {
+            "value": 49.25,
+            "league": 48.01,
+            "diff": 1.24
+          },
+          "avg_total_pf": {
+            "value": 45.5,
+            "league": 42.74,
+            "diff": 2.76
+          },
+          "avg_abs_margin": {
+            "value": 9.0,
+            "league": 12.46,
+            "diff": -3.46
+          },
+          "home_win_pct": {
+            "value": 0.0,
+            "league": 0.51,
+            "diff": -0.51
+          },
+          "ot_rate": {
+            "value": 0.0,
+            "league": 0.04,
+            "diff": -0.04
+          }
+        }
+      }
+    },
+    {
       "season": "2025-26",
       "games_rs": 3,
       "games_po": 0,
@@ -246,6 +372,33 @@
       "player_slug": "jimmy-butler-iii"
     },
     {
+      "player_name": "Julius Randle",
+      "pts": 33,
+      "team_abbr": "BKN",
+      "opp_abbr": "CHA",
+      "game_date": "2026-10-21",
+      "game_id": "401909836",
+      "player_slug": "julius-randle"
+    },
+    {
+      "player_name": "Michael Porter Jr.",
+      "pts": 26,
+      "team_abbr": "BKN",
+      "opp_abbr": "CHA",
+      "game_date": "2026-10-21",
+      "game_id": "401909836",
+      "player_slug": "michael-porter-jr"
+    },
+    {
+      "player_name": "Kasparas Jakucionis",
+      "pts": 25,
+      "team_abbr": "MIL",
+      "opp_abbr": "ATL",
+      "game_date": "2026-11-15",
+      "game_id": "401909992",
+      "player_slug": "kasparas-jakucionis"
+    },
+    {
       "player_name": "Desmond Bane",
       "pts": 23,
       "team_abbr": "ORL",
@@ -262,6 +415,24 @@
       "game_date": "2025-10-22",
       "game_id": "401809940",
       "player_slug": "walker-kessler"
+    },
+    {
+      "player_name": "Jarrett Allen",
+      "pts": 22,
+      "team_abbr": "CLE",
+      "opp_abbr": "CHI",
+      "game_date": "2026-12-03",
+      "game_id": "401910087",
+      "player_slug": "jarrett-allen"
+    },
+    {
+      "player_name": "Donovan Mitchell",
+      "pts": 22,
+      "team_abbr": "CLE",
+      "opp_abbr": "CHI",
+      "game_date": "2026-12-03",
+      "game_id": "401910087",
+      "player_slug": "donovan-mitchell"
     },
     {
       "player_name": "Jeremiah Fears",
@@ -291,6 +462,33 @@
       "player_slug": "anthony-black"
     },
     {
+      "player_name": "Grayson Allen",
+      "pts": 21,
+      "team_abbr": "CHA",
+      "opp_abbr": "BKN",
+      "game_date": "2026-10-21",
+      "game_id": "401909836",
+      "player_slug": "grayson-allen"
+    },
+    {
+      "player_name": "Ayo Dosunmu",
+      "pts": 21,
+      "team_abbr": "MIN",
+      "opp_abbr": "HOU",
+      "game_date": "2026-11-04",
+      "game_id": "401909930",
+      "player_slug": "ayo-dosunmu"
+    },
+    {
+      "player_name": "Kevin Durant",
+      "pts": 21,
+      "team_abbr": "HOU",
+      "opp_abbr": "MIN",
+      "game_date": "2026-11-04",
+      "game_id": "401909930",
+      "player_slug": "kevin-durant"
+    },
+    {
       "player_name": "Lauri Markkanen",
       "pts": 20,
       "team_abbr": "UTA",
@@ -309,6 +507,42 @@
       "player_slug": "brice-sensabaugh"
     },
     {
+      "player_name": "Naz Reid",
+      "pts": 20,
+      "team_abbr": "CHA",
+      "opp_abbr": "BKN",
+      "game_date": "2026-10-21",
+      "game_id": "401909836",
+      "player_slug": "naz-reid"
+    },
+    {
+      "player_name": "LaMelo Ball",
+      "pts": 20,
+      "team_abbr": "MIN",
+      "opp_abbr": "HOU",
+      "game_date": "2026-11-04",
+      "game_id": "401909930",
+      "player_slug": "lamelo-ball"
+    },
+    {
+      "player_name": "CJ McCollum",
+      "pts": 20,
+      "team_abbr": "ATL",
+      "opp_abbr": "MIL",
+      "game_date": "2026-11-15",
+      "game_id": "401909992",
+      "player_slug": "cj-mccollum"
+    },
+    {
+      "player_name": "Nickeil Alexander-Walker",
+      "pts": 20,
+      "team_abbr": "ATL",
+      "opp_abbr": "MIL",
+      "game_date": "2026-11-15",
+      "game_id": "401909992",
+      "player_slug": "nickeil-alexander-walker"
+    },
+    {
       "player_name": "Ivica Zubac",
       "pts": 19,
       "team_abbr": "LAC",
@@ -318,167 +552,59 @@
       "player_slug": "ivica-zubac"
     },
     {
-      "player_name": "Franz Wagner",
-      "pts": 18,
-      "team_abbr": "ORL",
-      "opp_abbr": "GSW",
-      "game_date": "2025-11-18",
-      "game_id": "401810104",
-      "player_slug": "franz-wagner"
+      "player_name": "Dennis Schroder",
+      "pts": 19,
+      "team_abbr": "CHA",
+      "opp_abbr": "BKN",
+      "game_date": "2026-10-21",
+      "game_id": "401909836",
+      "player_slug": "dennis-schroder"
     },
     {
-      "player_name": "Jamal Murray",
-      "pts": 17,
-      "team_abbr": "DEN",
-      "opp_abbr": "NOP",
-      "game_date": "2025-10-29",
-      "game_id": "401809989",
-      "player_slug": "jamal-murray"
-    },
-    {
-      "player_name": "Christian Braun",
-      "pts": 17,
-      "team_abbr": "DEN",
-      "opp_abbr": "NOP",
-      "game_date": "2025-10-29",
-      "game_id": "401809989",
-      "player_slug": "christian-braun"
-    },
-    {
-      "player_name": "Wendell Carter Jr.",
-      "pts": 17,
-      "team_abbr": "ORL",
-      "opp_abbr": "GSW",
-      "game_date": "2025-11-18",
-      "game_id": "401810104",
-      "player_slug": "wendell-carter-jr"
-    },
-    {
-      "player_name": "Keyonte George",
-      "pts": 16,
-      "team_abbr": "UTA",
-      "opp_abbr": "LAC",
-      "game_date": "2025-10-22",
-      "game_id": "401809940",
-      "player_slug": "keyonte-george"
+      "player_name": "Bones Hyland",
+      "pts": 19,
+      "team_abbr": "MIN",
+      "opp_abbr": "HOU",
+      "game_date": "2026-11-04",
+      "game_id": "401909930",
+      "player_slug": "bones-hyland"
     },
     {
       "player_name": "James Harden",
-      "pts": 15,
-      "team_abbr": "LAC",
-      "opp_abbr": "UTA",
-      "game_date": "2025-10-22",
-      "game_id": "401809940",
+      "pts": 19,
+      "team_abbr": "CLE",
+      "opp_abbr": "CHI",
+      "game_date": "2026-12-03",
+      "game_id": "401910087",
       "player_slug": "james-harden"
-    },
-    {
-      "player_name": "Brook Lopez",
-      "pts": 15,
-      "team_abbr": "LAC",
-      "opp_abbr": "UTA",
-      "game_date": "2025-10-22",
-      "game_id": "401809940",
-      "player_slug": "brook-lopez"
-    },
-    {
-      "player_name": "Tristan da Silva",
-      "pts": 15,
-      "team_abbr": "ORL",
-      "opp_abbr": "GSW",
-      "game_date": "2025-11-18",
-      "game_id": "401810104",
-      "player_slug": "tristan-da-silva"
-    },
-    {
-      "player_name": "John Collins",
-      "pts": 14,
-      "team_abbr": "LAC",
-      "opp_abbr": "UTA",
-      "game_date": "2025-10-22",
-      "game_id": "401809940",
-      "player_slug": "john-collins"
-    },
-    {
-      "player_name": "Taylor Hendricks",
-      "pts": 13,
-      "team_abbr": "UTA",
-      "opp_abbr": "LAC",
-      "game_date": "2025-10-22",
-      "game_id": "401809940",
-      "player_slug": "taylor-hendricks"
-    },
-    {
-      "player_name": "Jalen Suggs",
-      "pts": 13,
-      "team_abbr": "ORL",
-      "opp_abbr": "GSW",
-      "game_date": "2025-11-18",
-      "game_id": "401810104",
-      "player_slug": "jalen-suggs"
-    },
-    {
-      "player_name": "Derrick Jones Jr.",
-      "pts": 12,
-      "team_abbr": "LAC",
-      "opp_abbr": "UTA",
-      "game_date": "2025-10-22",
-      "game_id": "401809940",
-      "player_slug": "derrick-jones-jr"
-    },
-    {
-      "player_name": "Draymond Green",
-      "pts": 12,
-      "team_abbr": "GSW",
-      "opp_abbr": "ORL",
-      "game_date": "2025-11-18",
-      "game_id": "401810104",
-      "player_slug": "draymond-green"
-    },
-    {
-      "player_name": "Zion Williamson",
-      "pts": 11,
-      "team_abbr": "NOP",
-      "opp_abbr": "DEN",
-      "game_date": "2025-10-29",
-      "game_id": "401809989",
-      "player_slug": "zion-williamson"
-    },
-    {
-      "player_name": "Tim Hardaway Jr.",
-      "pts": 11,
-      "team_abbr": "DEN",
-      "opp_abbr": "NOP",
-      "game_date": "2025-10-29",
-      "game_id": "401809989",
-      "player_slug": "tim-hardaway-jr"
     }
   ],
   "player_swings": [],
   "notable_games": [],
   "top_partners": [
     {
+      "name": "Kevin Cutler",
+      "slug": "kevin-cutler",
+      "games": 2
+    },
+    {
       "name": "Andy Nagy",
       "slug": "andy-nagy",
       "games": 1
     },
     {
-      "name": "Josh Tiven",
-      "slug": "josh-tiven",
+      "name": "Ben Taylor",
+      "slug": "ben-taylor",
       "games": 1
     },
     {
-      "name": "Kevin Cutler",
-      "slug": "kevin-cutler",
+      "name": "Brent Barnaky",
+      "slug": "brent-barnaky",
       "games": 1
     },
     {
-      "name": "Kevin Scott",
-      "slug": "kevin-scott",
-      "games": 1
-    },
-    {
-      "name": "Scott Twardoski",
-      "slug": "scott-twardoski",
+      "name": "Dedric Taylor",
+      "slug": "dedric-taylor",
       "games": 1
     }
   ]

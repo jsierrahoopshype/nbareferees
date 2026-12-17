@@ -43,7 +43,18 @@ DATA = os.path.join(REPO, "data")
 ASSETS = os.path.join(REPO, "assets")
 REFEREE_DIR = os.path.join(REPO, "referee")
 
-CURRENT_SEASON = "2025-26"
+# The season build.py treated as current (the newest one in the games data),
+# read from what it wrote, so the two scripts can never disagree and a new
+# season needs no edit here. Hard-coded "2025-26" until December 2026.
+def _built_current_season(default="2025-26"):
+    try:
+        with open(os.path.join(DATA, "leaderboards.json"), encoding="utf-8") as f:
+            return json.load(f)["_meta"]["current_season"] or default
+    except Exception:  # noqa: BLE001 - missing/old build output: keep the old value
+        return default
+
+
+CURRENT_SEASON = _built_current_season()
 
 # Canonical absolute origin for canonical tags, schema.org URLs (Person/@id,
 # BreadcrumbList item ids, Dataset url) and sitemap.xml.
@@ -2143,11 +2154,11 @@ def dashboard_rotation_slots(dashboard):
         ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return ("""<div class="today-grid">
   <div class="today-col"><span class="lb-subhead">Spotlight of the day</span>
-    <div id="spotlight-card"><p class="empty-note">Loading…</p></div></div>
+    <div id="spotlight-card"><p class="empty-note">No spotlight to show right now.</p></div></div>
   <div class="today-col"><span class="lb-subhead">On this date</span>
-    <div id="ondate-card"><p class="empty-note">Loading…</p></div></div>
+    <div id="ondate-card"><p class="empty-note">No game on record for this date.</p></div></div>
   <div class="today-col"><span class="lb-subhead" id="birthday-heading">Birthdays</span>
-    <div id="birthday-card"><p class="empty-note">Loading…</p></div></div>
+    <div id="birthday-card"><p class="empty-note">No birthday to show right now.</p></div></div>
 </div>
 <script type="application/json" id="dashboard-rotation-data">{payload}</script>""").format(payload=payload)
 
@@ -2487,12 +2498,12 @@ def render_index(refs, lb, dashboard, nbra_bios):
     tier_stats = """<section class="tier">
   <div class="tier-head"><h2>Leaders, crews &amp; teams</h2>
   <p class="tier-desc">Career leaderboards and cross-official patterns across the full
-  1993-94–2025-26 dataset.</p></div>
+  1993-94–{cur} dataset.</p></div>
   <div class="tier-surface">
     <div class="submod-anchor" id="leaders">{leaders}</div>
     <div class="submod-anchor" id="crews-teams">{crews_teams}</div>
   </div>
-</section>""".format(leaders=leaders_inner, crews_teams=crews_teams_inner)
+</section>""".format(leaders=leaders_inner, crews_teams=crews_teams_inner, cur=CURRENT_SEASON)
 
     # ---- tier 3: reference -- deep-dive links + the full directory --------
     more_data_links = ['<a href="%sindex.html">%s</a>' % (esc("leaderboard/%s/" % slug), esc(label))
@@ -4026,6 +4037,10 @@ JS = r"""(function(){
           '</div></div>'+sigHtml;
       }
 
+    }catch(e){/* card keeps its server-rendered plain message */}
+    // Each card fills on its own, so one failing leaves the other two working
+    // and itself on the plain message rendered in the HTML (never "Loading…").
+    try{
       var mm=("0"+(now.getMonth()+1)).slice(-2), dd=("0"+now.getDate()).slice(-2);
       var entry=dateIndex[mm+"-"+dd];
       var onDate=document.getElementById("ondate-card");
@@ -4040,6 +4055,8 @@ JS = r"""(function(){
           ' — '+escHtml(entry.date)+fallbackNote;
       }
 
+    }catch(e){/* card keeps its server-rendered plain message */}
+    try{
       // Birthdays widget (same family as On this date, opposite direction:
       // data/dashboard.json's birthdays is precomputed so every one of the
       // 366 calendar days already carries either a real birthday or the

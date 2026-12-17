@@ -1,0 +1,6 @@
+# Pinned for .github/workflows/season-data.yml (fetch, build, render).
+# Pinned so a rebuild in Actions produces the same files as the last one:
+# only pages whose data really changed get a new sitemap <lastmod>.
+pandas==3.0.5
+numpy==2.5.3
+python-dateutil==2.9.0.post0
