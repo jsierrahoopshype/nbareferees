@@ -394,7 +394,7 @@
       "ot_games": 16,
       "ot_rate": 0.04,
       "expected": {
-        "avg_total_points": 226.19,
+        "avg_total_points": 226.18,
         "avg_total_fta": 45.13,
         "avg_total_pf": 39.35,
         "avg_abs_margin": 12.29,
@@ -402,7 +402,7 @@
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 0.67,
+        "avg_total_points": 0.68,
         "avg_total_fta": 0.12,
         "avg_total_pf": 0.83,
         "avg_abs_margin": -0.64,
@@ -418,11 +418,11 @@
       "avg_total_pf_pctile": 83.46,
       "avg_total_pf_rank": 22,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 5.51,
-      "avg_abs_margin_rank": 121,
+      "avg_abs_margin_pctile": 4.72,
+      "avg_abs_margin_rank": 122,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 2.36,
-      "home_win_pct_rank": 125,
+      "home_win_pct_pctile": 3.15,
+      "home_win_pct_rank": 124,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 12.6,
       "ot_rate_rank": 112,
@@ -484,23 +484,23 @@
         "rs": {
           "avg_total_points": {
             "value": 233.89,
-            "league": 225.34,
-            "diff": 8.55
+            "league": 225.31,
+            "diff": 8.58
           },
           "avg_total_fta": {
             "value": 48.72,
-            "league": 48.01,
-            "diff": 0.71
+            "league": 47.96,
+            "diff": 0.76
           },
           "avg_total_pf": {
             "value": 42.22,
-            "league": 42.74,
-            "diff": -0.52
+            "league": 42.72,
+            "diff": -0.5
           },
           "avg_abs_margin": {
             "value": 10.0,
-            "league": 12.46,
-            "diff": -2.46
+            "league": 12.42,
+            "diff": -2.42
           },
           "home_win_pct": {
             "value": 0.33,
@@ -1092,10 +1092,10 @@
       "n_games": 16,
       "slug": "scoot-henderson",
       "pts_with_ref": 16.56,
-      "pts_baseline": 13.28,
-      "pts_swing": 3.28,
-      "fta_swing": 0.79,
-      "pf_swing": 0.2
+      "pts_baseline": 13.25,
+      "pts_swing": 3.31,
+      "fta_swing": 0.8,
+      "pf_swing": 0.19
     },
     {
       "player_id": "1627751",
@@ -1147,21 +1147,10 @@
       "n_games": 25,
       "slug": "aaron-wiggins",
       "pts_with_ref": 11.64,
-      "pts_baseline": 9.02,
-      "pts_swing": 2.62,
+      "pts_baseline": 9.0,
+      "pts_swing": 2.64,
       "fta_swing": -0.1,
       "pf_swing": 0.36
-    },
-    {
-      "player_id": "3936299",
-      "name": "Jamal Murray",
-      "n_games": 24,
-      "slug": "jamal-murray",
-      "pts_with_ref": 24.17,
-      "pts_baseline": 21.76,
-      "pts_swing": 2.41,
-      "fta_swing": 1.86,
-      "pf_swing": 0.05
     },
     {
       "player_id": "4871144",
@@ -1173,6 +1162,17 @@
       "pts_swing": 2.41,
       "fta_swing": 0.2,
       "pf_swing": -0.18
+    },
+    {
+      "player_id": "3936299",
+      "name": "Jamal Murray",
+      "n_games": 24,
+      "slug": "jamal-murray",
+      "pts_with_ref": 24.17,
+      "pts_baseline": 21.79,
+      "pts_swing": 2.38,
+      "fta_swing": 1.86,
+      "pf_swing": 0.05
     },
     {
       "player_id": "203903",
@@ -1307,6 +1307,17 @@
       "pf_swing": 0.48
     },
     {
+      "player_id": "4431767",
+      "name": "Christian Braun",
+      "n_games": 18,
+      "slug": "christian-braun",
+      "pts_with_ref": 11.39,
+      "pts_baseline": 9.89,
+      "pts_swing": 1.5,
+      "fta_swing": -0.79,
+      "pf_swing": -0.0
+    },
+    {
       "player_id": "1628989",
       "name": "Kevin Huerter",
       "n_games": 21,
@@ -1316,17 +1327,6 @@
       "pts_swing": 1.49,
       "fta_swing": 0.11,
       "pf_swing": -0.4
-    },
-    {
-      "player_id": "4431767",
-      "name": "Christian Braun",
-      "n_games": 18,
-      "slug": "christian-braun",
-      "pts_with_ref": 11.39,
-      "pts_baseline": 9.92,
-      "pts_swing": 1.47,
-      "fta_swing": -0.8,
-      "pf_swing": -0.02
     },
     {
       "player_id": "4278594",
@@ -1369,7 +1369,7 @@
       "pts_with_ref": 9.88,
       "pts_baseline": 11.24,
       "pts_swing": -1.36,
-      "fta_swing": -0.23,
+      "fta_swing": -0.24,
       "pf_swing": -0.36
     },
     {
@@ -1576,10 +1576,10 @@
       "n_games": 15,
       "slug": "pascal-siakam",
       "pts_with_ref": 19.53,
-      "pts_baseline": 22.09,
-      "pts_swing": -2.55,
+      "pts_baseline": 22.08,
+      "pts_swing": -2.54,
       "fta_swing": -0.12,
-      "pf_swing": -0.45
+      "pf_swing": -0.46
     },
     {
       "player_id": "1630180",

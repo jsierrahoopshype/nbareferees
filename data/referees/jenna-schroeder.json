@@ -390,7 +390,7 @@
       "expected": {
         "avg_total_points": 226.51,
         "avg_total_fta": 44.88,
-        "avg_total_pf": 38.99,
+        "avg_total_pf": 38.98,
         "avg_abs_margin": 12.37,
         "home_win_pct": 0.55,
         "ot_rate": 0.05
@@ -398,7 +398,7 @@
       "differential": {
         "avg_total_points": -0.36,
         "avg_total_fta": -0.3,
-        "avg_total_pf": -0.76,
+        "avg_total_pf": -0.75,
         "avg_abs_margin": -0.54,
         "home_win_pct": -0.04,
         "ot_rate": 0.0
@@ -415,8 +415,8 @@
       "avg_abs_margin_pctile": 11.02,
       "avg_abs_margin_rank": 114,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 3.15,
-      "home_win_pct_rank": 124,
+      "home_win_pct_pctile": 3.94,
+      "home_win_pct_rank": 123,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 53.54,
       "ot_rate_rank": 60,
@@ -478,23 +478,23 @@
         "rs": {
           "avg_total_points": {
             "value": 224.91,
-            "league": 225.34,
-            "diff": -0.43
+            "league": 225.31,
+            "diff": -0.4
           },
           "avg_total_fta": {
             "value": 50.45,
-            "league": 48.01,
-            "diff": 2.44
+            "league": 47.96,
+            "diff": 2.49
           },
           "avg_total_pf": {
             "value": 42.73,
-            "league": 42.74,
-            "diff": -0.01
+            "league": 42.72,
+            "diff": 0.01
           },
           "avg_abs_margin": {
             "value": 9.27,
-            "league": 12.46,
-            "diff": -3.19
+            "league": 12.42,
+            "diff": -3.15
           },
           "home_win_pct": {
             "value": 0.18,
@@ -1090,10 +1090,10 @@
       "n_games": 20,
       "slug": "luguentz-dort",
       "pts_with_ref": 12.9,
-      "pts_baseline": 11.24,
-      "pts_swing": 1.66,
-      "fta_swing": 0.52,
-      "pf_swing": -0.04
+      "pts_baseline": 11.25,
+      "pts_swing": 1.65,
+      "fta_swing": 0.51,
+      "pf_swing": -0.03
     },
     {
       "player_id": "203937",
@@ -1272,17 +1272,6 @@
       "pf_swing": -0.41
     },
     {
-      "player_id": "203999",
-      "name": "Nikola Jokic",
-      "n_games": 19,
-      "slug": "nikola-jokic",
-      "pts_with_ref": 26.74,
-      "pts_baseline": 26.0,
-      "pts_swing": 0.74,
-      "fta_swing": -0.12,
-      "pf_swing": -0.3
-    },
-    {
       "player_id": "4066383",
       "name": "Miles Bridges",
       "n_games": 18,
@@ -1292,6 +1281,17 @@
       "pts_swing": 0.72,
       "fta_swing": 0.03,
       "pf_swing": 0.09
+    },
+    {
+      "player_id": "203999",
+      "name": "Nikola Jokic",
+      "n_games": 19,
+      "slug": "nikola-jokic",
+      "pts_with_ref": 26.74,
+      "pts_baseline": 26.01,
+      "pts_swing": 0.72,
+      "fta_swing": -0.12,
+      "pf_swing": -0.3
     },
     {
       "player_id": "4395630",
@@ -1563,9 +1563,9 @@
       "n_games": 16,
       "slug": "aaron-wiggins",
       "pts_with_ref": 5.94,
-      "pts_baseline": 9.32,
-      "pts_swing": -3.38,
-      "fta_swing": -0.45,
+      "pts_baseline": 9.29,
+      "pts_swing": -3.35,
+      "fta_swing": -0.46,
       "pf_swing": -0.29
     }
   ],
