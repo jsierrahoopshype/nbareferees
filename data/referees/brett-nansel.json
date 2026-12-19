@@ -418,7 +418,7 @@
       "ot_games": 22,
       "ot_rate": 0.05,
       "expected": {
-        "avg_total_points": 222.44,
+        "avg_total_points": 222.45,
         "avg_total_fta": 44.98,
         "avg_total_pf": 39.47,
         "avg_abs_margin": 11.92,
@@ -426,7 +426,7 @@
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 0.88,
+        "avg_total_points": 0.87,
         "avg_total_fta": 0.55,
         "avg_total_pf": -0.09,
         "avg_abs_margin": 0.55,
@@ -508,23 +508,23 @@
         "rs": {
           "avg_total_points": {
             "value": 224.15,
-            "league": 225.31,
-            "diff": -1.16
+            "league": 225.44,
+            "diff": -1.29
           },
           "avg_total_fta": {
             "value": 48.77,
-            "league": 47.96,
-            "diff": 0.81
+            "league": 48.01,
+            "diff": 0.76
           },
           "avg_total_pf": {
             "value": 44.23,
-            "league": 42.72,
-            "diff": 1.51
+            "league": 42.7,
+            "diff": 1.53
           },
           "avg_abs_margin": {
             "value": 14.0,
-            "league": 12.42,
-            "diff": 1.58
+            "league": 12.35,
+            "diff": 1.65
           },
           "home_win_pct": {
             "value": 0.46,
@@ -1309,8 +1309,8 @@
       "n_games": 22,
       "slug": "shai-gilgeous-alexander",
       "pts_with_ref": 30.0,
-      "pts_baseline": 26.82,
-      "pts_swing": 3.18,
+      "pts_baseline": 26.8,
+      "pts_swing": 3.2,
       "fta_swing": -0.24,
       "pf_swing": 0.09
     },
@@ -1321,9 +1321,9 @@
       "slug": "donovan-mitchell",
       "pts_with_ref": 28.24,
       "pts_baseline": 25.29,
-      "pts_swing": 2.95,
+      "pts_swing": 2.94,
       "fta_swing": 0.38,
-      "pf_swing": -0.17
+      "pf_swing": -0.18
     },
     {
       "player_id": "203468",
@@ -1507,8 +1507,8 @@
       "n_games": 23,
       "slug": "tim-hardaway-jr",
       "pts_with_ref": 15.61,
-      "pts_baseline": 13.61,
-      "pts_swing": 2.0,
+      "pts_baseline": 13.64,
+      "pts_swing": 1.96,
       "fta_swing": 0.16,
       "pf_swing": -0.31
     },
@@ -1551,9 +1551,9 @@
       "n_games": 19,
       "slug": "karl-anthony-towns",
       "pts_with_ref": 25.26,
-      "pts_baseline": 23.37,
-      "pts_swing": 1.89,
-      "fta_swing": -0.07,
+      "pts_baseline": 23.38,
+      "pts_swing": 1.88,
+      "fta_swing": -0.08,
       "pf_swing": 0.8
     },
     {
@@ -1562,10 +1562,10 @@
       "n_games": 17,
       "slug": "darius-garland",
       "pts_with_ref": 21.53,
-      "pts_baseline": 19.67,
-      "pts_swing": 1.86,
-      "fta_swing": -0.04,
-      "pf_swing": -0.45
+      "pts_baseline": 19.65,
+      "pts_swing": 1.88,
+      "fta_swing": -0.02,
+      "pf_swing": -0.44
     },
     {
       "player_id": "1628978",
@@ -1595,8 +1595,8 @@
       "n_games": 25,
       "slug": "john-collins",
       "pts_with_ref": 14.52,
-      "pts_baseline": 16.29,
-      "pts_swing": -1.77,
+      "pts_baseline": 16.3,
+      "pts_swing": -1.78,
       "fta_swing": -0.68,
       "pf_swing": 0.33
     },
@@ -1606,10 +1606,21 @@
       "n_games": 20,
       "slug": "josh-hart",
       "pts_with_ref": 8.2,
-      "pts_baseline": 10.0,
-      "pts_swing": -1.8,
-      "fta_swing": 0.07,
+      "pts_baseline": 9.99,
+      "pts_swing": -1.79,
+      "fta_swing": 0.08,
       "pf_swing": -0.07
+    },
+    {
+      "player_id": "1627742",
+      "name": "Brandon Ingram",
+      "n_games": 15,
+      "slug": "brandon-ingram",
+      "pts_with_ref": 15.53,
+      "pts_baseline": 17.36,
+      "pts_swing": -1.82,
+      "fta_swing": -0.4,
+      "pf_swing": 0.67
     },
     {
       "player_id": "6589",
@@ -1621,17 +1632,6 @@
       "pts_swing": -1.84,
       "fta_swing": -0.76,
       "pf_swing": -0.05
-    },
-    {
-      "player_id": "1627742",
-      "name": "Brandon Ingram",
-      "n_games": 15,
-      "slug": "brandon-ingram",
-      "pts_with_ref": 15.53,
-      "pts_baseline": 17.44,
-      "pts_swing": -1.91,
-      "fta_swing": -0.42,
-      "pf_swing": 0.65
     },
     {
       "player_id": "203915",
@@ -1773,7 +1773,7 @@
       "pts_with_ref": 9.89,
       "pts_baseline": 12.96,
       "pts_swing": -3.07,
-      "fta_swing": -0.05,
+      "fta_swing": -0.06,
       "pf_swing": -0.05
     },
     {

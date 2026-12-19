@@ -500,7 +500,7 @@
       "ot_games": 77,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 207.41,
+        "avg_total_points": 207.42,
         "avg_total_fta": 46.87,
         "avg_total_pf": 40.83,
         "avg_abs_margin": 11.29,
@@ -508,7 +508,7 @@
         "ot_rate": 0.06
       },
       "differential": {
-        "avg_total_points": 0.56,
+        "avg_total_points": 0.55,
         "avg_total_fta": -0.6,
         "avg_total_pf": -0.65,
         "avg_abs_margin": 0.34,
@@ -527,8 +527,8 @@
       "avg_abs_margin_pctile": 75.59,
       "avg_abs_margin_rank": 32,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 66.93,
-      "home_win_pct_rank": 43,
+      "home_win_pct_pctile": 67.72,
+      "home_win_pct_rank": 42,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 62.99,
       "ot_rate_rank": 48,
@@ -590,23 +590,23 @@
         "rs": {
           "avg_total_points": {
             "value": 224.45,
-            "league": 225.31,
-            "diff": -0.86
+            "league": 225.44,
+            "diff": -0.99
           },
           "avg_total_fta": {
             "value": 45.65,
-            "league": 47.96,
-            "diff": -2.31
+            "league": 48.01,
+            "diff": -2.36
           },
           "avg_total_pf": {
             "value": 40.9,
-            "league": 42.72,
-            "diff": -1.82
+            "league": 42.7,
+            "diff": -1.8
           },
           "avg_abs_margin": {
             "value": 14.75,
-            "league": 12.42,
-            "diff": 2.33
+            "league": 12.35,
+            "diff": 2.4
           },
           "home_win_pct": {
             "value": 0.5,
@@ -2446,10 +2446,10 @@
       "n_games": 26,
       "slug": "grayson-allen",
       "pts_with_ref": 13.62,
-      "pts_baseline": 10.47,
-      "pts_swing": 3.15,
+      "pts_baseline": 10.49,
+      "pts_swing": 3.12,
       "fta_swing": 0.91,
-      "pf_swing": 0.23
+      "pf_swing": 0.22
     },
     {
       "player_id": "1629630",
@@ -2699,10 +2699,10 @@
       "n_games": 35,
       "slug": "jalen-brunson",
       "pts_with_ref": 21.97,
-      "pts_baseline": 19.83,
+      "pts_baseline": 19.84,
       "pts_swing": 2.14,
-      "fta_swing": 0.5,
-      "pf_swing": -0.02
+      "fta_swing": 0.49,
+      "pf_swing": -0.03
     },
     {
       "player_id": "202718",
@@ -2722,9 +2722,9 @@
       "slug": "donovan-mitchell",
       "pts_with_ref": 26.9,
       "pts_baseline": 24.85,
-      "pts_swing": 2.05,
-      "fta_swing": 0.09,
-      "pf_swing": 0.03
+      "pts_swing": 2.04,
+      "fta_swing": 0.1,
+      "pf_swing": 0.02
     },
     {
       "player_id": "201579",
@@ -2738,6 +2738,17 @@
       "pf_swing": -0.29
     },
     {
+      "player_id": "1628415",
+      "name": "Dillon Brooks",
+      "n_games": 23,
+      "slug": "dillon-brooks",
+      "pts_with_ref": 16.83,
+      "pts_baseline": 14.84,
+      "pts_swing": 1.99,
+      "fta_swing": 0.23,
+      "pf_swing": -0.57
+    },
+    {
       "player_id": "224",
       "name": "Eddie Jones",
       "n_games": 23,
@@ -2749,15 +2760,15 @@
       "pf_swing": -0.61
     },
     {
-      "player_id": "1628415",
-      "name": "Dillon Brooks",
-      "n_games": 23,
-      "slug": "dillon-brooks",
-      "pts_with_ref": 16.83,
-      "pts_baseline": 14.86,
-      "pts_swing": 1.97,
-      "fta_swing": 0.23,
-      "pf_swing": -0.58
+      "player_id": "4397688",
+      "name": "Trey Murphy III",
+      "n_games": 15,
+      "slug": "trey-murphy-iii",
+      "pts_with_ref": 17.47,
+      "pts_baseline": 15.51,
+      "pts_swing": 1.96,
+      "fta_swing": 0.18,
+      "pf_swing": -0.06
     },
     {
       "player_id": "101128",
@@ -2780,17 +2791,6 @@
       "pts_swing": 1.94,
       "fta_swing": 0.32,
       "pf_swing": 0.16
-    },
-    {
-      "player_id": "1627736",
-      "name": "Malik Beasley",
-      "n_games": 35,
-      "slug": "malik-beasley",
-      "pts_with_ref": 9.06,
-      "pts_baseline": 10.99,
-      "pts_swing": -1.94,
-      "fta_swing": -0.25,
-      "pf_swing": -0.3
     },
     {
       "player_id": "203516",
@@ -2842,8 +2842,8 @@
       "n_games": 27,
       "slug": "desmond-bane",
       "pts_with_ref": 15.67,
-      "pts_baseline": 18.08,
-      "pts_swing": -2.42,
+      "pts_baseline": 18.06,
+      "pts_swing": -2.4,
       "fta_swing": 0.2,
       "pf_swing": -0.03
     },
@@ -2920,7 +2920,7 @@
       "slug": "dejounte-murray",
       "pts_with_ref": 12.11,
       "pts_baseline": 15.14,
-      "pts_swing": -3.04,
+      "pts_swing": -3.03,
       "fta_swing": -0.97,
       "pf_swing": -0.45
     },
@@ -2930,10 +2930,10 @@
       "n_games": 17,
       "slug": "austin-reaves",
       "pts_with_ref": 14.82,
-      "pts_baseline": 17.99,
-      "pts_swing": -3.17,
+      "pts_baseline": 18.05,
+      "pts_swing": -3.22,
       "fta_swing": -1.31,
-      "pf_swing": -0.23
+      "pf_swing": -0.21
     },
     {
       "player_id": "4395712",

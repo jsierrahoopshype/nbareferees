@@ -14,16 +14,16 @@
     ],
     "first_season": "2022-23",
     "last_season": "2026-27",
-    "games_total": 107,
-    "games_rs": 107,
+    "games_total": 108,
+    "games_rs": 108,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 107,
+    "quality_total": 108,
     "seasons_active": 5,
-    "quality_per_season": 21.4,
+    "quality_per_season": 21.6,
     "per_season": {
       "2022-23": {
         "rs": 7,
@@ -50,10 +50,10 @@
         "total": 14
       },
       "2026-27": {
-        "rs": 11,
+        "rs": 12,
         "po": 0,
         "pi": 0,
-        "total": 11
+        "total": 12
       }
     }
   },
@@ -107,6 +107,16 @@
       "home_games": 6,
       "home_wins": 4,
       "avg_margin_for_team": -0.8
+    },
+    {
+      "team_abbr": "MIN",
+      "games": 9,
+      "wins": 4,
+      "losses": 5,
+      "win_pct": 0.44,
+      "home_games": 4,
+      "home_wins": 1,
+      "avg_margin_for_team": 1.33
     },
     {
       "team_abbr": "ATL",
@@ -169,16 +179,6 @@
       "avg_margin_for_team": 3.88
     },
     {
-      "team_abbr": "MIN",
-      "games": 8,
-      "wins": 4,
-      "losses": 4,
-      "win_pct": 0.5,
-      "home_games": 3,
-      "home_wins": 1,
-      "avg_margin_for_team": 3.38
-    },
-    {
       "team_abbr": "ORL",
       "games": 8,
       "wins": 5,
@@ -239,6 +239,16 @@
       "avg_margin_for_team": -2.0
     },
     {
+      "team_abbr": "LAL",
+      "games": 7,
+      "wins": 5,
+      "losses": 2,
+      "win_pct": 0.71,
+      "home_games": 3,
+      "home_wins": 2,
+      "avg_margin_for_team": 9.14
+    },
+    {
       "team_abbr": "CLE",
       "games": 7,
       "wins": 6,
@@ -267,16 +277,6 @@
       "home_games": 2,
       "home_wins": 1,
       "avg_margin_for_team": -4.14
-    },
-    {
-      "team_abbr": "LAL",
-      "games": 6,
-      "wins": 4,
-      "losses": 2,
-      "win_pct": 0.67,
-      "home_games": 3,
-      "home_wins": 2,
-      "avg_margin_for_team": 8.17
     },
     {
       "team_abbr": "DEN",
@@ -361,28 +361,28 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 107,
-      "n_boxscore": 107,
-      "avg_total_points": 229.12,
-      "avg_total_fta": 44.44,
-      "avg_total_pf": 38.11,
+      "n": 108,
+      "n_boxscore": 108,
+      "avg_total_points": 229.29,
+      "avg_total_fta": 44.46,
+      "avg_total_pf": 38.13,
       "home_win_pct": 0.51,
-      "avg_abs_margin": 12.21,
+      "avg_abs_margin": 12.23,
       "ot_games": 12,
       "ot_rate": 0.11,
       "expected": {
-        "avg_total_points": 227.63,
-        "avg_total_fta": 44.55,
-        "avg_total_pf": 38.34,
-        "avg_abs_margin": 12.6,
+        "avg_total_points": 227.62,
+        "avg_total_fta": 44.59,
+        "avg_total_pf": 38.38,
+        "avg_abs_margin": 12.59,
         "home_win_pct": 0.54,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 1.49,
-        "avg_total_fta": -0.11,
-        "avg_total_pf": -0.23,
-        "avg_abs_margin": -0.39,
+        "avg_total_points": 1.67,
+        "avg_total_fta": -0.13,
+        "avg_total_pf": -0.25,
+        "avg_abs_margin": -0.36,
         "home_win_pct": -0.03,
         "ot_rate": 0.06
       },
@@ -454,40 +454,40 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 11,
+      "games_rs": 12,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 230.18,
-            "league": 225.31,
-            "diff": 4.87
+            "value": 231.58,
+            "league": 225.44,
+            "diff": 6.14
           },
           "avg_total_fta": {
-            "value": 48.73,
-            "league": 47.96,
-            "diff": 0.77
+            "value": 48.58,
+            "league": 48.01,
+            "diff": 0.57
           },
           "avg_total_pf": {
-            "value": 43.36,
-            "league": 42.72,
-            "diff": 0.64
+            "value": 43.08,
+            "league": 42.7,
+            "diff": 0.38
           },
           "avg_abs_margin": {
-            "value": 10.0,
-            "league": 12.42,
-            "diff": -2.42
+            "value": 10.42,
+            "league": 12.35,
+            "diff": -1.93
           },
           "home_win_pct": {
-            "value": 0.55,
+            "value": 0.5,
             "league": 0.51,
-            "diff": 0.04
+            "diff": -0.01
           },
           "ot_rate": {
-            "value": 0.18,
+            "value": 0.17,
             "league": 0.04,
-            "diff": 0.14
+            "diff": 0.13
           }
         }
       }
@@ -754,6 +754,15 @@
       "player_slug": "andrew-wiggins"
     },
     {
+      "player_name": "Luka Doncic",
+      "pts": 42,
+      "team_abbr": "LAL",
+      "opp_abbr": "MIN",
+      "game_date": "2026-12-18",
+      "game_id": "401910142",
+      "player_slug": "luka-doncic"
+    },
+    {
       "player_name": "Dejounte Murray",
       "pts": 41,
       "team_abbr": "ATL",
@@ -869,15 +878,6 @@
       "game_date": "2023-12-23",
       "game_id": "401585016",
       "player_slug": "jalen-brunson"
-    },
-    {
-      "player_name": "Zion Williamson",
-      "pts": 36,
-      "team_abbr": "NOP",
-      "opp_abbr": "WAS",
-      "game_date": "2024-02-14",
-      "game_id": "401585412",
-      "player_slug": "zion-williamson"
     }
   ],
   "player_swings": [],

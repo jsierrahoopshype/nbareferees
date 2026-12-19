@@ -442,18 +442,18 @@
       "ot_games": 49,
       "ot_rate": 0.07,
       "expected": {
-        "avg_total_points": 214.51,
+        "avg_total_points": 214.52,
         "avg_total_fta": 45.07,
         "avg_total_pf": 39.58,
-        "avg_abs_margin": 11.63,
+        "avg_abs_margin": 11.62,
         "home_win_pct": 0.57,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 1.85,
+        "avg_total_points": 1.84,
         "avg_total_fta": 0.0,
         "avg_total_pf": 0.21,
-        "avg_abs_margin": 0.53,
+        "avg_abs_margin": 0.54,
         "home_win_pct": 0.0,
         "ot_rate": 0.02
       },
@@ -463,14 +463,14 @@
       "avg_total_fta_pctile": 49.61,
       "avg_total_fta_rank": 65,
       "avg_total_fta_qualifying": 128,
-      "avg_total_pf_pctile": 60.63,
-      "avg_total_pf_rank": 51,
+      "avg_total_pf_pctile": 61.42,
+      "avg_total_pf_rank": 50,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 85.83,
-      "avg_abs_margin_rank": 19,
+      "avg_abs_margin_pctile": 86.61,
+      "avg_abs_margin_rank": 18,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 33.86,
-      "home_win_pct_rank": 85,
+      "home_win_pct_pctile": 34.65,
+      "home_win_pct_rank": 84,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 93.7,
       "ot_rate_rank": 9,
@@ -532,23 +532,23 @@
         "rs": {
           "avg_total_points": {
             "value": 226.95,
-            "league": 225.31,
-            "diff": 1.64
+            "league": 225.44,
+            "diff": 1.51
           },
           "avg_total_fta": {
             "value": 50.05,
-            "league": 47.96,
-            "diff": 2.09
+            "league": 48.01,
+            "diff": 2.04
           },
           "avg_total_pf": {
             "value": 43.95,
-            "league": 42.72,
-            "diff": 1.23
+            "league": 42.7,
+            "diff": 1.25
           },
           "avg_abs_margin": {
             "value": 14.05,
-            "league": 12.42,
-            "diff": 1.63
+            "league": 12.35,
+            "diff": 1.7
           },
           "home_win_pct": {
             "value": 0.3,
@@ -1903,7 +1903,7 @@
       "n_games": 34,
       "slug": "karl-anthony-towns",
       "pts_with_ref": 24.29,
-      "pts_baseline": 22.34,
+      "pts_baseline": 22.35,
       "pts_swing": 1.95,
       "fta_swing": 0.66,
       "pf_swing": 0.08
@@ -1958,10 +1958,10 @@
       "n_games": 18,
       "slug": "peyton-watson",
       "pts_with_ref": 9.56,
-      "pts_baseline": 7.67,
-      "pts_swing": 1.88,
-      "fta_swing": -0.39,
-      "pf_swing": 0.65
+      "pts_baseline": 7.7,
+      "pts_swing": 1.85,
+      "fta_swing": -0.4,
+      "pf_swing": 0.66
     },
     {
       "player_id": "201977",
@@ -2090,9 +2090,9 @@
       "n_games": 17,
       "slug": "jaden-mcdaniels",
       "pts_with_ref": 10.24,
-      "pts_baseline": 12.42,
-      "pts_swing": -2.19,
-      "fta_swing": -0.51,
+      "pts_baseline": 12.45,
+      "pts_swing": -2.22,
+      "fta_swing": -0.5,
       "pf_swing": 0.19
     },
     {
@@ -2101,9 +2101,9 @@
       "n_games": 40,
       "slug": "devin-booker",
       "pts_with_ref": 22.45,
-      "pts_baseline": 24.67,
-      "pts_swing": -2.22,
-      "fta_swing": -0.03,
+      "pts_baseline": 24.68,
+      "pts_swing": -2.23,
+      "fta_swing": -0.04,
       "pf_swing": -0.31
     },
     {
@@ -2145,9 +2145,9 @@
       "n_games": 23,
       "slug": "fred-vanvleet",
       "pts_with_ref": 10.52,
-      "pts_baseline": 12.96,
-      "pts_swing": -2.44,
-      "fta_swing": -0.25,
+      "pts_baseline": 12.95,
+      "pts_swing": -2.43,
+      "fta_swing": -0.26,
       "pf_swing": -0.17
     },
     {
@@ -2167,9 +2167,9 @@
       "n_games": 23,
       "slug": "domantas-sabonis",
       "pts_with_ref": 13.35,
-      "pts_baseline": 15.94,
-      "pts_swing": -2.6,
-      "fta_swing": 0.04,
+      "pts_baseline": 15.97,
+      "pts_swing": -2.62,
+      "fta_swing": 0.05,
       "pf_swing": -0.52
     },
     {
@@ -2178,10 +2178,21 @@
       "n_games": 25,
       "slug": "luka-doncic",
       "pts_with_ref": 25.76,
-      "pts_baseline": 28.5,
-      "pts_swing": -2.74,
+      "pts_baseline": 28.51,
+      "pts_swing": -2.75,
       "fta_swing": -1.14,
       "pf_swing": 0.23
+    },
+    {
+      "player_id": "4396907",
+      "name": "Darius Garland",
+      "n_games": 16,
+      "slug": "darius-garland",
+      "pts_with_ref": 17.31,
+      "pts_baseline": 20.07,
+      "pts_swing": -2.76,
+      "fta_swing": -1.26,
+      "pf_swing": -0.18
     },
     {
       "player_id": "4683021",
@@ -2193,17 +2204,6 @@
       "pts_swing": -2.76,
       "fta_swing": -0.15,
       "pf_swing": -0.49
-    },
-    {
-      "player_id": "4396907",
-      "name": "Darius Garland",
-      "n_games": 16,
-      "slug": "darius-garland",
-      "pts_with_ref": 17.31,
-      "pts_baseline": 20.1,
-      "pts_swing": -2.79,
-      "fta_swing": -1.29,
-      "pf_swing": -0.19
     },
     {
       "player_id": "201155",
