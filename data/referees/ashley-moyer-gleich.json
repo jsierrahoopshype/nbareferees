@@ -397,7 +397,7 @@
         "avg_total_points": 226.81,
         "avg_total_fta": 45.52,
         "avg_total_pf": 39.61,
-        "avg_abs_margin": 12.13,
+        "avg_abs_margin": 12.12,
         "home_win_pct": 0.55,
         "ot_rate": 0.05
       },
@@ -405,7 +405,7 @@
         "avg_total_points": -1.05,
         "avg_total_fta": -0.54,
         "avg_total_pf": -0.74,
-        "avg_abs_margin": -0.18,
+        "avg_abs_margin": -0.17,
         "home_win_pct": -0.01,
         "ot_rate": 0.0
       },
@@ -418,14 +418,14 @@
       "avg_total_pf_pctile": 18.9,
       "avg_total_pf_rank": 104,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 33.86,
-      "avg_abs_margin_rank": 85,
+      "avg_abs_margin_pctile": 34.65,
+      "avg_abs_margin_rank": 84,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 33.07,
-      "home_win_pct_rank": 86,
+      "home_win_pct_pctile": 32.28,
+      "home_win_pct_rank": 87,
       "home_win_pct_qualifying": 128,
-      "ot_rate_pctile": 74.02,
-      "ot_rate_rank": 34,
+      "ot_rate_pctile": 73.23,
+      "ot_rate_rank": 35,
       "ot_rate_qualifying": 128
     },
     "po": {
@@ -484,13 +484,13 @@
         "rs": {
           "avg_total_points": {
             "value": 218.53,
-            "league": 225.44,
-            "diff": -6.91
+            "league": 225.37,
+            "diff": -6.84
           },
           "avg_total_fta": {
             "value": 45.47,
-            "league": 48.01,
-            "diff": -2.54
+            "league": 48.0,
+            "diff": -2.53
           },
           "avg_total_pf": {
             "value": 41.41,
@@ -499,8 +499,8 @@
           },
           "avg_abs_margin": {
             "value": 9.94,
-            "league": 12.35,
-            "diff": -2.41
+            "league": 12.34,
+            "diff": -2.4
           },
           "home_win_pct": {
             "value": 0.47,
@@ -1114,8 +1114,8 @@
       "n_games": 15,
       "slug": "dennis-schroder",
       "pts_with_ref": 16.47,
-      "pts_baseline": 14.22,
-      "pts_swing": 2.25,
+      "pts_baseline": 14.19,
+      "pts_swing": 2.27,
       "fta_swing": 0.71,
       "pf_swing": 0.22
     },
@@ -1126,8 +1126,8 @@
       "slug": "patrick-williams",
       "pts_with_ref": 11.29,
       "pts_baseline": 9.12,
-      "pts_swing": 2.18,
-      "fta_swing": -0.04,
+      "pts_swing": 2.17,
+      "fta_swing": -0.03,
       "pf_swing": 0.17
     },
     {
@@ -1304,7 +1304,7 @@
       "pts_baseline": 7.45,
       "pts_swing": 1.11,
       "fta_swing": 0.51,
-      "pf_swing": -0.15
+      "pf_swing": -0.14
     },
     {
       "player_id": "1627741",
@@ -1312,10 +1312,10 @@
       "n_games": 19,
       "slug": "buddy-hield",
       "pts_with_ref": 15.37,
-      "pts_baseline": 14.32,
-      "pts_swing": 1.05,
+      "pts_baseline": 14.3,
+      "pts_swing": 1.07,
       "fta_swing": -0.34,
-      "pf_swing": 0.11
+      "pf_swing": 0.1
     },
     {
       "player_id": "201959",
@@ -1356,8 +1356,8 @@
       "n_games": 17,
       "slug": "nic-claxton",
       "pts_with_ref": 11.53,
-      "pts_baseline": 10.56,
-      "pts_swing": 0.97,
+      "pts_baseline": 10.55,
+      "pts_swing": 0.98,
       "fta_swing": 0.39,
       "pf_swing": -0.49
     },
@@ -1378,9 +1378,9 @@
       "n_games": 21,
       "slug": "grant-williams",
       "pts_with_ref": 7.95,
-      "pts_baseline": 7.12,
-      "pts_swing": 0.83,
-      "fta_swing": -0.16,
+      "pts_baseline": 7.11,
+      "pts_swing": 0.85,
+      "fta_swing": -0.15,
       "pf_swing": 0.22
     },
     {
@@ -1395,17 +1395,6 @@
       "pf_swing": 0.11
     },
     {
-      "player_id": "1629632",
-      "name": "Coby White",
-      "n_games": 25,
-      "slug": "coby-white",
-      "pts_with_ref": 14.16,
-      "pts_baseline": 15.05,
-      "pts_swing": -0.89,
-      "fta_swing": -0.29,
-      "pf_swing": 0.21
-    },
-    {
       "player_id": "1628398",
       "name": "Kyle Kuzma",
       "n_games": 17,
@@ -1417,12 +1406,23 @@
       "pf_swing": -0.08
     },
     {
+      "player_id": "1629632",
+      "name": "Coby White",
+      "n_games": 25,
+      "slug": "coby-white",
+      "pts_with_ref": 14.16,
+      "pts_baseline": 15.1,
+      "pts_swing": -0.94,
+      "fta_swing": -0.3,
+      "pf_swing": 0.21
+    },
+    {
       "player_id": "202696",
       "name": "Nikola Vucevic",
       "n_games": 23,
       "slug": "nikola-vucevic",
       "pts_with_ref": 16.57,
-      "pts_baseline": 17.54,
+      "pts_baseline": 17.53,
       "pts_swing": -0.97,
       "fta_swing": -0.21,
       "pf_swing": 0.09

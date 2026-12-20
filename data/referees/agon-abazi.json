@@ -11,16 +11,16 @@
     ],
     "first_season": "2024-25",
     "last_season": "2026-27",
-    "games_total": 7,
-    "games_rs": 7,
+    "games_total": 8,
+    "games_rs": 8,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 7,
+    "quality_total": 8,
     "seasons_active": 3,
-    "quality_per_season": 2.33,
+    "quality_per_season": 2.67,
     "per_season": {
       "2024-25": {
         "rs": 2,
@@ -35,10 +35,10 @@
         "total": 2
       },
       "2026-27": {
-        "rs": 3,
+        "rs": 4,
         "po": 0,
         "pi": 0,
-        "total": 3
+        "total": 4
       }
     }
   },
@@ -162,33 +162,53 @@
       "home_games": 0,
       "home_wins": 0,
       "avg_margin_for_team": -26.0
+    },
+    {
+      "team_abbr": "DAL",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 1,
+      "home_wins": 1,
+      "avg_margin_for_team": 21.0
+    },
+    {
+      "team_abbr": "CHI",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": -21.0
     }
   ],
   "whistle_profile": {
     "rs": {
-      "n": 7,
-      "n_boxscore": 7,
-      "avg_total_points": 227.29,
-      "avg_total_fta": 43.14,
-      "avg_total_pf": 41.14,
-      "home_win_pct": 0.43,
-      "avg_abs_margin": 14.43,
+      "n": 8,
+      "n_boxscore": 8,
+      "avg_total_points": 228.25,
+      "avg_total_fta": 44.62,
+      "avg_total_pf": 41.38,
+      "home_win_pct": 0.5,
+      "avg_abs_margin": 15.25,
       "ot_games": 0,
       "ot_rate": 0.0,
       "expected": {
-        "avg_total_points": 227.23,
-        "avg_total_fta": 46.36,
-        "avg_total_pf": 40.26,
-        "avg_abs_margin": 12.7,
+        "avg_total_points": 226.98,
+        "avg_total_fta": 46.56,
+        "avg_total_pf": 40.56,
+        "avg_abs_margin": 12.65,
         "home_win_pct": 0.53,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": 0.06,
-        "avg_total_fta": -3.22,
-        "avg_total_pf": 0.88,
-        "avg_abs_margin": 1.73,
-        "home_win_pct": -0.1,
+        "avg_total_points": 1.27,
+        "avg_total_fta": -1.94,
+        "avg_total_pf": 0.82,
+        "avg_abs_margin": 2.6,
+        "home_win_pct": -0.03,
         "ot_rate": -0.04
       },
       "avg_total_points_qualifying": 128,
@@ -259,35 +279,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 3,
+      "games_rs": 4,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 235.67,
-            "league": 225.44,
-            "diff": 10.23
+            "value": 235.5,
+            "league": 225.37,
+            "diff": 10.13
           },
           "avg_total_fta": {
-            "value": 42.0,
-            "league": 48.01,
-            "diff": -6.01
+            "value": 45.25,
+            "league": 48.0,
+            "diff": -2.75
           },
           "avg_total_pf": {
-            "value": 40.33,
+            "value": 41.0,
             "league": 42.7,
-            "diff": -2.37
+            "diff": -1.7
           },
           "avg_abs_margin": {
-            "value": 18.33,
-            "league": 12.35,
-            "diff": 5.98
+            "value": 19.0,
+            "league": 12.34,
+            "diff": 6.66
           },
           "home_win_pct": {
-            "value": 0.33,
+            "value": 0.5,
             "league": 0.51,
-            "diff": -0.18
+            "diff": -0.01
           },
           "ot_rate": {
             "value": 0.0,
@@ -379,6 +399,15 @@
     }
   ],
   "top_performances": [
+    {
+      "player_name": "Cooper Flagg",
+      "pts": 48,
+      "team_abbr": "DAL",
+      "opp_abbr": "CHI",
+      "game_date": "2026-12-19",
+      "game_id": "401910147",
+      "player_slug": "cooper-flagg"
+    },
     {
       "player_name": "Donovan Mitchell",
       "pts": 46,
@@ -560,6 +589,15 @@
       "player_slug": "ayo-dosunmu"
     },
     {
+      "player_name": "Tre Jones",
+      "pts": 23,
+      "team_abbr": "CHI",
+      "opp_abbr": "DAL",
+      "game_date": "2026-12-19",
+      "game_id": "401910147",
+      "player_slug": "tre-jones"
+    },
+    {
       "player_name": "Jamal Murray",
       "pts": 22,
       "team_abbr": "DEN",
@@ -585,24 +623,6 @@
       "game_date": "2026-11-04",
       "game_id": "401909927",
       "player_slug": "pascal-siakam"
-    },
-    {
-      "player_name": "Rui Hachimura",
-      "pts": 20,
-      "team_abbr": "LAC",
-      "opp_abbr": "UTA",
-      "game_date": "2026-11-17",
-      "game_id": "401910006",
-      "player_slug": "rui-hachimura"
-    },
-    {
-      "player_name": "Darius Garland",
-      "pts": 20,
-      "team_abbr": "LAC",
-      "opp_abbr": "UTA",
-      "game_date": "2026-11-17",
-      "game_id": "401910006",
-      "player_slug": "darius-garland"
     }
   ],
   "player_swings": [],
@@ -614,23 +634,23 @@
       "games": 2
     },
     {
+      "name": "Marc Davis",
+      "slug": "marc-davis",
+      "games": 2
+    },
+    {
       "name": "Andy Nagy",
       "slug": "andy-nagy",
       "games": 1
     },
     {
+      "name": "Brent Barnaky",
+      "slug": "brent-barnaky",
+      "games": 1
+    },
+    {
       "name": "Ed Malloy",
       "slug": "ed-malloy",
-      "games": 1
-    },
-    {
-      "name": "Jacyn Goble",
-      "slug": "jacyn-goble",
-      "games": 1
-    },
-    {
-      "name": "James Williams",
-      "slug": "james-williams",
       "games": 1
     }
   ]

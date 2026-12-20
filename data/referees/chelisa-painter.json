@@ -11,16 +11,16 @@
     ],
     "first_season": "2025-26",
     "last_season": "2026-27",
-    "games_total": 13,
-    "games_rs": 13,
+    "games_total": 14,
+    "games_rs": 14,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 13,
+    "quality_total": 14,
     "seasons_active": 2,
-    "quality_per_season": 6.5,
+    "quality_per_season": 7.0,
     "per_season": {
       "2025-26": {
         "rs": 3,
@@ -29,10 +29,10 @@
         "total": 3
       },
       "2026-27": {
-        "rs": 10,
+        "rs": 11,
         "po": 0,
         "pi": 0,
-        "total": 10
+        "total": 11
       }
     }
   },
@@ -46,6 +46,16 @@
       "home_games": 2,
       "home_wins": 1,
       "avg_margin_for_team": -6.33
+    },
+    {
+      "team_abbr": "LAL",
+      "games": 3,
+      "wins": 3,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 10.67
     },
     {
       "team_abbr": "ORL",
@@ -88,14 +98,14 @@
       "avg_margin_for_team": 6.5
     },
     {
-      "team_abbr": "LAL",
+      "team_abbr": "DEN",
       "games": 2,
-      "wins": 2,
-      "losses": 0,
-      "win_pct": 1.0,
-      "home_games": 0,
-      "home_wins": 0,
-      "avg_margin_for_team": 12.0
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 0.5,
+      "home_games": 2,
+      "home_wins": 1,
+      "avg_margin_for_team": -2.0
     },
     {
       "team_abbr": "WAS",
@@ -178,16 +188,6 @@
       "avg_margin_for_team": -11.0
     },
     {
-      "team_abbr": "DEN",
-      "games": 1,
-      "wins": 1,
-      "losses": 0,
-      "win_pct": 1.0,
-      "home_games": 1,
-      "home_wins": 1,
-      "avg_margin_for_team": 4.0
-    },
-    {
       "team_abbr": "BOS",
       "games": 1,
       "wins": 0,
@@ -230,29 +230,29 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 13,
-      "n_boxscore": 13,
-      "avg_total_points": 222.69,
-      "avg_total_fta": 51.08,
-      "avg_total_pf": 43.08,
-      "home_win_pct": 0.46,
-      "avg_abs_margin": 9.77,
+      "n": 14,
+      "n_boxscore": 14,
+      "avg_total_points": 222.5,
+      "avg_total_fta": 51.64,
+      "avg_total_pf": 43.57,
+      "home_win_pct": 0.43,
+      "avg_abs_margin": 9.64,
       "ot_games": 0,
       "ot_rate": 0.0,
       "expected": {
-        "avg_total_points": 226.6,
-        "avg_total_fta": 47.76,
-        "avg_total_pf": 42.0,
-        "avg_abs_margin": 12.55,
+        "avg_total_points": 226.46,
+        "avg_total_fta": 47.77,
+        "avg_total_pf": 42.05,
+        "avg_abs_margin": 12.53,
         "home_win_pct": 0.52,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": -3.91,
-        "avg_total_fta": 3.32,
-        "avg_total_pf": 1.08,
-        "avg_abs_margin": -2.78,
-        "home_win_pct": -0.06,
+        "avg_total_points": -3.96,
+        "avg_total_fta": 3.87,
+        "avg_total_pf": 1.52,
+        "avg_abs_margin": -2.89,
+        "home_win_pct": -0.09,
         "ot_rate": -0.04
       },
       "avg_total_points_qualifying": 128,
@@ -323,35 +323,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 10,
+      "games_rs": 11,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 224.5,
-            "league": 225.44,
-            "diff": -0.94
+            "value": 224.09,
+            "league": 225.37,
+            "diff": -1.28
           },
           "avg_total_fta": {
-            "value": 53.7,
-            "league": 48.01,
-            "diff": 5.69
+            "value": 54.18,
+            "league": 48.0,
+            "diff": 6.18
           },
           "avg_total_pf": {
-            "value": 43.8,
+            "value": 44.36,
             "league": 42.7,
-            "diff": 1.1
+            "diff": 1.66
           },
           "avg_abs_margin": {
-            "value": 8.3,
-            "league": 12.35,
-            "diff": -4.05
+            "value": 8.27,
+            "league": 12.34,
+            "diff": -4.07
           },
           "home_win_pct": {
-            "value": 0.6,
+            "value": 0.55,
             "league": 0.51,
-            "diff": 0.09
+            "diff": 0.04
           },
           "ot_rate": {
             "value": 0.0,
@@ -485,6 +485,15 @@
       "player_slug": "jalen-johnson"
     },
     {
+      "player_name": "Jamal Murray",
+      "pts": 29,
+      "team_abbr": "DEN",
+      "opp_abbr": "LAL",
+      "game_date": "2026-12-19",
+      "game_id": "401910148",
+      "player_slug": "jamal-murray"
+    },
+    {
       "player_name": "Paolo Banchero",
       "pts": 28,
       "team_abbr": "ORL",
@@ -528,6 +537,15 @@
       "game_date": "2026-12-01",
       "game_id": "401910070",
       "player_slug": "klay-thompson"
+    },
+    {
+      "player_name": "Austin Reaves",
+      "pts": 27,
+      "team_abbr": "LAL",
+      "opp_abbr": "DEN",
+      "game_date": "2026-12-19",
+      "game_id": "401910148",
+      "player_slug": "austin-reaves"
     },
     {
       "player_name": "RJ Barrett",
@@ -575,6 +593,15 @@
       "player_slug": "jaime-jaquez-jr"
     },
     {
+      "player_name": "Quentin Grimes",
+      "pts": 25,
+      "team_abbr": "LAL",
+      "opp_abbr": "DEN",
+      "game_date": "2026-12-19",
+      "game_id": "401910148",
+      "player_slug": "quentin-grimes"
+    },
+    {
       "player_name": "De'Andre Hunter",
       "pts": 24,
       "team_abbr": "SAC",
@@ -600,33 +627,6 @@
       "game_date": "2026-11-18",
       "game_id": "401910015",
       "player_slug": "jayson-tatum"
-    },
-    {
-      "player_name": "Nikola Jokic",
-      "pts": 24,
-      "team_abbr": "DEN",
-      "opp_abbr": "BOS",
-      "game_date": "2026-11-18",
-      "game_id": "401910015",
-      "player_slug": "nikola-jokic"
-    },
-    {
-      "player_name": "Naz Reid",
-      "pts": 24,
-      "team_abbr": "CHA",
-      "opp_abbr": "TOR",
-      "game_date": "2026-12-07",
-      "game_id": "401937104",
-      "player_slug": "naz-reid"
-    },
-    {
-      "player_name": "Pascal Siakam",
-      "pts": 23,
-      "team_abbr": "IND",
-      "opp_abbr": "BKN",
-      "game_date": "2025-11-05",
-      "game_id": "401810028",
-      "player_slug": "pascal-siakam"
     }
   ],
   "player_swings": [],
@@ -635,17 +635,17 @@
     {
       "name": "Josh Tiven",
       "slug": "josh-tiven",
-      "games": 5
+      "games": 6
+    },
+    {
+      "name": "Eric Dalen",
+      "slug": "eric-dalen",
+      "games": 4
     },
     {
       "name": "Jason Goldenberg",
       "slug": "jason-goldenberg",
       "games": 4
-    },
-    {
-      "name": "Eric Dalen",
-      "slug": "eric-dalen",
-      "games": 3
     },
     {
       "name": "Ed Malloy",
