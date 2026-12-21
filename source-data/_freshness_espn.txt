@@ -53,7 +53,7 @@ ALTERNATE OFFICIAL (build.py REQUIREMENT):
     having officiated -- count only the first 3 officials per game.
 
 Per season+type rows written this run:
-  2026-27 RS       games=4     officials=12     player_rows=79
+  2026-27 RS       games=10    officials=30     player_rows=205
 
 Officials coverage per season+type (all ESPN-era games in the extract;
 3-officials=X% mirrors extract_from_nbadb.py so it is comparable to the
@@ -89,4 +89,4 @@ nbadb baseline; '<3' is the real gap):
   2025-26  Play-In          games=6     3-officials=16.7%  (<3: 0 games, 0.0%)
   2025-26  Playoffs         games=85    3-officials=14.1%  (<3: 0 games, 0.0%)
   2025-26  Regular Season   games=1235  3-officials=99.8%  (<3: 3 games, 0.2%)
-  2026-27  Regular Season   games=415   3-officials=99.8%  (<3: 0 games, 0.0%)
+  2026-27  Regular Season   games=425   3-officials=99.8%  (<3: 0 games, 0.0%)

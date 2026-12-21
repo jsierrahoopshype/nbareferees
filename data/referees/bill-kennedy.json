@@ -13,16 +13,16 @@
     ],
     "first_season": "1995-96",
     "last_season": "2026-27",
-    "games_total": 1653,
-    "games_rs": 1510,
+    "games_total": 1654,
+    "games_rs": 1511,
     "games_po": 141,
     "games_pi": 2,
     "finals_games": 8,
     "game7s": 6,
     "active": true,
-    "quality_total": 2106,
+    "quality_total": 2107,
     "seasons_active": 29,
-    "quality_per_season": 72.62,
+    "quality_per_season": 72.66,
     "per_season": {
       "1995-96": {
         "rs": 19,
@@ -193,10 +193,10 @@
         "total": 35
       },
       "2026-27": {
-        "rs": 20,
+        "rs": 21,
         "po": 0,
         "pi": 0,
-        "total": 20
+        "total": 21
       }
     }
   },
@@ -303,13 +303,13 @@
     },
     {
       "team_abbr": "SAC",
-      "games": 114,
+      "games": 115,
       "wins": 53,
-      "losses": 61,
+      "losses": 62,
       "win_pct": 0.46,
       "home_games": 67,
       "home_wins": 37,
-      "avg_margin_for_team": -2.46
+      "avg_margin_for_team": -2.55
     },
     {
       "team_abbr": "DET",
@@ -373,13 +373,13 @@
     },
     {
       "team_abbr": "MIA",
-      "games": 105,
-      "wins": 58,
+      "games": 106,
+      "wins": 59,
       "losses": 47,
-      "win_pct": 0.55,
-      "home_games": 54,
-      "home_wins": 37,
-      "avg_margin_for_team": 0.47
+      "win_pct": 0.56,
+      "home_games": 55,
+      "home_wins": 38,
+      "avg_margin_for_team": 0.58
     },
     {
       "team_abbr": "ATL",
@@ -514,9 +514,9 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 1510,
-      "n_boxscore": 1510,
-      "avg_total_points": 204.47,
+      "n": 1511,
+      "n_boxscore": 1511,
+      "avg_total_points": 204.49,
       "avg_total_fta": 47.38,
       "avg_total_pf": 41.34,
       "home_win_pct": 0.58,
@@ -524,7 +524,7 @@
       "ot_games": 87,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 203.25,
+        "avg_total_points": 203.26,
         "avg_total_fta": 47.48,
         "avg_total_pf": 41.45,
         "avg_abs_margin": 11.12,
@@ -532,7 +532,7 @@
         "ot_rate": 0.06
       },
       "differential": {
-        "avg_total_points": 1.22,
+        "avg_total_points": 1.23,
         "avg_total_fta": -0.1,
         "avg_total_pf": -0.11,
         "avg_abs_margin": 0.5,
@@ -607,35 +607,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 20,
+      "games_rs": 21,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 223.7,
-            "league": 225.37,
-            "diff": -1.67
+            "value": 223.81,
+            "league": 225.3,
+            "diff": -1.49
           },
           "avg_total_fta": {
-            "value": 48.45,
-            "league": 48.0,
-            "diff": 0.45
+            "value": 48.62,
+            "league": 47.95,
+            "diff": 0.67
           },
           "avg_total_pf": {
-            "value": 43.75,
-            "league": 42.7,
-            "diff": 1.05
+            "value": 43.48,
+            "league": 42.63,
+            "diff": 0.85
           },
           "avg_abs_margin": {
-            "value": 11.3,
-            "league": 12.34,
-            "diff": -1.04
+            "value": 11.33,
+            "league": 12.24,
+            "diff": -0.91
           },
           "home_win_pct": {
-            "value": 0.5,
+            "value": 0.52,
             "league": 0.51,
-            "diff": -0.01
+            "diff": 0.01
           },
           "ot_rate": {
             "value": 0.1,
@@ -2679,17 +2679,6 @@
       "pf_swing": 0.33
     },
     {
-      "player_id": "203897",
-      "name": "Zach LaVine",
-      "n_games": 33,
-      "slug": "zach-lavine",
-      "pts_with_ref": 22.09,
-      "pts_baseline": 18.86,
-      "pts_swing": 3.23,
-      "fta_swing": 0.46,
-      "pf_swing": 0.19
-    },
-    {
       "player_id": "390",
       "name": "Avery Johnson",
       "n_games": 21,
@@ -2699,6 +2688,17 @@
       "pts_swing": 3.12,
       "fta_swing": 1.2,
       "pf_swing": -0.13
+    },
+    {
+      "player_id": "203897",
+      "name": "Zach LaVine",
+      "n_games": 34,
+      "slug": "zach-lavine",
+      "pts_with_ref": 22.0,
+      "pts_baseline": 18.89,
+      "pts_swing": 3.11,
+      "fta_swing": 0.41,
+      "pf_swing": 0.23
     },
     {
       "player_id": "4278067",
@@ -2752,7 +2752,7 @@
       "pts_with_ref": 15.78,
       "pts_baseline": 13.34,
       "pts_swing": 2.44,
-      "fta_swing": 0.88,
+      "fta_swing": 0.87,
       "pf_swing": 0.12
     },
     {
@@ -2765,6 +2765,17 @@
       "pts_swing": 2.4,
       "fta_swing": 0.01,
       "pf_swing": -0.15
+    },
+    {
+      "player_id": "1629008",
+      "name": "Michael Porter Jr.",
+      "n_games": 28,
+      "slug": "michael-porter-jr",
+      "pts_with_ref": 18.96,
+      "pts_baseline": 16.67,
+      "pts_swing": 2.3,
+      "fta_swing": 0.39,
+      "pf_swing": 0.18
     },
     {
       "player_id": "2036",
@@ -2787,17 +2798,6 @@
       "pts_swing": 2.28,
       "fta_swing": 0.71,
       "pf_swing": -0.25
-    },
-    {
-      "player_id": "1629008",
-      "name": "Michael Porter Jr.",
-      "n_games": 28,
-      "slug": "michael-porter-jr",
-      "pts_with_ref": 18.96,
-      "pts_baseline": 16.71,
-      "pts_swing": 2.25,
-      "fta_swing": 0.39,
-      "pf_swing": 0.17
     },
     {
       "player_id": "3907498",

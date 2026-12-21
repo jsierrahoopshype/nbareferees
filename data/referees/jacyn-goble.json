@@ -433,8 +433,8 @@
       "avg_abs_margin_pctile": 96.06,
       "avg_abs_margin_rank": 6,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 88.19,
-      "home_win_pct_rank": 16,
+      "home_win_pct_pctile": 88.98,
+      "home_win_pct_rank": 15,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 97.64,
       "ot_rate_rank": 4,
@@ -496,23 +496,23 @@
         "rs": {
           "avg_total_points": {
             "value": 229.09,
-            "league": 225.37,
-            "diff": 3.72
+            "league": 225.3,
+            "diff": 3.79
           },
           "avg_total_fta": {
             "value": 53.77,
-            "league": 48.0,
-            "diff": 5.77
+            "league": 47.95,
+            "diff": 5.82
           },
           "avg_total_pf": {
             "value": 46.32,
-            "league": 42.7,
-            "diff": 3.62
+            "league": 42.63,
+            "diff": 3.69
           },
           "avg_abs_margin": {
             "value": 14.64,
-            "league": 12.34,
-            "diff": 2.3
+            "league": 12.24,
+            "diff": 2.4
           },
           "home_win_pct": {
             "value": 0.45,
@@ -1365,21 +1365,10 @@
       "n_games": 24,
       "slug": "jordan-poole",
       "pts_with_ref": 20.0,
-      "pts_baseline": 17.0,
-      "pts_swing": 3.0,
-      "fta_swing": -0.14,
-      "pf_swing": -0.38
-    },
-    {
-      "player_id": "1628989",
-      "name": "Kevin Huerter",
-      "n_games": 22,
-      "slug": "kevin-huerter",
-      "pts_with_ref": 14.55,
-      "pts_baseline": 11.66,
-      "pts_swing": 2.89,
-      "fta_swing": 0.32,
-      "pf_swing": 0.11
+      "pts_baseline": 16.97,
+      "pts_swing": 3.03,
+      "fta_swing": -0.12,
+      "pf_swing": -0.37
     },
     {
       "player_id": "4066354",
@@ -1388,9 +1377,20 @@
       "slug": "payton-pritchard",
       "pts_with_ref": 13.57,
       "pts_baseline": 10.69,
-      "pts_swing": 2.87,
+      "pts_swing": 2.88,
       "fta_swing": 0.49,
       "pf_swing": 0.03
+    },
+    {
+      "player_id": "1628989",
+      "name": "Kevin Huerter",
+      "n_games": 22,
+      "slug": "kevin-huerter",
+      "pts_with_ref": 14.55,
+      "pts_baseline": 11.68,
+      "pts_swing": 2.87,
+      "fta_swing": 0.32,
+      "pf_swing": 0.11
     },
     {
       "player_id": "1626156",
@@ -1431,10 +1431,10 @@
       "n_games": 22,
       "slug": "precious-achiuwa",
       "pts_with_ref": 10.36,
-      "pts_baseline": 7.8,
+      "pts_baseline": 7.79,
       "pts_swing": 2.57,
       "fta_swing": 1.36,
-      "pf_swing": 0.11
+      "pf_swing": 0.09
     },
     {
       "player_id": "1627854",
@@ -1475,10 +1475,10 @@
       "n_games": 28,
       "slug": "devin-booker",
       "pts_with_ref": 28.36,
-      "pts_baseline": 25.93,
-      "pts_swing": 2.43,
-      "fta_swing": 1.0,
-      "pf_swing": 0.17
+      "pts_baseline": 25.96,
+      "pts_swing": 2.39,
+      "fta_swing": 0.97,
+      "pf_swing": 0.18
     },
     {
       "player_id": "201609",
@@ -1569,17 +1569,6 @@
       "pf_swing": 0.04
     },
     {
-      "player_id": "4431680",
-      "name": "Onyeka Okongwu",
-      "n_games": 24,
-      "slug": "onyeka-okongwu",
-      "pts_with_ref": 12.75,
-      "pts_baseline": 10.78,
-      "pts_swing": 1.97,
-      "fta_swing": -0.1,
-      "pf_swing": 0.02
-    },
-    {
       "player_id": "202695",
       "name": "Kawhi Leonard",
       "n_games": 22,
@@ -1600,6 +1589,17 @@
       "pts_swing": 1.93,
       "fta_swing": 0.84,
       "pf_swing": 0.69
+    },
+    {
+      "player_id": "4431680",
+      "name": "Onyeka Okongwu",
+      "n_games": 24,
+      "slug": "onyeka-okongwu",
+      "pts_with_ref": 12.75,
+      "pts_baseline": 10.82,
+      "pts_swing": 1.93,
+      "fta_swing": -0.11,
+      "pf_swing": 0.02
     },
     {
       "player_id": "203473",
@@ -1701,17 +1701,6 @@
       "pf_swing": -0.05
     },
     {
-      "player_id": "1628369",
-      "name": "Jayson Tatum",
-      "n_games": 34,
-      "slug": "jayson-tatum",
-      "pts_with_ref": 21.76,
-      "pts_baseline": 23.62,
-      "pts_swing": -1.86,
-      "fta_swing": 0.04,
-      "pf_swing": -0.09
-    },
-    {
       "player_id": "1628995",
       "name": "Kevin Knox II",
       "n_games": 20,
@@ -1721,6 +1710,17 @@
       "pts_swing": -1.88,
       "fta_swing": -0.17,
       "pf_swing": -0.21
+    },
+    {
+      "player_id": "1628369",
+      "name": "Jayson Tatum",
+      "n_games": 34,
+      "slug": "jayson-tatum",
+      "pts_with_ref": 21.76,
+      "pts_baseline": 23.65,
+      "pts_swing": -1.89,
+      "fta_swing": 0.03,
+      "pf_swing": -0.09
     },
     {
       "player_id": "4351851",
@@ -1783,10 +1783,10 @@
       "n_games": 16,
       "slug": "trey-murphy-iii",
       "pts_with_ref": 12.56,
-      "pts_baseline": 14.85,
-      "pts_swing": -2.29,
-      "fta_swing": -0.6,
-      "pf_swing": 0.36
+      "pts_baseline": 14.89,
+      "pts_swing": -2.32,
+      "fta_swing": -0.61,
+      "pf_swing": 0.35
     },
     {
       "player_id": "201950",

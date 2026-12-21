@@ -554,8 +554,8 @@
       "avg_total_pf_pctile": 74.02,
       "avg_total_pf_rank": 34,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 74.02,
-      "avg_abs_margin_rank": 34,
+      "avg_abs_margin_pctile": 73.23,
+      "avg_abs_margin_rank": 35,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 76.38,
       "home_win_pct_rank": 31,
@@ -620,23 +620,23 @@
         "rs": {
           "avg_total_points": {
             "value": 220.46,
-            "league": 225.37,
-            "diff": -4.91
+            "league": 225.3,
+            "diff": -4.84
           },
           "avg_total_fta": {
             "value": 45.54,
-            "league": 48.0,
-            "diff": -2.46
+            "league": 47.95,
+            "diff": -2.41
           },
           "avg_total_pf": {
             "value": 40.62,
-            "league": 42.7,
-            "diff": -2.08
+            "league": 42.63,
+            "diff": -2.01
           },
           "avg_abs_margin": {
             "value": 13.69,
-            "league": 12.34,
-            "diff": 1.35
+            "league": 12.24,
+            "diff": 1.45
           },
           "home_win_pct": {
             "value": 0.46,
@@ -2719,6 +2719,17 @@
       "pf_swing": 0.1
     },
     {
+      "player_id": "1630198",
+      "name": "Isaiah Joe",
+      "n_games": 16,
+      "slug": "isaiah-joe",
+      "pts_with_ref": 10.5,
+      "pts_baseline": 8.24,
+      "pts_swing": 2.26,
+      "fta_swing": -0.02,
+      "pf_swing": 0.23
+    },
+    {
       "player_id": "201975",
       "name": "Jodie Meeks",
       "n_games": 22,
@@ -2747,20 +2758,9 @@
       "slug": "deandre-hunter",
       "pts_with_ref": 16.53,
       "pts_baseline": 14.34,
-      "pts_swing": 2.2,
+      "pts_swing": 2.19,
       "fta_swing": 1.69,
       "pf_swing": 0.17
-    },
-    {
-      "player_id": "1630198",
-      "name": "Isaiah Joe",
-      "n_games": 16,
-      "slug": "isaiah-joe",
-      "pts_with_ref": 10.5,
-      "pts_baseline": 8.3,
-      "pts_swing": 2.2,
-      "fta_swing": -0.01,
-      "pf_swing": 0.23
     },
     {
       "player_id": "1629013",
@@ -2812,21 +2812,10 @@
       "n_games": 23,
       "slug": "bogdan-bogdanovic",
       "pts_with_ref": 15.0,
-      "pts_baseline": 12.97,
-      "pts_swing": 2.03,
+      "pts_baseline": 12.96,
+      "pts_swing": 2.04,
       "fta_swing": 0.28,
       "pf_swing": 0.13
-    },
-    {
-      "player_id": "202710",
-      "name": "Jimmy Butler",
-      "n_games": 22,
-      "slug": "jimmy-butler",
-      "pts_with_ref": 21.68,
-      "pts_baseline": 19.67,
-      "pts_swing": 2.01,
-      "fta_swing": -0.16,
-      "pf_swing": 0.06
     },
     {
       "player_id": "205",
@@ -2849,6 +2838,17 @@
       "pts_swing": -2.02,
       "fta_swing": -0.95,
       "pf_swing": 0.03
+    },
+    {
+      "player_id": "203507",
+      "name": "Giannis Antetokounmpo",
+      "n_games": 41,
+      "slug": "giannis-antetokounmpo",
+      "pts_with_ref": 22.29,
+      "pts_baseline": 24.31,
+      "pts_swing": -2.02,
+      "fta_swing": -0.21,
+      "pf_swing": -0.3
     },
     {
       "player_id": "269",
@@ -2923,8 +2923,8 @@
       "slug": "kyle-kuzma",
       "pts_with_ref": 13.12,
       "pts_baseline": 15.42,
-      "pts_swing": -2.3,
-      "fta_swing": -0.6,
+      "pts_swing": -2.29,
+      "fta_swing": -0.61,
       "pf_swing": -0.07
     },
     {
@@ -2977,8 +2977,8 @@
       "n_games": 17,
       "slug": "onyeka-okongwu",
       "pts_with_ref": 7.59,
-      "pts_baseline": 10.04,
-      "pts_swing": -2.45,
+      "pts_baseline": 10.07,
+      "pts_swing": -2.48,
       "fta_swing": -0.87,
       "pf_swing": 0.41
     },

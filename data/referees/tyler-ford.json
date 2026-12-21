@@ -420,16 +420,16 @@
       "expected": {
         "avg_total_points": 221.86,
         "avg_total_fta": 45.18,
-        "avg_total_pf": 39.61,
-        "avg_abs_margin": 11.97,
+        "avg_total_pf": 39.6,
+        "avg_abs_margin": 11.96,
         "home_win_pct": 0.56,
         "ot_rate": 0.05
       },
       "differential": {
         "avg_total_points": 0.95,
         "avg_total_fta": 1.54,
-        "avg_total_pf": 0.95,
-        "avg_abs_margin": 0.34,
+        "avg_total_pf": 0.96,
+        "avg_abs_margin": 0.35,
         "home_win_pct": 0.0,
         "ot_rate": 0.0
       },
@@ -442,8 +442,8 @@
       "avg_total_pf_pctile": 86.61,
       "avg_total_pf_rank": 18,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 73.23,
-      "avg_abs_margin_rank": 35,
+      "avg_abs_margin_pctile": 76.38,
+      "avg_abs_margin_rank": 31,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 33.07,
       "home_win_pct_rank": 86,
@@ -508,23 +508,23 @@
         "rs": {
           "avg_total_points": {
             "value": 226.95,
-            "league": 225.37,
-            "diff": 1.58
+            "league": 225.3,
+            "diff": 1.65
           },
           "avg_total_fta": {
             "value": 49.32,
-            "league": 48.0,
-            "diff": 1.32
+            "league": 47.95,
+            "diff": 1.37
           },
           "avg_total_pf": {
             "value": 42.21,
-            "league": 42.7,
-            "diff": -0.49
+            "league": 42.63,
+            "diff": -0.42
           },
           "avg_abs_margin": {
             "value": 9.26,
-            "league": 12.34,
-            "diff": -3.08
+            "league": 12.24,
+            "diff": -2.98
           },
           "home_win_pct": {
             "value": 0.53,
@@ -1768,17 +1768,6 @@
       "pf_swing": 0.03
     },
     {
-      "player_id": "1626164",
-      "name": "Devin Booker",
-      "n_games": 36,
-      "slug": "devin-booker",
-      "pts_with_ref": 23.22,
-      "pts_baseline": 25.16,
-      "pts_swing": -1.94,
-      "fta_swing": 0.28,
-      "pf_swing": 0.26
-    },
-    {
       "player_id": "4277813",
       "name": "Herbert Jones",
       "n_games": 15,
@@ -1799,6 +1788,17 @@
       "pts_swing": -1.95,
       "fta_swing": -0.23,
       "pf_swing": 0.45
+    },
+    {
+      "player_id": "1626164",
+      "name": "Devin Booker",
+      "n_games": 36,
+      "slug": "devin-booker",
+      "pts_with_ref": 23.22,
+      "pts_baseline": 25.18,
+      "pts_swing": -1.96,
+      "fta_swing": 0.26,
+      "pf_swing": 0.26
     },
     {
       "player_id": "201973",
@@ -1861,7 +1861,7 @@
       "n_games": 28,
       "slug": "trae-young",
       "pts_with_ref": 23.46,
-      "pts_baseline": 25.6,
+      "pts_baseline": 25.61,
       "pts_swing": -2.14,
       "fta_swing": -0.76,
       "pf_swing": 0.31
@@ -1883,9 +1883,9 @@
       "n_games": 19,
       "slug": "miles-bridges",
       "pts_with_ref": 13.37,
-      "pts_baseline": 15.55,
-      "pts_swing": -2.18,
-      "fta_swing": -0.08,
+      "pts_baseline": 15.56,
+      "pts_swing": -2.19,
+      "fta_swing": -0.09,
       "pf_swing": 0.17
     },
     {
@@ -2018,7 +2018,7 @@
       "pts_baseline": 17.34,
       "pts_swing": -2.65,
       "fta_swing": 0.26,
-      "pf_swing": -0.29
+      "pf_swing": -0.28
     },
     {
       "player_id": "4396971",

@@ -13,16 +13,16 @@
     ],
     "first_season": "2020-21",
     "last_season": "2026-27",
-    "games_total": 145,
-    "games_rs": 145,
+    "games_total": 146,
+    "games_rs": 146,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 145,
+    "quality_total": 146,
     "seasons_active": 6,
-    "quality_per_season": 24.17,
+    "quality_per_season": 24.33,
     "per_season": {
       "2020-21": {
         "rs": 20,
@@ -55,23 +55,23 @@
         "total": 39
       },
       "2026-27": {
-        "rs": 12,
+        "rs": 13,
         "po": 0,
         "pi": 0,
-        "total": 12
+        "total": 13
       }
     }
   },
   "team_records": [
     {
       "team_abbr": "WAS",
-      "games": 15,
+      "games": 16,
       "wins": 5,
-      "losses": 10,
-      "win_pct": 0.33,
+      "losses": 11,
+      "win_pct": 0.31,
       "home_games": 6,
       "home_wins": 3,
-      "avg_margin_for_team": -6.27
+      "avg_margin_for_team": -6.06
     },
     {
       "team_abbr": "ORL",
@@ -234,6 +234,16 @@
       "avg_margin_for_team": 6.9
     },
     {
+      "team_abbr": "BKN",
+      "games": 10,
+      "wins": 5,
+      "losses": 5,
+      "win_pct": 0.5,
+      "home_games": 5,
+      "home_wins": 3,
+      "avg_margin_for_team": -5.2
+    },
+    {
       "team_abbr": "NYK",
       "games": 9,
       "wins": 3,
@@ -242,16 +252,6 @@
       "home_games": 5,
       "home_wins": 2,
       "avg_margin_for_team": 3.33
-    },
-    {
-      "team_abbr": "BKN",
-      "games": 9,
-      "wins": 4,
-      "losses": 5,
-      "win_pct": 0.44,
-      "home_games": 4,
-      "home_wins": 2,
-      "avg_margin_for_team": -6.11
     },
     {
       "team_abbr": "SAC",
@@ -366,28 +366,28 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 145,
-      "n_boxscore": 145,
-      "avg_total_points": 224.18,
-      "avg_total_fta": 44.78,
-      "avg_total_pf": 38.42,
+      "n": 146,
+      "n_boxscore": 146,
+      "avg_total_points": 224.06,
+      "avg_total_fta": 44.77,
+      "avg_total_pf": 38.45,
       "home_win_pct": 0.65,
-      "avg_abs_margin": 12.01,
+      "avg_abs_margin": 11.95,
       "ot_games": 9,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 227.75,
-        "avg_total_fta": 45.54,
-        "avg_total_pf": 39.28,
-        "avg_abs_margin": 12.37,
+        "avg_total_points": 227.73,
+        "avg_total_fta": 45.55,
+        "avg_total_pf": 39.3,
+        "avg_abs_margin": 12.36,
         "home_win_pct": 0.55,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -3.57,
-        "avg_total_fta": -0.76,
-        "avg_total_pf": -0.86,
-        "avg_abs_margin": -0.36,
+        "avg_total_points": -3.67,
+        "avg_total_fta": -0.78,
+        "avg_total_pf": -0.85,
+        "avg_abs_margin": -0.41,
         "home_win_pct": 0.1,
         "ot_rate": 0.01
       },
@@ -459,35 +459,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 12,
+      "games_rs": 13,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 228.0,
-            "league": 225.37,
-            "diff": 2.63
+            "value": 226.38,
+            "league": 225.3,
+            "diff": 1.08
           },
           "avg_total_fta": {
-            "value": 52.42,
-            "league": 48.0,
-            "diff": 4.42
+            "value": 51.77,
+            "league": 47.95,
+            "diff": 3.82
           },
           "avg_total_pf": {
-            "value": 43.75,
-            "league": 42.7,
-            "diff": 1.05
+            "value": 43.69,
+            "league": 42.63,
+            "diff": 1.06
           },
           "avg_abs_margin": {
-            "value": 15.0,
-            "league": 12.34,
-            "diff": 2.66
+            "value": 14.08,
+            "league": 12.24,
+            "diff": 1.84
           },
           "home_win_pct": {
-            "value": 0.58,
+            "value": 0.62,
             "league": 0.51,
-            "diff": 0.07
+            "diff": 0.11
           },
           "ot_rate": {
             "value": 0.0,
@@ -953,7 +953,7 @@
     {
       "name": "Karl Lane",
       "slug": "karl-lane",
-      "games": 12
+      "games": 13
     },
     {
       "name": "Bill Kennedy",
