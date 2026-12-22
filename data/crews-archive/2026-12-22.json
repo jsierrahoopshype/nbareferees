@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T14:13:01Z",
+  "source": "https://official.nba.com/wp-json/api/v1/get-game-officials?date=2026-12-22",
+  "game_count": 3,
+  "games": [
+    {
+      "away": "TOR",
+      "home": "WAS",
+      "tipoff_et": "",
+      "crew": [
+        {
+          "name": "Bill Kennedy",
+          "slug": "bill-kennedy",
+          "official_code": "1662"
+        },
+        {
+          "name": "CJ Washington",
+          "slug": "cj-washington",
+          "official_code": "202056"
+        },
+        {
+          "name": "Matt Myers",
+          "slug": "matt-myers",
+          "official_code": "202901"
+        }
+      ],
+      "game_id": "0022600420",
+      "game_code": "20261222/TORWAS"
+    },
+    {
+      "away": "DET",
+      "home": "OKC",
+      "tipoff_et": "",
+      "crew": [
+        {
+          "name": "James Williams",
+          "slug": "james-williams",
+          "official_code": "202058"
+        },
+        {
+          "name": "Natalie Sago",
+          "slug": "natalie-sago",
+          "official_code": "1627541"
+        },
+        {
+          "name": "Klajdi Mulla",
+          "slug": "klajdi-mulla",
+          "official_code": "1630887"
+        }
+      ],
+      "game_id": "0022600421",
+      "game_code": "20261222/DETOKC"
+    },
+    {
+      "away": "DAL",
+      "home": "GSW",
+      "tipoff_et": "",
+      "crew": [
+        {
+          "name": "JB DeRosa",
+          "slug": "jb-derosa",
+          "official_code": "1155"
+        },
+        {
+          "name": "John Butler",
+          "slug": "john-butler",
+          "official_code": "1628951"
+        },
+        {
+          "name": "JT Orr",
+          "slug": null,
+          "official_code": "202037"
+        }
+      ],
+      "game_id": "0022600422",
+      "game_code": "20261222/DALGSW"
+    }
+  ],
+  "official_code_index": {
+    "1662": {
+      "name": "Bill Kennedy",
+      "slug": "bill-kennedy"
+    },
+    "202056": {
+      "name": "CJ Washington",
+      "slug": "cj-washington"
+    },
+    "202901": {
+      "name": "Matt Myers",
+      "slug": "matt-myers"
+    },
+    "202058": {
+      "name": "James Williams",
+      "slug": "james-williams"
+    },
+    "1627541": {
+      "name": "Natalie Sago",
+      "slug": "natalie-sago"
+    },
+    "1630887": {
+      "name": "Klajdi Mulla",
+      "slug": "klajdi-mulla"
+    },
+    "1155": {
+      "name": "JB DeRosa",
+      "slug": "jb-derosa"
+    },
+    "1628951": {
+      "name": "John Butler",
+      "slug": "john-butler"
+    },
+    "202037": {
+      "name": "JT Orr",
+      "slug": null
+    }
+  },
+  "unmatched": [
+    {
+      "name": "JT Orr",
+      "official_code": "202037",
+      "normalized_key": "jt-orr",
+      "game_id": "0022600422",
+      "candidates": [
+        "j-t-orr"
+      ]
+    }
+  ]
+}
