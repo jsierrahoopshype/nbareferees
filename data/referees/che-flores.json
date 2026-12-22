@@ -13,16 +13,16 @@
     ],
     "first_season": "2021-22",
     "last_season": "2026-27",
-    "games_total": 172,
-    "games_rs": 172,
+    "games_total": 173,
+    "games_rs": 173,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 172,
+    "quality_total": 173,
     "seasons_active": 6,
-    "quality_per_season": 28.67,
+    "quality_per_season": 28.83,
     "per_season": {
       "2021-22": {
         "rs": 11,
@@ -55,10 +55,10 @@
         "total": 47
       },
       "2026-27": {
-        "rs": 17,
+        "rs": 18,
         "po": 0,
         "pi": 0,
-        "total": 17
+        "total": 18
       }
     }
   },
@@ -194,6 +194,16 @@
       "avg_margin_for_team": -3.92
     },
     {
+      "team_abbr": "MIA",
+      "games": 12,
+      "wins": 8,
+      "losses": 4,
+      "win_pct": 0.67,
+      "home_games": 6,
+      "home_wins": 3,
+      "avg_margin_for_team": 1.67
+    },
+    {
       "team_abbr": "PHI",
       "games": 12,
       "wins": 7,
@@ -232,16 +242,6 @@
       "home_games": 5,
       "home_wins": 2,
       "avg_margin_for_team": 0.75
-    },
-    {
-      "team_abbr": "MIA",
-      "games": 11,
-      "wins": 7,
-      "losses": 4,
-      "win_pct": 0.64,
-      "home_games": 5,
-      "home_wins": 2,
-      "avg_margin_for_team": 1.27
     },
     {
       "team_abbr": "TOR",
@@ -324,6 +324,16 @@
       "avg_margin_for_team": 5.33
     },
     {
+      "team_abbr": "CHI",
+      "games": 8,
+      "wins": 3,
+      "losses": 5,
+      "win_pct": 0.38,
+      "home_games": 6,
+      "home_wins": 3,
+      "avg_margin_for_team": -4.0
+    },
+    {
       "team_abbr": "OKC",
       "games": 8,
       "wins": 5,
@@ -332,16 +342,6 @@
       "home_games": 4,
       "home_wins": 3,
       "avg_margin_for_team": 4.25
-    },
-    {
-      "team_abbr": "CHI",
-      "games": 7,
-      "wins": 3,
-      "losses": 4,
-      "win_pct": 0.43,
-      "home_games": 6,
-      "home_wins": 3,
-      "avg_margin_for_team": -3.71
     },
     {
       "team_abbr": "CLE",
@@ -366,28 +366,28 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 172,
-      "n_boxscore": 172,
-      "avg_total_points": 227.65,
-      "avg_total_fta": 45.39,
-      "avg_total_pf": 38.69,
+      "n": 173,
+      "n_boxscore": 173,
+      "avg_total_points": 227.77,
+      "avg_total_fta": 45.5,
+      "avg_total_pf": 38.75,
       "home_win_pct": 0.48,
-      "avg_abs_margin": 12.68,
+      "avg_abs_margin": 12.64,
       "ot_games": 11,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 228.01,
-        "avg_total_fta": 45.52,
-        "avg_total_pf": 39.12,
+        "avg_total_points": 227.98,
+        "avg_total_fta": 45.54,
+        "avg_total_pf": 39.14,
         "avg_abs_margin": 12.46,
         "home_win_pct": 0.55,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -0.36,
-        "avg_total_fta": -0.13,
-        "avg_total_pf": -0.43,
-        "avg_abs_margin": 0.22,
+        "avg_total_points": -0.21,
+        "avg_total_fta": -0.04,
+        "avg_total_pf": -0.39,
+        "avg_abs_margin": 0.18,
         "home_win_pct": -0.07,
         "ot_rate": 0.01
       },
@@ -459,35 +459,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 17,
+      "games_rs": 18,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 217.47,
-            "league": 225.3,
-            "diff": -7.83
+            "value": 219.28,
+            "league": 225.13,
+            "diff": -5.85
           },
           "avg_total_fta": {
-            "value": 45.18,
-            "league": 47.95,
-            "diff": -2.77
+            "value": 46.28,
+            "league": 47.99,
+            "diff": -1.71
           },
           "avg_total_pf": {
-            "value": 40.35,
-            "league": 42.63,
-            "diff": -2.28
+            "value": 40.89,
+            "league": 42.62,
+            "diff": -1.73
           },
           "avg_abs_margin": {
-            "value": 9.59,
-            "league": 12.24,
-            "diff": -2.65
+            "value": 9.39,
+            "league": 12.29,
+            "diff": -2.9
           },
           "home_win_pct": {
-            "value": 0.41,
+            "value": 0.44,
             "league": 0.51,
-            "diff": -0.1
+            "diff": -0.07
           },
           "ot_rate": {
             "value": 0.06,
@@ -880,6 +880,15 @@
       "player_slug": "immanuel-quickley"
     },
     {
+      "player_name": "Norman Powell",
+      "pts": 40,
+      "team_abbr": "CHI",
+      "opp_abbr": "MIA",
+      "game_date": "2026-12-21",
+      "game_id": "401910163",
+      "player_slug": "norman-powell"
+    },
+    {
       "player_name": "Luka Doncic",
       "pts": 39,
       "team_abbr": "DAL",
@@ -914,15 +923,6 @@
       "game_date": "2026-01-15",
       "game_id": "401810441",
       "player_slug": "luka-doncic"
-    },
-    {
-      "player_name": "Shai Gilgeous-Alexander",
-      "pts": 39,
-      "team_abbr": "OKC",
-      "opp_abbr": "MIA",
-      "game_date": "2026-01-17",
-      "game_id": "401810452",
-      "player_slug": "shai-gilgeous-alexander"
     }
   ],
   "player_swings": [
@@ -932,10 +932,10 @@
       "n_games": 16,
       "slug": "harrison-barnes",
       "pts_with_ref": 11.88,
-      "pts_baseline": 11.17,
-      "pts_swing": 0.71,
+      "pts_baseline": 11.15,
+      "pts_swing": 0.73,
       "fta_swing": -0.94,
-      "pf_swing": -0.08
+      "pf_swing": -0.07
     },
     {
       "player_id": "4066259",

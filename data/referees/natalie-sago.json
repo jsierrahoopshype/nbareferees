@@ -394,7 +394,7 @@
       "ot_games": 17,
       "ot_rate": 0.04,
       "expected": {
-        "avg_total_points": 226.23,
+        "avg_total_points": 226.22,
         "avg_total_fta": 45.03,
         "avg_total_pf": 39.23,
         "avg_abs_margin": 12.3,
@@ -402,7 +402,7 @@
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -0.74,
+        "avg_total_points": -0.73,
         "avg_total_fta": 0.47,
         "avg_total_pf": -0.07,
         "avg_abs_margin": 0.53,
@@ -484,23 +484,23 @@
         "rs": {
           "avg_total_points": {
             "value": 227.11,
-            "league": 225.3,
-            "diff": 1.81
+            "league": 225.13,
+            "diff": 1.98
           },
           "avg_total_fta": {
             "value": 50.42,
-            "league": 47.95,
-            "diff": 2.47
+            "league": 47.99,
+            "diff": 2.43
           },
           "avg_total_pf": {
             "value": 44.11,
-            "league": 42.63,
-            "diff": 1.48
+            "league": 42.62,
+            "diff": 1.49
           },
           "avg_abs_margin": {
             "value": 12.68,
-            "league": 12.24,
-            "diff": 0.44
+            "league": 12.29,
+            "diff": 0.39
           },
           "home_win_pct": {
             "value": 0.58,
@@ -1134,9 +1134,9 @@
       "n_games": 23,
       "slug": "zach-lavine",
       "pts_with_ref": 27.48,
-      "pts_baseline": 23.83,
-      "pts_swing": 3.65,
-      "fta_swing": 0.51,
+      "pts_baseline": 23.8,
+      "pts_swing": 3.68,
+      "fta_swing": 0.52,
       "pf_swing": -0.52
     },
     {
@@ -1178,9 +1178,9 @@
       "n_games": 18,
       "slug": "kevin-porter-jr",
       "pts_with_ref": 16.56,
-      "pts_baseline": 13.72,
-      "pts_swing": 2.84,
-      "fta_swing": -0.18,
+      "pts_baseline": 13.73,
+      "pts_swing": 2.83,
+      "fta_swing": -0.21,
       "pf_swing": 0.01
     },
     {
@@ -1200,8 +1200,8 @@
       "n_games": 18,
       "slug": "donovan-mitchell",
       "pts_with_ref": 28.5,
-      "pts_baseline": 25.75,
-      "pts_swing": 2.75,
+      "pts_baseline": 25.72,
+      "pts_swing": 2.78,
       "fta_swing": 0.8,
       "pf_swing": 0.16
     },
@@ -1266,8 +1266,8 @@
       "n_games": 25,
       "slug": "jarrett-allen",
       "pts_with_ref": 16.24,
-      "pts_baseline": 14.0,
-      "pts_swing": 2.24,
+      "pts_baseline": 13.99,
+      "pts_swing": 2.25,
       "fta_swing": 1.69,
       "pf_swing": 0.02
     },
@@ -1305,6 +1305,17 @@
       "pf_swing": 0.26
     },
     {
+      "player_id": "203507",
+      "name": "Giannis Antetokounmpo",
+      "n_games": 22,
+      "slug": "giannis-antetokounmpo",
+      "pts_with_ref": 31.41,
+      "pts_baseline": 29.33,
+      "pts_swing": 2.08,
+      "fta_swing": 1.01,
+      "pf_swing": 0.49
+    },
+    {
       "player_id": "4396907",
       "name": "Darius Garland",
       "n_games": 22,
@@ -1327,17 +1338,6 @@
       "pf_swing": 0.1
     },
     {
-      "player_id": "203507",
-      "name": "Giannis Antetokounmpo",
-      "n_games": 22,
-      "slug": "giannis-antetokounmpo",
-      "pts_with_ref": 31.41,
-      "pts_baseline": 29.35,
-      "pts_swing": 2.06,
-      "fta_swing": 1.02,
-      "pf_swing": 0.51
-    },
-    {
       "player_id": "1629029",
       "name": "Luka Doncic",
       "n_games": 21,
@@ -1349,26 +1349,26 @@
       "pf_swing": -0.17
     },
     {
-      "player_id": "4432158",
-      "name": "Evan Mobley",
-      "n_games": 16,
-      "slug": "evan-mobley",
-      "pts_with_ref": 18.56,
-      "pts_baseline": 16.57,
-      "pts_swing": 1.99,
-      "fta_swing": 0.41,
-      "pf_swing": 0.38
-    },
-    {
       "player_id": "1627759",
       "name": "Jaylen Brown",
       "n_games": 25,
       "slug": "jaylen-brown",
       "pts_with_ref": 25.0,
-      "pts_baseline": 23.02,
-      "pts_swing": 1.98,
-      "fta_swing": 0.84,
-      "pf_swing": 0.15
+      "pts_baseline": 23.03,
+      "pts_swing": 1.97,
+      "fta_swing": 0.82,
+      "pf_swing": 0.16
+    },
+    {
+      "player_id": "4432158",
+      "name": "Evan Mobley",
+      "n_games": 16,
+      "slug": "evan-mobley",
+      "pts_with_ref": 18.56,
+      "pts_baseline": 16.59,
+      "pts_swing": 1.97,
+      "fta_swing": 0.42,
+      "pf_swing": 0.38
     },
     {
       "player_id": "4431671",
@@ -1376,8 +1376,8 @@
       "n_games": 20,
       "slug": "jaden-mcdaniels",
       "pts_with_ref": 13.95,
-      "pts_baseline": 12.08,
-      "pts_swing": 1.87,
+      "pts_baseline": 12.07,
+      "pts_swing": 1.88,
       "fta_swing": 0.07,
       "pf_swing": -0.07
     },
@@ -1409,10 +1409,10 @@
       "n_games": 15,
       "slug": "davion-mitchell",
       "pts_with_ref": 10.2,
-      "pts_baseline": 8.59,
-      "pts_swing": 1.61,
+      "pts_baseline": 8.58,
+      "pts_swing": 1.62,
       "fta_swing": 0.23,
-      "pf_swing": 0.32
+      "pf_swing": 0.33
     },
     {
       "player_id": "1630193",
@@ -1470,6 +1470,17 @@
       "pf_swing": 0.29
     },
     {
+      "player_id": "3913176",
+      "name": "Brandon Ingram",
+      "n_games": 16,
+      "slug": "brandon-ingram",
+      "pts_with_ref": 20.06,
+      "pts_baseline": 21.84,
+      "pts_swing": -1.78,
+      "fta_swing": -0.37,
+      "pf_swing": -0.06
+    },
+    {
       "player_id": "4397183",
       "name": "Aaron Wiggins",
       "n_games": 15,
@@ -1512,17 +1523,6 @@
       "pts_swing": -1.84,
       "fta_swing": 0.09,
       "pf_swing": -0.26
-    },
-    {
-      "player_id": "3913176",
-      "name": "Brandon Ingram",
-      "n_games": 16,
-      "slug": "brandon-ingram",
-      "pts_with_ref": 20.06,
-      "pts_baseline": 21.9,
-      "pts_swing": -1.84,
-      "fta_swing": -0.37,
-      "pf_swing": -0.06
     },
     {
       "player_id": "3914285",
@@ -1629,10 +1629,10 @@
       "n_games": 18,
       "slug": "josh-giddey",
       "pts_with_ref": 10.94,
-      "pts_baseline": 13.99,
-      "pts_swing": -3.04,
+      "pts_baseline": 14.0,
+      "pts_swing": -3.05,
       "fta_swing": -0.89,
-      "pf_swing": 0.07
+      "pf_swing": 0.06
     },
     {
       "player_id": "203084",
@@ -1640,9 +1640,9 @@
       "n_games": 25,
       "slug": "harrison-barnes",
       "pts_with_ref": 9.48,
-      "pts_baseline": 12.59,
-      "pts_swing": -3.11,
-      "fta_swing": -0.94,
+      "pts_baseline": 12.56,
+      "pts_swing": -3.08,
+      "fta_swing": -0.93,
       "pf_swing": -0.38
     },
     {

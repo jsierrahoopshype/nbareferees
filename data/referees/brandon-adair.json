@@ -400,16 +400,16 @@
       "ot_games": 15,
       "ot_rate": 0.04,
       "expected": {
-        "avg_total_points": 225.54,
-        "avg_total_fta": 45.08,
+        "avg_total_points": 225.53,
+        "avg_total_fta": 45.09,
         "avg_total_pf": 39.49,
         "avg_abs_margin": 12.17,
         "home_win_pct": 0.55,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -3.96,
-        "avg_total_fta": -1.78,
+        "avg_total_points": -3.95,
+        "avg_total_fta": -1.79,
         "avg_total_pf": -1.37,
         "avg_abs_margin": -0.69,
         "home_win_pct": -0.02,
@@ -424,8 +424,8 @@
       "avg_total_pf_pctile": 3.15,
       "avg_total_pf_rank": 124,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 2.36,
-      "avg_abs_margin_rank": 125,
+      "avg_abs_margin_pctile": 1.57,
+      "avg_abs_margin_rank": 126,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 16.54,
       "home_win_pct_rank": 107,
@@ -490,23 +490,23 @@
         "rs": {
           "avg_total_points": {
             "value": 223.77,
-            "league": 225.3,
-            "diff": -1.53
+            "league": 225.13,
+            "diff": -1.36
           },
           "avg_total_fta": {
             "value": 45.31,
-            "league": 47.95,
-            "diff": -2.64
+            "league": 47.99,
+            "diff": -2.68
           },
           "avg_total_pf": {
             "value": 40.54,
-            "league": 42.63,
-            "diff": -2.09
+            "league": 42.62,
+            "diff": -2.08
           },
           "avg_abs_margin": {
             "value": 8.85,
-            "league": 12.24,
-            "diff": -3.39
+            "league": 12.29,
+            "diff": -3.44
           },
           "home_win_pct": {
             "value": 0.54,
@@ -1193,9 +1193,9 @@
       "n_games": 16,
       "slug": "ivica-zubac",
       "pts_with_ref": 12.38,
-      "pts_baseline": 10.89,
-      "pts_swing": 1.49,
-      "fta_swing": -0.58,
+      "pts_baseline": 10.88,
+      "pts_swing": 1.5,
+      "fta_swing": -0.57,
       "pf_swing": -0.2
     },
     {
@@ -1331,17 +1331,6 @@
       "pf_swing": 0.22
     },
     {
-      "player_id": "1626164",
-      "name": "Devin Booker",
-      "n_games": 23,
-      "slug": "devin-booker",
-      "pts_with_ref": 25.22,
-      "pts_baseline": 26.5,
-      "pts_swing": -1.28,
-      "fta_swing": 0.34,
-      "pf_swing": 0.25
-    },
-    {
       "player_id": "1627734",
       "name": "Domantas Sabonis",
       "n_games": 16,
@@ -1351,6 +1340,17 @@
       "pts_swing": -1.31,
       "fta_swing": 1.0,
       "pf_swing": 0.01
+    },
+    {
+      "player_id": "1626164",
+      "name": "Devin Booker",
+      "n_games": 23,
+      "slug": "devin-booker",
+      "pts_with_ref": 25.22,
+      "pts_baseline": 26.54,
+      "pts_swing": -1.32,
+      "fta_swing": 0.31,
+      "pf_swing": 0.25
     },
     {
       "player_id": "3133626",
@@ -1397,6 +1397,17 @@
       "pf_swing": 0.04
     },
     {
+      "player_id": "6578",
+      "name": "Harrison Barnes",
+      "n_games": 20,
+      "slug": "harrison-barnes",
+      "pts_with_ref": 10.8,
+      "pts_baseline": 12.36,
+      "pts_swing": -1.56,
+      "fta_swing": -0.73,
+      "pf_swing": 0.31
+    },
+    {
       "player_id": "1628991",
       "name": "Jaren Jackson Jr.",
       "n_games": 17,
@@ -1408,17 +1419,6 @@
       "pf_swing": -0.08
     },
     {
-      "player_id": "6578",
-      "name": "Harrison Barnes",
-      "n_games": 20,
-      "slug": "harrison-barnes",
-      "pts_with_ref": 10.8,
-      "pts_baseline": 12.38,
-      "pts_swing": -1.58,
-      "fta_swing": -0.74,
-      "pf_swing": 0.3
-    },
-    {
       "player_id": "3136195",
       "name": "Karl-Anthony Towns",
       "n_games": 23,
@@ -1427,7 +1427,7 @@
       "pts_baseline": 22.82,
       "pts_swing": -1.6,
       "fta_swing": 0.08,
-      "pf_swing": -0.03
+      "pf_swing": -0.02
     },
     {
       "player_id": "203114",
@@ -1446,8 +1446,8 @@
       "n_games": 18,
       "slug": "isaac-okoro",
       "pts_with_ref": 6.28,
-      "pts_baseline": 7.98,
-      "pts_swing": -1.7,
+      "pts_baseline": 7.97,
+      "pts_swing": -1.69,
       "fta_swing": -0.64,
       "pf_swing": -0.42
     },
@@ -1514,7 +1514,7 @@
       "pts_with_ref": 19.57,
       "pts_baseline": 21.54,
       "pts_swing": -1.97,
-      "fta_swing": 0.01,
+      "fta_swing": 0.02,
       "pf_swing": 0.18
     },
     {
@@ -1523,8 +1523,8 @@
       "n_games": 16,
       "slug": "jalen-green",
       "pts_with_ref": 17.25,
-      "pts_baseline": 19.29,
-      "pts_swing": -2.04,
+      "pts_baseline": 19.3,
+      "pts_swing": -2.05,
       "fta_swing": -1.41,
       "pf_swing": 0.08
     },
@@ -1545,10 +1545,10 @@
       "n_games": 20,
       "slug": "luke-kennard",
       "pts_with_ref": 7.5,
-      "pts_baseline": 9.65,
-      "pts_swing": -2.15,
+      "pts_baseline": 9.67,
+      "pts_swing": -2.17,
       "fta_swing": -0.3,
-      "pf_swing": -0.15
+      "pf_swing": -0.16
     },
     {
       "player_id": "1629652",
@@ -1567,9 +1567,9 @@
       "n_games": 20,
       "slug": "miles-bridges",
       "pts_with_ref": 12.7,
-      "pts_baseline": 15.08,
-      "pts_swing": -2.38,
-      "fta_swing": 0.66,
+      "pts_baseline": 15.11,
+      "pts_swing": -2.41,
+      "fta_swing": 0.65,
       "pf_swing": -0.01
     },
     {

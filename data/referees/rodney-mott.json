@@ -13,16 +13,16 @@
     ],
     "first_season": "1995-96",
     "last_season": "2026-27",
-    "games_total": 1588,
-    "games_rs": 1519,
+    "games_total": 1589,
+    "games_rs": 1520,
     "games_po": 69,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 1,
     "active": true,
-    "quality_total": 1731,
+    "quality_total": 1732,
     "seasons_active": 30,
-    "quality_per_season": 57.7,
+    "quality_per_season": 57.73,
     "per_season": {
       "1995-96": {
         "rs": 18,
@@ -199,10 +199,10 @@
         "total": 42
       },
       "2026-27": {
-        "rs": 13,
+        "rs": 14,
         "po": 0,
         "pi": 0,
-        "total": 13
+        "total": 14
       }
     }
   },
@@ -239,23 +239,23 @@
     },
     {
       "team_abbr": "LAC",
-      "games": 124,
+      "games": 125,
       "wins": 64,
-      "losses": 60,
-      "win_pct": 0.52,
-      "home_games": 73,
+      "losses": 61,
+      "win_pct": 0.51,
+      "home_games": 74,
       "home_wins": 47,
-      "avg_margin_for_team": 1.07
+      "avg_margin_for_team": 0.76
     },
     {
       "team_abbr": "DEN",
-      "games": 124,
-      "wins": 59,
+      "games": 125,
+      "wins": 60,
       "losses": 65,
       "win_pct": 0.48,
       "home_games": 68,
       "home_wins": 43,
-      "avg_margin_for_team": -1.34
+      "avg_margin_for_team": -1.02
     },
     {
       "team_abbr": "POR",
@@ -520,17 +520,17 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 1519,
-      "n_boxscore": 1518,
-      "avg_total_points": 203.7,
+      "n": 1520,
+      "n_boxscore": 1519,
+      "avg_total_points": 203.71,
       "avg_total_fta": 47.64,
       "avg_total_pf": 42.23,
       "home_win_pct": 0.61,
-      "avg_abs_margin": 11.46,
+      "avg_abs_margin": 11.48,
       "ot_games": 67,
       "ot_rate": 0.04,
       "expected": {
-        "avg_total_points": 203.06,
+        "avg_total_points": 203.07,
         "avg_total_fta": 47.73,
         "avg_total_pf": 41.71,
         "avg_abs_margin": 11.12,
@@ -541,7 +541,7 @@
         "avg_total_points": 0.64,
         "avg_total_fta": -0.09,
         "avg_total_pf": 0.52,
-        "avg_abs_margin": 0.34,
+        "avg_abs_margin": 0.36,
         "home_win_pct": 0.02,
         "ot_rate": -0.02
       },
@@ -554,8 +554,8 @@
       "avg_total_pf_pctile": 74.02,
       "avg_total_pf_rank": 34,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 73.23,
-      "avg_abs_margin_rank": 35,
+      "avg_abs_margin_pctile": 76.38,
+      "avg_abs_margin_rank": 31,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 76.38,
       "home_win_pct_rank": 31,
@@ -613,35 +613,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 13,
+      "games_rs": 14,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 220.46,
-            "league": 225.3,
-            "diff": -4.84
+            "value": 220.0,
+            "league": 225.13,
+            "diff": -5.13
           },
           "avg_total_fta": {
-            "value": 45.54,
-            "league": 47.95,
-            "diff": -2.41
+            "value": 45.79,
+            "league": 47.99,
+            "diff": -2.2
           },
           "avg_total_pf": {
-            "value": 40.62,
-            "league": 42.63,
-            "diff": -2.01
+            "value": 40.93,
+            "league": 42.62,
+            "diff": -1.69
           },
           "avg_abs_margin": {
-            "value": 13.69,
-            "league": 12.24,
-            "diff": 1.45
+            "value": 15.43,
+            "league": 12.29,
+            "diff": 3.14
           },
           "home_win_pct": {
-            "value": 0.46,
+            "value": 0.43,
             "league": 0.51,
-            "diff": -0.05
+            "diff": -0.08
           },
           "ot_rate": {
             "value": 0.0,
@@ -2592,8 +2592,8 @@
       "n_games": 21,
       "slug": "jevon-carter",
       "pts_with_ref": 8.29,
-      "pts_baseline": 5.37,
-      "pts_swing": 2.92,
+      "pts_baseline": 5.36,
+      "pts_swing": 2.93,
       "fta_swing": -0.13,
       "pf_swing": 0.37
     },
@@ -2693,7 +2693,7 @@
       "pts_with_ref": 17.0,
       "pts_baseline": 14.69,
       "pts_swing": 2.31,
-      "fta_swing": -0.0,
+      "fta_swing": 0.0,
       "pf_swing": 0.18
     },
     {
@@ -2757,9 +2757,9 @@
       "n_games": 15,
       "slug": "deandre-hunter",
       "pts_with_ref": 16.53,
-      "pts_baseline": 14.34,
-      "pts_swing": 2.19,
-      "fta_swing": 1.69,
+      "pts_baseline": 14.35,
+      "pts_swing": 2.18,
+      "fta_swing": 1.68,
       "pf_swing": 0.17
     },
     {
@@ -2847,7 +2847,7 @@
       "pts_with_ref": 22.29,
       "pts_baseline": 24.31,
       "pts_swing": -2.02,
-      "fta_swing": -0.21,
+      "fta_swing": -0.22,
       "pf_swing": -0.3
     },
     {
@@ -2933,8 +2933,8 @@
       "n_games": 19,
       "slug": "anfernee-simons",
       "pts_with_ref": 12.68,
-      "pts_baseline": 15.02,
-      "pts_swing": -2.34,
+      "pts_baseline": 15.01,
+      "pts_swing": -2.33,
       "fta_swing": -1.04,
       "pf_swing": -0.08
     },
@@ -2959,17 +2959,6 @@
       "pts_swing": -2.36,
       "fta_swing": -0.65,
       "pf_swing": -0.02
-    },
-    {
-      "player_id": "1627750",
-      "name": "Jamal Murray",
-      "n_games": 29,
-      "slug": "jamal-murray",
-      "pts_with_ref": 16.59,
-      "pts_baseline": 18.95,
-      "pts_swing": -2.37,
-      "fta_swing": -0.79,
-      "pf_swing": -0.04
     },
     {
       "player_id": "4431680",
@@ -3038,6 +3027,17 @@
       "pf_swing": 0.01
     },
     {
+      "player_id": "1627750",
+      "name": "Jamal Murray",
+      "n_games": 30,
+      "slug": "jamal-murray",
+      "pts_with_ref": 16.53,
+      "pts_baseline": 19.17,
+      "pts_swing": -2.64,
+      "fta_swing": -0.89,
+      "pf_swing": -0.11
+    },
+    {
       "player_id": "204001",
       "name": "Kristaps Porzingis",
       "n_games": 19,
@@ -3054,9 +3054,9 @@
       "n_games": 27,
       "slug": "luka-doncic",
       "pts_with_ref": 25.81,
-      "pts_baseline": 28.71,
+      "pts_baseline": 28.72,
       "pts_swing": -2.9,
-      "fta_swing": -0.42,
+      "fta_swing": -0.41,
       "pf_swing": 0.04
     },
     {

@@ -11,16 +11,16 @@
     ],
     "first_season": "2025-26",
     "last_season": "2026-27",
-    "games_total": 14,
-    "games_rs": 14,
+    "games_total": 15,
+    "games_rs": 15,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 14,
+    "quality_total": 15,
     "seasons_active": 2,
-    "quality_per_season": 7.0,
+    "quality_per_season": 7.5,
     "per_season": {
       "2025-26": {
         "rs": 3,
@@ -29,10 +29,10 @@
         "total": 3
       },
       "2026-27": {
-        "rs": 11,
+        "rs": 12,
         "po": 0,
         "pi": 0,
-        "total": 11
+        "total": 12
       }
     }
   },
@@ -218,6 +218,26 @@
       "avg_margin_for_team": -5.0
     },
     {
+      "team_abbr": "MIN",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": -6.0
+    },
+    {
+      "team_abbr": "PHX",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 6.0
+    },
+    {
       "team_abbr": "CHA",
       "games": 1,
       "wins": 0,
@@ -230,29 +250,29 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 14,
-      "n_boxscore": 14,
-      "avg_total_points": 222.5,
-      "avg_total_fta": 51.64,
-      "avg_total_pf": 43.57,
-      "home_win_pct": 0.43,
-      "avg_abs_margin": 9.64,
+      "n": 15,
+      "n_boxscore": 15,
+      "avg_total_points": 223.13,
+      "avg_total_fta": 52.6,
+      "avg_total_pf": 44.2,
+      "home_win_pct": 0.4,
+      "avg_abs_margin": 9.4,
       "ot_games": 0,
       "ot_rate": 0.0,
       "expected": {
-        "avg_total_points": 226.41,
-        "avg_total_fta": 47.73,
-        "avg_total_pf": 42.0,
-        "avg_abs_margin": 12.45,
+        "avg_total_points": 226.2,
+        "avg_total_fta": 47.77,
+        "avg_total_pf": 42.03,
+        "avg_abs_margin": 12.48,
         "home_win_pct": 0.52,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": -3.91,
-        "avg_total_fta": 3.91,
-        "avg_total_pf": 1.57,
-        "avg_abs_margin": -2.81,
-        "home_win_pct": -0.09,
+        "avg_total_points": -3.07,
+        "avg_total_fta": 4.83,
+        "avg_total_pf": 2.17,
+        "avg_abs_margin": -3.08,
+        "home_win_pct": -0.12,
         "ot_rate": -0.04
       },
       "avg_total_points_qualifying": 128,
@@ -323,35 +343,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 11,
+      "games_rs": 12,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 224.09,
-            "league": 225.3,
-            "diff": -1.21
+            "value": 224.75,
+            "league": 225.13,
+            "diff": -0.38
           },
           "avg_total_fta": {
-            "value": 54.18,
-            "league": 47.95,
-            "diff": 6.23
+            "value": 55.17,
+            "league": 47.99,
+            "diff": 7.18
           },
           "avg_total_pf": {
-            "value": 44.36,
-            "league": 42.63,
-            "diff": 1.73
+            "value": 45.08,
+            "league": 42.62,
+            "diff": 2.46
           },
           "avg_abs_margin": {
-            "value": 8.27,
-            "league": 12.24,
-            "diff": -3.97
+            "value": 8.08,
+            "league": 12.29,
+            "diff": -4.21
           },
           "home_win_pct": {
-            "value": 0.55,
+            "value": 0.5,
             "league": 0.51,
-            "diff": 0.04
+            "diff": -0.01
           },
           "ot_rate": {
             "value": 0.0,
@@ -420,6 +440,24 @@
       "game_date": "2026-11-04",
       "game_id": "401909934",
       "player_slug": "luka-doncic"
+    },
+    {
+      "player_name": "Devin Booker",
+      "pts": 40,
+      "team_abbr": "PHX",
+      "opp_abbr": "MIN",
+      "game_date": "2026-12-21",
+      "game_id": "401910164",
+      "player_slug": "devin-booker"
+    },
+    {
+      "player_name": "LaMelo Ball",
+      "pts": 39,
+      "team_abbr": "MIN",
+      "opp_abbr": "PHX",
+      "game_date": "2026-12-21",
+      "game_id": "401910164",
+      "player_slug": "lamelo-ball"
     },
     {
       "player_name": "Darius Acuff Jr.",
@@ -609,24 +647,6 @@
       "game_date": "2026-10-29",
       "game_id": "401909894",
       "player_slug": "deandre-hunter"
-    },
-    {
-      "player_name": "Precious Achiuwa",
-      "pts": 24,
-      "team_abbr": "SAC",
-      "opp_abbr": "NOP",
-      "game_date": "2026-10-29",
-      "game_id": "401909894",
-      "player_slug": "precious-achiuwa"
-    },
-    {
-      "player_name": "Jayson Tatum",
-      "pts": 24,
-      "team_abbr": "BOS",
-      "opp_abbr": "DEN",
-      "game_date": "2026-11-18",
-      "game_id": "401910015",
-      "player_slug": "jayson-tatum"
     }
   ],
   "player_swings": [],
@@ -635,12 +655,12 @@
     {
       "name": "Josh Tiven",
       "slug": "josh-tiven",
-      "games": 6
+      "games": 7
     },
     {
       "name": "Eric Dalen",
       "slug": "eric-dalen",
-      "games": 4
+      "games": 5
     },
     {
       "name": "Jason Goldenberg",

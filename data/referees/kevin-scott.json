@@ -442,7 +442,7 @@
       "ot_games": 40,
       "ot_rate": 0.05,
       "expected": {
-        "avg_total_points": 216.06,
+        "avg_total_points": 216.05,
         "avg_total_fta": 45.07,
         "avg_total_pf": 39.51,
         "avg_abs_margin": 11.7,
@@ -450,7 +450,7 @@
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 0.59,
+        "avg_total_points": 0.6,
         "avg_total_fta": -1.04,
         "avg_total_pf": -0.58,
         "avg_abs_margin": 0.76,
@@ -463,11 +463,11 @@
       "avg_total_fta_pctile": 11.81,
       "avg_total_fta_rank": 113,
       "avg_total_fta_qualifying": 128,
-      "avg_total_pf_pctile": 25.2,
-      "avg_total_pf_rank": 96,
+      "avg_total_pf_pctile": 24.41,
+      "avg_total_pf_rank": 97,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 96.85,
-      "avg_abs_margin_rank": 5,
+      "avg_abs_margin_pctile": 96.06,
+      "avg_abs_margin_rank": 6,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 22.05,
       "home_win_pct_rank": 100,
@@ -532,23 +532,23 @@
         "rs": {
           "avg_total_points": {
             "value": 216.11,
-            "league": 225.3,
-            "diff": -9.19
+            "league": 225.13,
+            "diff": -9.02
           },
           "avg_total_fta": {
             "value": 39.11,
-            "league": 47.95,
-            "diff": -8.84
+            "league": 47.99,
+            "diff": -8.88
           },
           "avg_total_pf": {
             "value": 37.0,
-            "league": 42.63,
-            "diff": -5.63
+            "league": 42.62,
+            "diff": -5.62
           },
           "avg_abs_margin": {
             "value": 12.84,
-            "league": 12.24,
-            "diff": 0.6
+            "league": 12.29,
+            "diff": 0.55
           },
           "home_win_pct": {
             "value": 0.37,
@@ -1777,17 +1777,6 @@
       "pf_swing": -0.3
     },
     {
-      "player_id": "4431675",
-      "name": "Trendon Watford",
-      "n_games": 18,
-      "slug": "trendon-watford",
-      "pts_with_ref": 9.22,
-      "pts_baseline": 6.75,
-      "pts_swing": 2.47,
-      "fta_swing": 0.67,
-      "pf_swing": 0.35
-    },
-    {
       "player_id": "1629018",
       "name": "Gary Trent Jr.",
       "n_games": 17,
@@ -1797,6 +1786,17 @@
       "pts_swing": 2.45,
       "fta_swing": -0.02,
       "pf_swing": -0.02
+    },
+    {
+      "player_id": "4431675",
+      "name": "Trendon Watford",
+      "n_games": 18,
+      "slug": "trendon-watford",
+      "pts_with_ref": 9.22,
+      "pts_baseline": 6.77,
+      "pts_swing": 2.45,
+      "fta_swing": 0.67,
+      "pf_swing": 0.35
     },
     {
       "player_id": "1626144",
@@ -1826,9 +1826,9 @@
       "n_games": 15,
       "slug": "anthony-black",
       "pts_with_ref": 13.07,
-      "pts_baseline": 10.85,
-      "pts_swing": 2.22,
-      "fta_swing": -0.61,
+      "pts_baseline": 10.84,
+      "pts_swing": 2.23,
+      "fta_swing": -0.59,
       "pf_swing": -0.08
     },
     {
@@ -2052,6 +2052,17 @@
       "pf_swing": 0.18
     },
     {
+      "player_id": "4397002",
+      "name": "Ayo Dosunmu",
+      "n_games": 17,
+      "slug": "ayo-dosunmu",
+      "pts_with_ref": 10.94,
+      "pts_baseline": 13.23,
+      "pts_swing": -2.29,
+      "fta_swing": 0.11,
+      "pf_swing": -0.44
+    },
+    {
       "player_id": "1628369",
       "name": "Jayson Tatum",
       "n_games": 39,
@@ -2061,17 +2072,6 @@
       "pts_swing": -2.3,
       "fta_swing": -0.06,
       "pf_swing": 0.03
-    },
-    {
-      "player_id": "4397002",
-      "name": "Ayo Dosunmu",
-      "n_games": 17,
-      "slug": "ayo-dosunmu",
-      "pts_with_ref": 10.94,
-      "pts_baseline": 13.3,
-      "pts_swing": -2.36,
-      "fta_swing": 0.09,
-      "pf_swing": -0.44
     },
     {
       "player_id": "201566",
@@ -2200,9 +2200,9 @@
       "n_games": 20,
       "slug": "tyrese-maxey",
       "pts_with_ref": 18.25,
-      "pts_baseline": 21.36,
-      "pts_swing": -3.11,
-      "fta_swing": -1.17,
+      "pts_baseline": 21.32,
+      "pts_swing": -3.07,
+      "fta_swing": -1.18,
       "pf_swing": -0.25
     },
     {
