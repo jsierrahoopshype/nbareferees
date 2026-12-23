@@ -12,16 +12,16 @@
     ],
     "first_season": "2025-26",
     "last_season": "2026-27",
-    "games_total": 7,
-    "games_rs": 7,
+    "games_total": 8,
+    "games_rs": 8,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 7,
+    "quality_total": 8,
     "seasons_active": 2,
-    "quality_per_season": 3.5,
+    "quality_per_season": 4.0,
     "per_season": {
       "2025-26": {
         "rs": 3,
@@ -30,10 +30,10 @@
         "total": 3
       },
       "2026-27": {
-        "rs": 4,
+        "rs": 5,
         "po": 0,
         "pi": 0,
-        "total": 4
+        "total": 5
       }
     }
   },
@@ -137,33 +137,53 @@
       "home_games": 0,
       "home_wins": 0,
       "avg_margin_for_team": 10.0
+    },
+    {
+      "team_abbr": "OKC",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": -10.0
+    },
+    {
+      "team_abbr": "DET",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 10.0
     }
   ],
   "whistle_profile": {
     "rs": {
-      "n": 7,
-      "n_boxscore": 7,
-      "avg_total_points": 238.43,
-      "avg_total_fta": 56.57,
-      "avg_total_pf": 50.0,
-      "home_win_pct": 0.57,
-      "avg_abs_margin": 19.0,
+      "n": 8,
+      "n_boxscore": 8,
+      "avg_total_points": 239.12,
+      "avg_total_fta": 54.12,
+      "avg_total_pf": 48.0,
+      "home_win_pct": 0.5,
+      "avg_abs_margin": 17.88,
       "ot_games": 0,
       "ot_rate": 0.0,
       "expected": {
-        "avg_total_points": 227.42,
-        "avg_total_fta": 47.53,
-        "avg_total_pf": 41.36,
-        "avg_abs_margin": 12.69,
-        "home_win_pct": 0.53,
+        "avg_total_points": 227.17,
+        "avg_total_fta": 47.55,
+        "avg_total_pf": 41.49,
+        "avg_abs_margin": 12.63,
+        "home_win_pct": 0.52,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": 11.01,
-        "avg_total_fta": 9.04,
-        "avg_total_pf": 8.64,
-        "avg_abs_margin": 6.31,
-        "home_win_pct": 0.04,
+        "avg_total_points": 11.95,
+        "avg_total_fta": 6.57,
+        "avg_total_pf": 6.51,
+        "avg_abs_margin": 5.25,
+        "home_win_pct": -0.02,
         "ot_rate": -0.04
       },
       "avg_total_points_qualifying": 128,
@@ -234,35 +254,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 4,
+      "games_rs": 5,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 229.0,
-            "league": 225.13,
-            "diff": 3.87
+            "value": 232.0,
+            "league": 225.19,
+            "diff": 6.81
           },
           "avg_total_fta": {
-            "value": 55.75,
-            "league": 47.99,
-            "diff": 7.76
+            "value": 52.0,
+            "league": 47.94,
+            "diff": 4.06
           },
           "avg_total_pf": {
-            "value": 54.0,
-            "league": 42.62,
-            "diff": 11.38
+            "value": 50.0,
+            "league": 42.58,
+            "diff": 7.42
           },
           "avg_abs_margin": {
-            "value": 22.5,
-            "league": 12.29,
-            "diff": 10.21
+            "value": 20.0,
+            "league": 12.27,
+            "diff": 7.73
           },
           "home_win_pct": {
-            "value": 0.75,
+            "value": 0.6,
             "league": 0.51,
-            "diff": 0.24
+            "diff": 0.09
           },
           "ot_rate": {
             "value": 0.0,
@@ -358,6 +378,15 @@
       "game_date": "2025-10-29",
       "game_id": "401809986",
       "player_slug": "scottie-barnes"
+    },
+    {
+      "player_name": "Shai Gilgeous-Alexander",
+      "pts": 31,
+      "team_abbr": "OKC",
+      "opp_abbr": "DET",
+      "game_date": "2026-12-22",
+      "game_id": "401910170",
+      "player_slug": "shai-gilgeous-alexander"
     },
     {
       "player_name": "Brandon Ingram",
@@ -477,6 +506,24 @@
       "player_slug": "jrue-holiday"
     },
     {
+      "player_name": "Duncan Robinson",
+      "pts": 22,
+      "team_abbr": "DET",
+      "opp_abbr": "OKC",
+      "game_date": "2026-12-22",
+      "game_id": "401910170",
+      "player_slug": "duncan-robinson"
+    },
+    {
+      "player_name": "Daniss Jenkins",
+      "pts": 21,
+      "team_abbr": "DET",
+      "opp_abbr": "OKC",
+      "game_date": "2026-12-22",
+      "game_id": "401910170",
+      "player_slug": "daniss-jenkins"
+    },
+    {
       "player_name": "Norman Powell",
       "pts": 20,
       "team_abbr": "CHI",
@@ -511,33 +558,6 @@
       "game_date": "2026-12-16",
       "game_id": "401910124",
       "player_slug": "matas-buzelis"
-    },
-    {
-      "player_name": "Alperen Sengun",
-      "pts": 18,
-      "team_abbr": "HOU",
-      "opp_abbr": "TOR",
-      "game_date": "2025-10-29",
-      "game_id": "401809986",
-      "player_slug": "alperen-sengun"
-    },
-    {
-      "player_name": "Amen Thompson",
-      "pts": 18,
-      "team_abbr": "HOU",
-      "opp_abbr": "TOR",
-      "game_date": "2025-10-29",
-      "game_id": "401809986",
-      "player_slug": "amen-thompson"
-    },
-    {
-      "player_name": "Isaiah Collier",
-      "pts": 18,
-      "team_abbr": "UTA",
-      "opp_abbr": "LAL",
-      "game_date": "2025-12-18",
-      "game_id": "401810234",
-      "player_slug": "isaiah-collier"
     }
   ],
   "player_swings": [],

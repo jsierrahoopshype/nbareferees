@@ -395,7 +395,7 @@
       "ot_rate": 0.03,
       "expected": {
         "avg_total_points": 226.36,
-        "avg_total_fta": 44.99,
+        "avg_total_fta": 44.98,
         "avg_total_pf": 39.13,
         "avg_abs_margin": 12.3,
         "home_win_pct": 0.55,
@@ -403,7 +403,7 @@
       },
       "differential": {
         "avg_total_points": 0.88,
-        "avg_total_fta": -0.37,
+        "avg_total_fta": -0.36,
         "avg_total_pf": -0.58,
         "avg_abs_margin": 0.18,
         "home_win_pct": 0.0,
@@ -412,8 +412,8 @@
       "avg_total_points_pctile": 58.27,
       "avg_total_points_rank": 54,
       "avg_total_points_qualifying": 128,
-      "avg_total_fta_pctile": 37.01,
-      "avg_total_fta_rank": 81,
+      "avg_total_fta_pctile": 37.8,
+      "avg_total_fta_rank": 80,
       "avg_total_fta_qualifying": 128,
       "avg_total_pf_pctile": 25.2,
       "avg_total_pf_rank": 96,
@@ -484,23 +484,23 @@
         "rs": {
           "avg_total_points": {
             "value": 229.0,
-            "league": 225.13,
-            "diff": 3.87
+            "league": 225.19,
+            "diff": 3.81
           },
           "avg_total_fta": {
             "value": 43.71,
-            "league": 47.99,
-            "diff": -4.28
+            "league": 47.94,
+            "diff": -4.23
           },
           "avg_total_pf": {
             "value": 39.43,
-            "league": 42.62,
-            "diff": -3.19
+            "league": 42.58,
+            "diff": -3.15
           },
           "avg_abs_margin": {
             "value": 15.57,
-            "league": 12.29,
-            "diff": 3.28
+            "league": 12.27,
+            "diff": 3.3
           },
           "home_win_pct": {
             "value": 0.36,
@@ -1181,9 +1181,9 @@
       "slug": "isaiah-joe",
       "pts_with_ref": 11.67,
       "pts_baseline": 9.73,
-      "pts_swing": 1.94,
-      "fta_swing": -0.16,
-      "pf_swing": 0.78
+      "pts_swing": 1.93,
+      "fta_swing": -0.14,
+      "pf_swing": 0.8
     },
     {
       "player_id": "4066262",
@@ -1428,6 +1428,17 @@
       "pf_swing": -0.09
     },
     {
+      "player_id": "4278594",
+      "name": "Naji Marshall",
+      "n_games": 18,
+      "slug": "naji-marshall",
+      "pts_with_ref": 8.67,
+      "pts_baseline": 10.31,
+      "pts_swing": -1.64,
+      "fta_swing": -0.21,
+      "pf_swing": -0.16
+    },
+    {
       "player_id": "4278073",
       "name": "Shai Gilgeous-Alexander",
       "n_games": 15,
@@ -1437,17 +1448,6 @@
       "pts_swing": -1.66,
       "fta_swing": 0.73,
       "pf_swing": -0.14
-    },
-    {
-      "player_id": "4278594",
-      "name": "Naji Marshall",
-      "n_games": 18,
-      "slug": "naji-marshall",
-      "pts_with_ref": 8.67,
-      "pts_baseline": 10.34,
-      "pts_swing": -1.67,
-      "fta_swing": -0.22,
-      "pf_swing": -0.17
     },
     {
       "player_id": "2490149",
@@ -1543,8 +1543,8 @@
       "n_games": 20,
       "slug": "john-collins",
       "pts_with_ref": 13.15,
-      "pts_baseline": 15.59,
-      "pts_swing": -2.44,
+      "pts_baseline": 15.61,
+      "pts_swing": -2.46,
       "fta_swing": -0.38,
       "pf_swing": 0.5
     },

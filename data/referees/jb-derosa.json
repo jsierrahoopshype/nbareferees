@@ -13,16 +13,16 @@
     ],
     "first_season": "2003-04",
     "last_season": "2026-27",
-    "games_total": 925,
-    "games_rs": 857,
+    "games_total": 926,
+    "games_rs": 858,
     "games_po": 68,
     "games_pi": 0,
     "finals_games": 5,
     "game7s": 0,
     "active": true,
-    "quality_total": 1151,
+    "quality_total": 1152,
     "seasons_active": 17,
-    "quality_per_season": 67.71,
+    "quality_per_season": 67.76,
     "per_season": {
       "2003-04": {
         "rs": 33,
@@ -121,10 +121,10 @@
         "total": 68
       },
       "2026-27": {
-        "rs": 22,
+        "rs": 23,
         "po": 0,
         "pi": 0,
-        "total": 22
+        "total": 23
       }
     }
   },
@@ -320,6 +320,16 @@
       "avg_margin_for_team": -5.57
     },
     {
+      "team_abbr": "DAL",
+      "games": 59,
+      "wins": 37,
+      "losses": 22,
+      "win_pct": 0.63,
+      "home_games": 29,
+      "home_wins": 23,
+      "avg_margin_for_team": 4.83
+    },
+    {
       "team_abbr": "SAC",
       "games": 59,
       "wins": 28,
@@ -328,16 +338,6 @@
       "home_games": 30,
       "home_wins": 15,
       "avg_margin_for_team": 0.29
-    },
-    {
-      "team_abbr": "DAL",
-      "games": 58,
-      "wins": 36,
-      "losses": 22,
-      "win_pct": 0.62,
-      "home_games": 29,
-      "home_wins": 23,
-      "avg_margin_for_team": 4.74
     },
     {
       "team_abbr": "MEM",
@@ -390,6 +390,16 @@
       "avg_margin_for_team": -2.19
     },
     {
+      "team_abbr": "GSW",
+      "games": 51,
+      "wins": 22,
+      "losses": 29,
+      "win_pct": 0.43,
+      "home_games": 23,
+      "home_wins": 12,
+      "avg_margin_for_team": -3.33
+    },
+    {
       "team_abbr": "HOU",
       "games": 50,
       "wins": 21,
@@ -398,16 +408,6 @@
       "home_games": 21,
       "home_wins": 10,
       "avg_margin_for_team": -0.82
-    },
-    {
-      "team_abbr": "GSW",
-      "games": 50,
-      "wins": 22,
-      "losses": 28,
-      "win_pct": 0.44,
-      "home_games": 22,
-      "home_wins": 12,
-      "avg_margin_for_team": -3.2
     },
     {
       "team_abbr": "WAS",
@@ -442,17 +442,17 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 857,
-      "n_boxscore": 857,
-      "avg_total_points": 213.37,
-      "avg_total_fta": 48.59,
-      "avg_total_pf": 41.24,
+      "n": 858,
+      "n_boxscore": 858,
+      "avg_total_points": 213.41,
+      "avg_total_fta": 48.58,
+      "avg_total_pf": 41.23,
       "home_win_pct": 0.58,
       "avg_abs_margin": 11.07,
       "ot_games": 65,
       "ot_rate": 0.08,
       "expected": {
-        "avg_total_points": 212.35,
+        "avg_total_points": 212.36,
         "avg_total_fta": 47.65,
         "avg_total_pf": 41.36,
         "avg_abs_margin": 11.51,
@@ -460,9 +460,9 @@
         "ot_rate": 0.06
       },
       "differential": {
-        "avg_total_points": 1.02,
-        "avg_total_fta": 0.94,
-        "avg_total_pf": -0.12,
+        "avg_total_points": 1.05,
+        "avg_total_fta": 0.93,
+        "avg_total_pf": -0.13,
         "avg_abs_margin": -0.44,
         "home_win_pct": 0.01,
         "ot_rate": 0.02
@@ -473,8 +473,8 @@
       "avg_total_fta_pctile": 79.53,
       "avg_total_fta_rank": 27,
       "avg_total_fta_qualifying": 128,
-      "avg_total_pf_pctile": 42.52,
-      "avg_total_pf_rank": 74,
+      "avg_total_pf_pctile": 41.73,
+      "avg_total_pf_rank": 75,
       "avg_total_pf_qualifying": 128,
       "avg_abs_margin_pctile": 13.39,
       "avg_abs_margin_rank": 111,
@@ -535,40 +535,40 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 22,
+      "games_rs": 23,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 230.45,
-            "league": 225.13,
-            "diff": 5.32
+            "value": 231.13,
+            "league": 225.19,
+            "diff": 5.94
           },
           "avg_total_fta": {
-            "value": 49.55,
-            "league": 47.99,
-            "diff": 1.56
+            "value": 49.04,
+            "league": 47.94,
+            "diff": 1.1
           },
           "avg_total_pf": {
-            "value": 42.45,
-            "league": 42.62,
-            "diff": -0.17
+            "value": 41.96,
+            "league": 42.58,
+            "diff": -0.62
           },
           "avg_abs_margin": {
-            "value": 12.91,
-            "league": 12.29,
-            "diff": 0.62
+            "value": 12.78,
+            "league": 12.27,
+            "diff": 0.51
           },
           "home_win_pct": {
-            "value": 0.45,
+            "value": 0.43,
             "league": 0.51,
-            "diff": -0.06
+            "diff": -0.08
           },
           "ot_rate": {
-            "value": 0.14,
+            "value": 0.13,
             "league": 0.04,
-            "diff": 0.1
+            "diff": 0.09
           }
         }
       }
@@ -2107,8 +2107,8 @@
       "n_games": 28,
       "slug": "duncan-robinson",
       "pts_with_ref": 13.71,
-      "pts_baseline": 11.48,
-      "pts_swing": 2.23,
+      "pts_baseline": 11.49,
+      "pts_swing": 2.22,
       "fta_swing": 0.57,
       "pf_swing": -0.04
     },

@@ -1,7 +1,20 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "in_season": true,
   "spotlight": [
+    {
+      "official_id": "sharae-mitchell",
+      "name": "Sha'Rae Mitchell",
+      "slug": "sharae-mitchell",
+      "window": "cal30",
+      "window_label": "Last 30 days",
+      "stat": "avg_abs_margin",
+      "value": 3.5,
+      "baseline": 13.16,
+      "diff": -9.66,
+      "n": 4,
+      "pctile_rank": 0.0
+    },
     {
       "official_id": "matt-kallio",
       "name": "Matt Kallio",
@@ -55,19 +68,6 @@
       "pctile_rank": 99.95
     },
     {
-      "official_id": "sharae-mitchell",
-      "name": "Sha'Rae Mitchell",
-      "slug": "sharae-mitchell",
-      "window": "n10",
-      "window_label": "Last 10 games",
-      "stat": "avg_abs_margin",
-      "value": 6.5,
-      "baseline": 13.16,
-      "diff": -6.66,
-      "n": 10,
-      "pctile_rank": 0.12
-    },
-    {
       "official_id": "brandon-adair",
       "name": "Brandon Adair",
       "slug": "brandon-adair",
@@ -77,7 +77,7 @@
       "value": 4.0,
       "baseline": 11.48,
       "diff": -7.48,
-      "n": 5,
+      "n": 4,
       "pctile_rank": 0.16
     }
   ]

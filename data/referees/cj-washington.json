@@ -13,16 +13,16 @@
     ],
     "first_season": "2014-15",
     "last_season": "2026-27",
-    "games_total": 445,
-    "games_rs": 445,
+    "games_total": 446,
+    "games_rs": 446,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 445,
+    "quality_total": 446,
     "seasons_active": 13,
-    "quality_per_season": 34.23,
+    "quality_per_season": 34.31,
     "per_season": {
       "2014-15": {
         "rs": 10,
@@ -97,10 +97,10 @@
         "total": 41
       },
       "2026-27": {
-        "rs": 19,
+        "rs": 20,
         "po": 0,
         "pi": 0,
-        "total": 19
+        "total": 20
       }
     }
   },
@@ -196,6 +196,16 @@
       "avg_margin_for_team": 1.33
     },
     {
+      "team_abbr": "WAS",
+      "games": 33,
+      "wins": 16,
+      "losses": 17,
+      "win_pct": 0.48,
+      "home_games": 16,
+      "home_wins": 10,
+      "avg_margin_for_team": 0.03
+    },
+    {
       "team_abbr": "SAS",
       "games": 33,
       "wins": 18,
@@ -204,16 +214,6 @@
       "home_games": 21,
       "home_wins": 11,
       "avg_margin_for_team": 1.67
-    },
-    {
-      "team_abbr": "WAS",
-      "games": 32,
-      "wins": 15,
-      "losses": 17,
-      "win_pct": 0.47,
-      "home_games": 15,
-      "home_wins": 9,
-      "avg_margin_for_team": -0.19
     },
     {
       "team_abbr": "CHA",
@@ -296,6 +296,16 @@
       "avg_margin_for_team": 0.59
     },
     {
+      "team_abbr": "TOR",
+      "games": 27,
+      "wins": 10,
+      "losses": 17,
+      "win_pct": 0.37,
+      "home_games": 13,
+      "home_wins": 6,
+      "avg_margin_for_team": -1.96
+    },
+    {
       "team_abbr": "IND",
       "games": 27,
       "wins": 12,
@@ -324,16 +334,6 @@
       "home_games": 11,
       "home_wins": 2,
       "avg_margin_for_team": -3.81
-    },
-    {
-      "team_abbr": "TOR",
-      "games": 26,
-      "wins": 10,
-      "losses": 16,
-      "win_pct": 0.38,
-      "home_games": 13,
-      "home_wins": 6,
-      "avg_margin_for_team": -1.77
     },
     {
       "team_abbr": "MIL",
@@ -408,33 +408,33 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 445,
-      "n_boxscore": 445,
-      "avg_total_points": 224.4,
-      "avg_total_fta": 46.91,
+      "n": 446,
+      "n_boxscore": 446,
+      "avg_total_points": 224.37,
+      "avg_total_fta": 46.92,
       "avg_total_pf": 40.48,
       "home_win_pct": 0.51,
-      "avg_abs_margin": 11.93,
+      "avg_abs_margin": 11.92,
       "ot_games": 19,
       "ot_rate": 0.04,
       "expected": {
         "avg_total_points": 222.96,
-        "avg_total_fta": 45.03,
+        "avg_total_fta": 45.04,
         "avg_total_pf": 39.44,
         "avg_abs_margin": 12.04,
         "home_win_pct": 0.56,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 1.44,
+        "avg_total_points": 1.41,
         "avg_total_fta": 1.88,
         "avg_total_pf": 1.04,
-        "avg_abs_margin": -0.11,
+        "avg_abs_margin": -0.12,
         "home_win_pct": -0.05,
         "ot_rate": -0.01
       },
-      "avg_total_points_pctile": 75.59,
-      "avg_total_points_rank": 32,
+      "avg_total_points_pctile": 74.02,
+      "avg_total_points_rank": 34,
       "avg_total_points_qualifying": 128,
       "avg_total_fta_pctile": 96.06,
       "avg_total_fta_rank": 6,
@@ -442,8 +442,8 @@
       "avg_total_pf_pctile": 88.98,
       "avg_total_pf_rank": 15,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 40.16,
-      "avg_abs_margin_rank": 77,
+      "avg_abs_margin_pctile": 38.58,
+      "avg_abs_margin_rank": 79,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 0.79,
       "home_win_pct_rank": 127,
@@ -501,35 +501,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 19,
+      "games_rs": 20,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 225.74,
-            "league": 225.13,
-            "diff": 0.61
+            "value": 225.0,
+            "league": 225.19,
+            "diff": -0.19
           },
           "avg_total_fta": {
-            "value": 52.95,
-            "league": 47.99,
-            "diff": 4.96
+            "value": 52.7,
+            "league": 47.94,
+            "diff": 4.76
           },
           "avg_total_pf": {
-            "value": 45.53,
-            "league": 42.62,
-            "diff": 2.91
+            "value": 45.4,
+            "league": 42.58,
+            "diff": 2.82
           },
           "avg_abs_margin": {
-            "value": 13.32,
-            "league": 12.29,
-            "diff": 1.03
+            "value": 13.0,
+            "league": 12.27,
+            "diff": 0.73
           },
           "home_win_pct": {
-            "value": 0.53,
+            "value": 0.55,
             "league": 0.51,
-            "diff": 0.02
+            "diff": 0.04
           },
           "ot_rate": {
             "value": 0.0,
@@ -1480,17 +1480,6 @@
       "pf_swing": 0.54
     },
     {
-      "player_id": "4222252",
-      "name": "Isaiah Hartenstein",
-      "n_games": 15,
-      "slug": "isaiah-hartenstein",
-      "pts_with_ref": 9.47,
-      "pts_baseline": 7.81,
-      "pts_swing": 1.65,
-      "fta_swing": 0.91,
-      "pf_swing": 0.07
-    },
-    {
       "player_id": "201950",
       "name": "Jrue Holiday",
       "n_games": 27,
@@ -1511,6 +1500,17 @@
       "pts_swing": 1.64,
       "fta_swing": 0.42,
       "pf_swing": -0.58
+    },
+    {
+      "player_id": "4222252",
+      "name": "Isaiah Hartenstein",
+      "n_games": 15,
+      "slug": "isaiah-hartenstein",
+      "pts_with_ref": 9.47,
+      "pts_baseline": 7.84,
+      "pts_swing": 1.63,
+      "fta_swing": 0.9,
+      "pf_swing": 0.07
     },
     {
       "player_id": "202694",
@@ -1639,8 +1639,8 @@
       "n_games": 18,
       "slug": "georges-niang",
       "pts_with_ref": 6.5,
-      "pts_baseline": 8.44,
-      "pts_swing": -1.94,
+      "pts_baseline": 8.46,
+      "pts_swing": -1.96,
       "fta_swing": 0.32,
       "pf_swing": 0.03
     },

@@ -13,16 +13,16 @@
     ],
     "first_season": "2018-19",
     "last_season": "2026-27",
-    "games_total": 422,
-    "games_rs": 420,
+    "games_total": 423,
+    "games_rs": 421,
     "games_po": 2,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 424,
+    "quality_total": 425,
     "seasons_active": 9,
-    "quality_per_season": 47.11,
+    "quality_per_season": 47.22,
     "per_season": {
       "2018-19": {
         "rs": 30,
@@ -73,10 +73,10 @@
         "total": 64
       },
       "2026-27": {
-        "rs": 19,
+        "rs": 20,
         "po": 0,
         "pi": 0,
-        "total": 19
+        "total": 20
       }
     }
   },
@@ -152,6 +152,16 @@
       "avg_margin_for_team": 3.83
     },
     {
+      "team_abbr": "OKC",
+      "games": 30,
+      "wins": 17,
+      "losses": 13,
+      "win_pct": 0.57,
+      "home_games": 16,
+      "home_wins": 9,
+      "avg_margin_for_team": 1.53
+    },
+    {
       "team_abbr": "CLE",
       "games": 30,
       "wins": 18,
@@ -180,16 +190,6 @@
       "home_games": 17,
       "home_wins": 6,
       "avg_margin_for_team": -5.79
-    },
-    {
-      "team_abbr": "OKC",
-      "games": 29,
-      "wins": 17,
-      "losses": 12,
-      "win_pct": 0.59,
-      "home_games": 15,
-      "home_wins": 9,
-      "avg_margin_for_team": 1.93
     },
     {
       "team_abbr": "BOS",
@@ -232,6 +232,16 @@
       "avg_margin_for_team": 4.41
     },
     {
+      "team_abbr": "DET",
+      "games": 29,
+      "wins": 9,
+      "losses": 20,
+      "win_pct": 0.31,
+      "home_games": 13,
+      "home_wins": 5,
+      "avg_margin_for_team": -6.21
+    },
+    {
       "team_abbr": "LAC",
       "games": 28,
       "wins": 15,
@@ -260,16 +270,6 @@
       "home_games": 14,
       "home_wins": 7,
       "avg_margin_for_team": -3.5
-    },
-    {
-      "team_abbr": "DET",
-      "games": 28,
-      "wins": 8,
-      "losses": 20,
-      "win_pct": 0.29,
-      "home_games": 13,
-      "home_wins": 5,
-      "avg_margin_for_team": -6.79
     },
     {
       "team_abbr": "NYK",
@@ -384,45 +384,45 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 420,
-      "n_boxscore": 420,
-      "avg_total_points": 225.49,
-      "avg_total_fta": 45.5,
-      "avg_total_pf": 39.16,
-      "home_win_pct": 0.54,
+      "n": 421,
+      "n_boxscore": 421,
+      "avg_total_points": 225.53,
+      "avg_total_fta": 45.48,
+      "avg_total_pf": 39.15,
+      "home_win_pct": 0.53,
       "avg_abs_margin": 12.83,
       "ot_games": 17,
       "ot_rate": 0.04,
       "expected": {
         "avg_total_points": 226.22,
-        "avg_total_fta": 45.03,
-        "avg_total_pf": 39.23,
+        "avg_total_fta": 45.04,
+        "avg_total_pf": 39.24,
         "avg_abs_margin": 12.3,
         "home_win_pct": 0.55,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -0.73,
-        "avg_total_fta": 0.47,
-        "avg_total_pf": -0.07,
+        "avg_total_points": -0.69,
+        "avg_total_fta": 0.44,
+        "avg_total_pf": -0.09,
         "avg_abs_margin": 0.53,
-        "home_win_pct": -0.01,
+        "home_win_pct": -0.02,
         "ot_rate": -0.01
       },
-      "avg_total_points_pctile": 11.81,
-      "avg_total_points_rank": 113,
+      "avg_total_points_pctile": 12.6,
+      "avg_total_points_rank": 112,
       "avg_total_points_qualifying": 128,
-      "avg_total_fta_pctile": 62.99,
-      "avg_total_fta_rank": 48,
+      "avg_total_fta_pctile": 62.2,
+      "avg_total_fta_rank": 49,
       "avg_total_fta_qualifying": 128,
-      "avg_total_pf_pctile": 48.03,
-      "avg_total_pf_rank": 67,
+      "avg_total_pf_pctile": 46.46,
+      "avg_total_pf_rank": 69,
       "avg_total_pf_qualifying": 128,
       "avg_abs_margin_pctile": 85.83,
       "avg_abs_margin_rank": 19,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 19.69,
-      "home_win_pct_rank": 103,
+      "home_win_pct_pctile": 11.81,
+      "home_win_pct_rank": 113,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 11.81,
       "ot_rate_rank": 113,
@@ -477,35 +477,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 19,
+      "games_rs": 20,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 227.11,
-            "league": 225.13,
-            "diff": 1.98
+            "value": 227.95,
+            "league": 225.19,
+            "diff": 2.76
           },
           "avg_total_fta": {
-            "value": 50.42,
-            "league": 47.99,
-            "diff": 2.43
+            "value": 49.75,
+            "league": 47.94,
+            "diff": 1.81
           },
           "avg_total_pf": {
-            "value": 44.11,
-            "league": 42.62,
-            "diff": 1.49
+            "value": 43.6,
+            "league": 42.58,
+            "diff": 1.02
           },
           "avg_abs_margin": {
-            "value": 12.68,
-            "league": 12.29,
-            "diff": 0.39
+            "value": 12.55,
+            "league": 12.27,
+            "diff": 0.28
           },
           "home_win_pct": {
-            "value": 0.58,
+            "value": 0.55,
             "league": 0.51,
-            "diff": 0.07
+            "diff": 0.04
           },
           "ot_rate": {
             "value": 0.0,
@@ -1404,15 +1404,15 @@
       "pf_swing": 0.16
     },
     {
-      "player_id": "4278053",
-      "name": "Davion Mitchell",
-      "n_games": 15,
-      "slug": "davion-mitchell",
-      "pts_with_ref": 10.2,
-      "pts_baseline": 8.58,
+      "player_id": "1628392",
+      "name": "Isaiah Hartenstein",
+      "n_games": 24,
+      "slug": "isaiah-hartenstein",
+      "pts_with_ref": 9.38,
+      "pts_baseline": 7.76,
       "pts_swing": 1.62,
-      "fta_swing": 0.23,
-      "pf_swing": 0.33
+      "fta_swing": 0.55,
+      "pf_swing": 0.34
     },
     {
       "player_id": "1630193",
@@ -1699,7 +1699,7 @@
     {
       "name": "James Williams",
       "slug": "james-williams",
-      "games": 22
+      "games": 23
     },
     {
       "name": "Marc Davis",

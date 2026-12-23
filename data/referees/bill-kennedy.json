@@ -13,16 +13,16 @@
     ],
     "first_season": "1995-96",
     "last_season": "2026-27",
-    "games_total": 1654,
-    "games_rs": 1511,
+    "games_total": 1655,
+    "games_rs": 1512,
     "games_po": 141,
     "games_pi": 2,
     "finals_games": 8,
     "game7s": 6,
     "active": true,
-    "quality_total": 2107,
+    "quality_total": 2108,
     "seasons_active": 29,
-    "quality_per_season": 72.66,
+    "quality_per_season": 72.69,
     "per_season": {
       "1995-96": {
         "rs": 19,
@@ -193,10 +193,10 @@
         "total": 35
       },
       "2026-27": {
-        "rs": 21,
+        "rs": 22,
         "po": 0,
         "pi": 0,
-        "total": 21
+        "total": 22
       }
     }
   },
@@ -312,6 +312,16 @@
       "avg_margin_for_team": -2.55
     },
     {
+      "team_abbr": "TOR",
+      "games": 113,
+      "wins": 62,
+      "losses": 51,
+      "win_pct": 0.55,
+      "home_games": 55,
+      "home_wins": 31,
+      "avg_margin_for_team": -0.36
+    },
+    {
       "team_abbr": "DET",
       "games": 113,
       "wins": 54,
@@ -320,16 +330,6 @@
       "home_games": 54,
       "home_wins": 29,
       "avg_margin_for_team": 0.34
-    },
-    {
-      "team_abbr": "TOR",
-      "games": 112,
-      "wins": 62,
-      "losses": 50,
-      "win_pct": 0.55,
-      "home_games": 55,
-      "home_wins": 31,
-      "avg_margin_for_team": -0.3
     },
     {
       "team_abbr": "CLE",
@@ -473,13 +473,13 @@
     },
     {
       "team_abbr": "WAS",
-      "games": 90,
-      "wins": 39,
+      "games": 91,
+      "wins": 40,
       "losses": 51,
-      "win_pct": 0.43,
-      "home_games": 45,
-      "home_wins": 23,
-      "avg_margin_for_team": -2.88
+      "win_pct": 0.44,
+      "home_games": 46,
+      "home_wins": 24,
+      "avg_margin_for_team": -2.77
     },
     {
       "team_abbr": "CHA",
@@ -514,17 +514,17 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 1511,
-      "n_boxscore": 1511,
+      "n": 1512,
+      "n_boxscore": 1512,
       "avg_total_points": 204.49,
       "avg_total_fta": 47.38,
       "avg_total_pf": 41.34,
       "home_win_pct": 0.58,
-      "avg_abs_margin": 11.62,
+      "avg_abs_margin": 11.61,
       "ot_games": 87,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 203.26,
+        "avg_total_points": 203.28,
         "avg_total_fta": 47.48,
         "avg_total_pf": 41.45,
         "avg_abs_margin": 11.12,
@@ -532,10 +532,10 @@
         "ot_rate": 0.06
       },
       "differential": {
-        "avg_total_points": 1.23,
+        "avg_total_points": 1.21,
         "avg_total_fta": -0.1,
         "avg_total_pf": -0.11,
-        "avg_abs_margin": 0.5,
+        "avg_abs_margin": 0.49,
         "home_win_pct": 0.0,
         "ot_rate": 0.0
       },
@@ -548,8 +548,8 @@
       "avg_total_pf_pctile": 45.67,
       "avg_total_pf_rank": 70,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 84.25,
-      "avg_abs_margin_rank": 21,
+      "avg_abs_margin_pctile": 83.46,
+      "avg_abs_margin_rank": 22,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 55.91,
       "home_win_pct_rank": 57,
@@ -607,40 +607,40 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 21,
+      "games_rs": 22,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 223.81,
-            "league": 225.13,
-            "diff": -1.32
+            "value": 223.23,
+            "league": 225.19,
+            "diff": -1.96
           },
           "avg_total_fta": {
-            "value": 48.62,
-            "league": 47.99,
-            "diff": 0.63
+            "value": 48.59,
+            "league": 47.94,
+            "diff": 0.65
           },
           "avg_total_pf": {
-            "value": 43.48,
-            "league": 42.62,
-            "diff": 0.86
+            "value": 43.45,
+            "league": 42.58,
+            "diff": 0.87
           },
           "avg_abs_margin": {
-            "value": 11.33,
-            "league": 12.29,
-            "diff": -0.96
+            "value": 11.14,
+            "league": 12.27,
+            "diff": -1.13
           },
           "home_win_pct": {
-            "value": 0.52,
+            "value": 0.55,
             "league": 0.51,
-            "diff": 0.01
+            "diff": 0.04
           },
           "ot_rate": {
-            "value": 0.1,
+            "value": 0.09,
             "league": 0.04,
-            "diff": 0.06
+            "diff": 0.05
           }
         }
       }
@@ -2679,6 +2679,17 @@
       "pf_swing": 0.33
     },
     {
+      "player_id": "1630193",
+      "name": "Immanuel Quickley",
+      "n_games": 22,
+      "slug": "immanuel-quickley",
+      "pts_with_ref": 17.05,
+      "pts_baseline": 13.87,
+      "pts_swing": 3.18,
+      "fta_swing": 1.21,
+      "pf_swing": -0.25
+    },
+    {
       "player_id": "203897",
       "name": "Zach LaVine",
       "n_games": 34,
@@ -2787,17 +2798,6 @@
       "pts_swing": 2.29,
       "fta_swing": -0.44,
       "pf_swing": 0.37
-    },
-    {
-      "player_id": "1630193",
-      "name": "Immanuel Quickley",
-      "n_games": 21,
-      "slug": "immanuel-quickley",
-      "pts_with_ref": 15.95,
-      "pts_baseline": 13.67,
-      "pts_swing": 2.28,
-      "fta_swing": 0.71,
-      "pf_swing": -0.25
     },
     {
       "player_id": "3907498",
