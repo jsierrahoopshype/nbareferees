@@ -13,16 +13,16 @@
     ],
     "first_season": "2021-22",
     "last_season": "2026-27",
-    "games_total": 77,
-    "games_rs": 77,
+    "games_total": 78,
+    "games_rs": 78,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 77,
+    "quality_total": 78,
     "seasons_active": 6,
-    "quality_per_season": 12.83,
+    "quality_per_season": 13.0,
     "per_season": {
       "2021-22": {
         "rs": 3,
@@ -55,10 +55,10 @@
         "total": 42
       },
       "2026-27": {
-        "rs": 13,
+        "rs": 14,
         "po": 0,
         "pi": 0,
-        "total": 13
+        "total": 14
       }
     }
   },
@@ -144,6 +144,16 @@
       "avg_margin_for_team": 11.17
     },
     {
+      "team_abbr": "POR",
+      "games": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_pct": 0.5,
+      "home_games": 3,
+      "home_wins": 2,
+      "avg_margin_for_team": -0.5
+    },
+    {
       "team_abbr": "ORL",
       "games": 6,
       "wins": 3,
@@ -162,16 +172,6 @@
       "home_games": 4,
       "home_wins": 1,
       "avg_margin_for_team": -7.4
-    },
-    {
-      "team_abbr": "POR",
-      "games": 5,
-      "wins": 3,
-      "losses": 2,
-      "win_pct": 0.6,
-      "home_games": 3,
-      "home_wins": 2,
-      "avg_margin_for_team": 0.0
     },
     {
       "team_abbr": "UTA",
@@ -234,6 +234,16 @@
       "avg_margin_for_team": 5.8
     },
     {
+      "team_abbr": "BOS",
+      "games": 5,
+      "wins": 4,
+      "losses": 1,
+      "win_pct": 0.8,
+      "home_games": 3,
+      "home_wins": 3,
+      "avg_margin_for_team": 6.0
+    },
+    {
       "team_abbr": "MIN",
       "games": 4,
       "wins": 2,
@@ -281,16 +291,6 @@
       "win_pct": 0.75,
       "home_games": 1,
       "home_wins": 1,
-      "avg_margin_for_team": 6.75
-    },
-    {
-      "team_abbr": "BOS",
-      "games": 4,
-      "wins": 3,
-      "losses": 1,
-      "win_pct": 0.75,
-      "home_games": 2,
-      "home_wins": 2,
       "avg_margin_for_team": 6.75
     },
     {
@@ -366,30 +366,30 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 77,
-      "n_boxscore": 77,
-      "avg_total_points": 225.78,
-      "avg_total_fta": 45.35,
-      "avg_total_pf": 39.55,
+      "n": 78,
+      "n_boxscore": 78,
+      "avg_total_points": 225.59,
+      "avg_total_fta": 45.29,
+      "avg_total_pf": 39.59,
       "home_win_pct": 0.56,
-      "avg_abs_margin": 12.32,
-      "ot_games": 8,
-      "ot_rate": 0.1,
+      "avg_abs_margin": 12.21,
+      "ot_games": 9,
+      "ot_rate": 0.12,
       "expected": {
-        "avg_total_points": 228.62,
-        "avg_total_fta": 46.38,
-        "avg_total_pf": 39.77,
-        "avg_abs_margin": 12.77,
+        "avg_total_points": 228.57,
+        "avg_total_fta": 46.4,
+        "avg_total_pf": 39.81,
+        "avg_abs_margin": 12.79,
         "home_win_pct": 0.54,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": -2.84,
-        "avg_total_fta": -1.03,
+        "avg_total_points": -2.98,
+        "avg_total_fta": -1.11,
         "avg_total_pf": -0.22,
-        "avg_abs_margin": -0.45,
+        "avg_abs_margin": -0.58,
         "home_win_pct": 0.02,
-        "ot_rate": 0.06
+        "ot_rate": 0.08
       },
       "avg_total_points_qualifying": 128,
       "avg_total_fta_qualifying": 128,
@@ -459,40 +459,40 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 13,
+      "games_rs": 14,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 218.69,
-            "league": 225.19,
-            "diff": -6.5
+            "value": 218.14,
+            "league": 225.15,
+            "diff": -7.01
           },
           "avg_total_fta": {
-            "value": 38.54,
-            "league": 47.94,
-            "diff": -9.4
+            "value": 38.71,
+            "league": 47.96,
+            "diff": -9.25
           },
           "avg_total_pf": {
-            "value": 36.38,
-            "league": 42.58,
-            "diff": -6.2
+            "value": 36.86,
+            "league": 42.6,
+            "diff": -5.74
           },
           "avg_abs_margin": {
-            "value": 14.08,
-            "league": 12.27,
-            "diff": 1.81
+            "value": 13.29,
+            "league": 12.42,
+            "diff": 0.87
           },
           "home_win_pct": {
-            "value": 0.46,
-            "league": 0.51,
-            "diff": -0.05
+            "value": 0.5,
+            "league": 0.5,
+            "diff": 0.0
           },
           "ot_rate": {
-            "value": 0.08,
+            "value": 0.14,
             "league": 0.04,
-            "diff": 0.04
+            "diff": 0.1
           }
         }
       }

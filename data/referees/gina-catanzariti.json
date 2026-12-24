@@ -11,16 +11,16 @@
     ],
     "first_season": "2025-26",
     "last_season": "2026-27",
-    "games_total": 7,
-    "games_rs": 7,
+    "games_total": 8,
+    "games_rs": 8,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 7,
+    "quality_total": 8,
     "seasons_active": 2,
-    "quality_per_season": 3.5,
+    "quality_per_season": 4.0,
     "per_season": {
       "2025-26": {
         "rs": 3,
@@ -29,14 +29,24 @@
         "total": 3
       },
       "2026-27": {
-        "rs": 4,
+        "rs": 5,
         "po": 0,
         "pi": 0,
-        "total": 4
+        "total": 5
       }
     }
   },
   "team_records": [
+    {
+      "team_abbr": "CLE",
+      "games": 2,
+      "wins": 2,
+      "losses": 0,
+      "win_pct": 1.0,
+      "home_games": 0,
+      "home_wins": 0,
+      "avg_margin_for_team": 12.5
+    },
     {
       "team_abbr": "UTA",
       "games": 1,
@@ -168,41 +178,41 @@
       "avg_margin_for_team": -12.0
     },
     {
-      "team_abbr": "CLE",
+      "team_abbr": "WAS",
       "games": 1,
-      "wins": 1,
-      "losses": 0,
-      "win_pct": 1.0,
-      "home_games": 0,
+      "wins": 0,
+      "losses": 1,
+      "win_pct": 0.0,
+      "home_games": 1,
       "home_wins": 0,
-      "avg_margin_for_team": 12.0
+      "avg_margin_for_team": -13.0
     }
   ],
   "whistle_profile": {
     "rs": {
-      "n": 7,
-      "n_boxscore": 7,
-      "avg_total_points": 222.43,
-      "avg_total_fta": 48.29,
-      "avg_total_pf": 42.86,
-      "home_win_pct": 0.43,
-      "avg_abs_margin": 14.14,
+      "n": 8,
+      "n_boxscore": 8,
+      "avg_total_points": 224.25,
+      "avg_total_fta": 48.62,
+      "avg_total_pf": 42.25,
+      "home_win_pct": 0.38,
+      "avg_abs_margin": 14.0,
       "ot_games": 0,
       "ot_rate": 0.0,
       "expected": {
-        "avg_total_points": 227.45,
-        "avg_total_fta": 47.5,
-        "avg_total_pf": 41.33,
-        "avg_abs_margin": 12.68,
-        "home_win_pct": 0.53,
+        "avg_total_points": 227.14,
+        "avg_total_fta": 47.57,
+        "avg_total_pf": 41.5,
+        "avg_abs_margin": 12.72,
+        "home_win_pct": 0.52,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": -5.02,
-        "avg_total_fta": 0.79,
-        "avg_total_pf": 1.53,
-        "avg_abs_margin": 1.46,
-        "home_win_pct": -0.1,
+        "avg_total_points": -2.89,
+        "avg_total_fta": 1.05,
+        "avg_total_pf": 0.75,
+        "avg_abs_margin": 1.28,
+        "home_win_pct": -0.14,
         "ot_rate": -0.04
       },
       "avg_total_points_qualifying": 128,
@@ -273,35 +283,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 4,
+      "games_rs": 5,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 219.0,
-            "league": 225.19,
-            "diff": -6.19
+            "value": 222.6,
+            "league": 225.15,
+            "diff": -2.55
           },
           "avg_total_fta": {
-            "value": 49.25,
-            "league": 47.94,
-            "diff": 1.31
+            "value": 49.6,
+            "league": 47.96,
+            "diff": 1.64
           },
           "avg_total_pf": {
-            "value": 45.5,
-            "league": 42.58,
-            "diff": 2.92
+            "value": 44.0,
+            "league": 42.6,
+            "diff": 1.4
           },
           "avg_abs_margin": {
-            "value": 9.0,
-            "league": 12.27,
-            "diff": -3.27
+            "value": 9.8,
+            "league": 12.42,
+            "diff": -2.62
           },
           "home_win_pct": {
             "value": 0.0,
-            "league": 0.51,
-            "diff": -0.51
+            "league": 0.5,
+            "diff": -0.5
           },
           "ot_rate": {
             "value": 0.0,
@@ -388,6 +398,24 @@
       "game_date": "2026-10-21",
       "game_id": "401909836",
       "player_slug": "michael-porter-jr"
+    },
+    {
+      "player_name": "James Harden",
+      "pts": 26,
+      "team_abbr": "CLE",
+      "opp_abbr": "WAS",
+      "game_date": "2026-12-23",
+      "game_id": "401910174",
+      "player_slug": "james-harden"
+    },
+    {
+      "player_name": "Kyshawn George",
+      "pts": 26,
+      "team_abbr": "WAS",
+      "opp_abbr": "CLE",
+      "game_date": "2026-12-23",
+      "game_id": "401910174",
+      "player_slug": "kyshawn-george"
     },
     {
       "player_name": "Kasparas Jakucionis",
@@ -489,6 +517,15 @@
       "player_slug": "kevin-durant"
     },
     {
+      "player_name": "Donovan Mitchell",
+      "pts": 21,
+      "team_abbr": "CLE",
+      "opp_abbr": "WAS",
+      "game_date": "2026-12-23",
+      "game_id": "401910174",
+      "player_slug": "donovan-mitchell"
+    },
+    {
       "player_name": "Lauri Markkanen",
       "pts": 20,
       "team_abbr": "UTA",
@@ -550,33 +587,6 @@
       "game_date": "2025-10-22",
       "game_id": "401809940",
       "player_slug": "ivica-zubac"
-    },
-    {
-      "player_name": "Dennis Schroder",
-      "pts": 19,
-      "team_abbr": "CHA",
-      "opp_abbr": "BKN",
-      "game_date": "2026-10-21",
-      "game_id": "401909836",
-      "player_slug": "dennis-schroder"
-    },
-    {
-      "player_name": "Bones Hyland",
-      "pts": 19,
-      "team_abbr": "MIN",
-      "opp_abbr": "HOU",
-      "game_date": "2026-11-04",
-      "game_id": "401909930",
-      "player_slug": "bones-hyland"
-    },
-    {
-      "player_name": "James Harden",
-      "pts": 19,
-      "team_abbr": "CLE",
-      "opp_abbr": "CHI",
-      "game_date": "2026-12-03",
-      "game_id": "401910087",
-      "player_slug": "james-harden"
     }
   ],
   "player_swings": [],
@@ -585,6 +595,11 @@
     {
       "name": "Kevin Cutler",
       "slug": "kevin-cutler",
+      "games": 2
+    },
+    {
+      "name": "Scott Foster",
+      "slug": "scott-foster",
       "games": 2
     },
     {
@@ -600,11 +615,6 @@
     {
       "name": "Brent Barnaky",
       "slug": "brent-barnaky",
-      "games": 1
-    },
-    {
-      "name": "Dedric Taylor",
-      "slug": "dedric-taylor",
       "games": 1
     }
   ]

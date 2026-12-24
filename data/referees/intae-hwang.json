@@ -14,16 +14,16 @@
     ],
     "first_season": "2022-23",
     "last_season": "2026-27",
-    "games_total": 109,
-    "games_rs": 109,
+    "games_total": 110,
+    "games_rs": 110,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 109,
+    "quality_total": 110,
     "seasons_active": 5,
-    "quality_per_season": 21.8,
+    "quality_per_season": 22.0,
     "per_season": {
       "2022-23": {
         "rs": 7,
@@ -50,10 +50,10 @@
         "total": 14
       },
       "2026-27": {
-        "rs": 13,
+        "rs": 14,
         "po": 0,
         "pi": 0,
-        "total": 13
+        "total": 14
       }
     }
   },
@@ -107,6 +107,16 @@
       "home_games": 6,
       "home_wins": 2,
       "avg_margin_for_team": -3.3
+    },
+    {
+      "team_abbr": "PHX",
+      "games": 9,
+      "wins": 5,
+      "losses": 4,
+      "win_pct": 0.56,
+      "home_games": 3,
+      "home_wins": 2,
+      "avg_margin_for_team": 0.22
     },
     {
       "team_abbr": "MIN",
@@ -169,16 +179,6 @@
       "avg_margin_for_team": -4.88
     },
     {
-      "team_abbr": "PHX",
-      "games": 8,
-      "wins": 5,
-      "losses": 3,
-      "win_pct": 0.62,
-      "home_games": 2,
-      "home_wins": 2,
-      "avg_margin_for_team": 3.88
-    },
-    {
       "team_abbr": "ORL",
       "games": 8,
       "wins": 5,
@@ -207,6 +207,16 @@
       "home_games": 2,
       "home_wins": 1,
       "avg_margin_for_team": 12.5
+    },
+    {
+      "team_abbr": "IND",
+      "games": 8,
+      "wins": 4,
+      "losses": 4,
+      "win_pct": 0.5,
+      "home_games": 2,
+      "home_wins": 1,
+      "avg_margin_for_team": 0.0
     },
     {
       "team_abbr": "NOP",
@@ -267,16 +277,6 @@
       "home_games": 4,
       "home_wins": 3,
       "avg_margin_for_team": 7.86
-    },
-    {
-      "team_abbr": "IND",
-      "games": 7,
-      "wins": 3,
-      "losses": 4,
-      "win_pct": 0.43,
-      "home_games": 2,
-      "home_wins": 1,
-      "avg_margin_for_team": -4.14
     },
     {
       "team_abbr": "DEN",
@@ -361,28 +361,28 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 109,
-      "n_boxscore": 109,
-      "avg_total_points": 229.21,
-      "avg_total_fta": 44.4,
-      "avg_total_pf": 38.08,
+      "n": 110,
+      "n_boxscore": 110,
+      "avg_total_points": 228.88,
+      "avg_total_fta": 44.37,
+      "avg_total_pf": 38.04,
       "home_win_pct": 0.51,
-      "avg_abs_margin": 12.26,
+      "avg_abs_margin": 12.41,
       "ot_games": 12,
       "ot_rate": 0.11,
       "expected": {
-        "avg_total_points": 227.57,
-        "avg_total_fta": 44.61,
-        "avg_total_pf": 38.4,
-        "avg_abs_margin": 12.58,
+        "avg_total_points": 227.54,
+        "avg_total_fta": 44.64,
+        "avg_total_pf": 38.44,
+        "avg_abs_margin": 12.59,
         "home_win_pct": 0.54,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 1.64,
-        "avg_total_fta": -0.21,
-        "avg_total_pf": -0.32,
-        "avg_abs_margin": -0.32,
+        "avg_total_points": 1.34,
+        "avg_total_fta": -0.27,
+        "avg_total_pf": -0.4,
+        "avg_abs_margin": -0.18,
         "home_win_pct": -0.03,
         "ot_rate": 0.06
       },
@@ -454,40 +454,40 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 13,
+      "games_rs": 14,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 230.77,
-            "league": 225.19,
-            "diff": 5.58
+            "value": 228.07,
+            "league": 225.15,
+            "diff": 2.92
           },
           "avg_total_fta": {
-            "value": 47.77,
-            "league": 47.94,
-            "diff": -0.17
+            "value": 47.29,
+            "league": 47.96,
+            "diff": -0.67
           },
           "avg_total_pf": {
-            "value": 42.31,
-            "league": 42.58,
-            "diff": -0.27
+            "value": 41.64,
+            "league": 42.6,
+            "diff": -0.96
           },
           "avg_abs_margin": {
-            "value": 10.77,
-            "league": 12.27,
-            "diff": -1.5
+            "value": 12.07,
+            "league": 12.42,
+            "diff": -0.35
           },
           "home_win_pct": {
-            "value": 0.54,
-            "league": 0.51,
-            "diff": 0.03
+            "value": 0.5,
+            "league": 0.5,
+            "diff": 0.0
           },
           "ot_rate": {
-            "value": 0.15,
+            "value": 0.14,
             "league": 0.04,
-            "diff": 0.11
+            "diff": 0.1
           }
         }
       }
@@ -891,7 +891,7 @@
     {
       "name": "Ed Malloy",
       "slug": "ed-malloy",
-      "games": 11
+      "games": 12
     },
     {
       "name": "Kevin Scott",

@@ -13,16 +13,16 @@
     ],
     "first_season": "2009-10",
     "last_season": "2026-27",
-    "games_total": 894,
-    "games_rs": 880,
+    "games_total": 895,
+    "games_rs": 881,
     "games_po": 12,
     "games_pi": 2,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 904,
+    "quality_total": 905,
     "seasons_active": 18,
-    "quality_per_season": 50.22,
+    "quality_per_season": 50.28,
     "per_season": {
       "2009-10": {
         "rs": 46,
@@ -127,10 +127,10 @@
         "total": 61
       },
       "2026-27": {
-        "rs": 20,
+        "rs": 21,
         "po": 0,
         "pi": 0,
-        "total": 20
+        "total": 21
       }
     }
   },
@@ -287,13 +287,23 @@
     },
     {
       "team_abbr": "CLE",
-      "games": 57,
-      "wins": 26,
+      "games": 58,
+      "wins": 27,
       "losses": 31,
-      "win_pct": 0.46,
+      "win_pct": 0.47,
       "home_games": 28,
       "home_wins": 16,
-      "avg_margin_for_team": -2.42
+      "avg_margin_for_team": -2.16
+    },
+    {
+      "team_abbr": "WAS",
+      "games": 57,
+      "wins": 24,
+      "losses": 33,
+      "win_pct": 0.42,
+      "home_games": 29,
+      "home_wins": 11,
+      "avg_margin_for_team": -2.91
     },
     {
       "team_abbr": "BKN",
@@ -304,16 +314,6 @@
       "home_games": 35,
       "home_wins": 17,
       "avg_margin_for_team": -2.98
-    },
-    {
-      "team_abbr": "WAS",
-      "games": 56,
-      "wins": 24,
-      "losses": 32,
-      "win_pct": 0.43,
-      "home_games": 28,
-      "home_wins": 11,
-      "avg_margin_for_team": -2.73
     },
     {
       "team_abbr": "DAL",
@@ -438,17 +438,17 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 880,
-      "n_boxscore": 880,
-      "avg_total_points": 214.47,
-      "avg_total_fta": 46.15,
+      "n": 881,
+      "n_boxscore": 881,
+      "avg_total_points": 214.49,
+      "avg_total_fta": 46.16,
       "avg_total_pf": 40.26,
       "home_win_pct": 0.54,
       "avg_abs_margin": 11.88,
       "ot_games": 48,
       "ot_rate": 0.05,
       "expected": {
-        "avg_total_points": 214.11,
+        "avg_total_points": 214.12,
         "avg_total_fta": 45.39,
         "avg_total_pf": 39.69,
         "avg_abs_margin": 11.63,
@@ -456,8 +456,8 @@
         "ot_rate": 0.06
       },
       "differential": {
-        "avg_total_points": 0.36,
-        "avg_total_fta": 0.76,
+        "avg_total_points": 0.37,
+        "avg_total_fta": 0.77,
         "avg_total_pf": 0.57,
         "avg_abs_margin": 0.25,
         "home_win_pct": -0.03,
@@ -466,8 +466,8 @@
       "avg_total_points_pctile": 38.58,
       "avg_total_points_rank": 79,
       "avg_total_points_qualifying": 128,
-      "avg_total_fta_pctile": 75.59,
-      "avg_total_fta_rank": 32,
+      "avg_total_fta_pctile": 76.38,
+      "avg_total_fta_rank": 31,
       "avg_total_fta_qualifying": 128,
       "avg_total_pf_pctile": 74.8,
       "avg_total_pf_rank": 33,
@@ -531,35 +531,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 20,
+      "games_rs": 21,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 226.2,
-            "league": 225.19,
-            "diff": 1.01
+            "value": 226.71,
+            "league": 225.15,
+            "diff": 1.56
           },
           "avg_total_fta": {
-            "value": 43.05,
-            "league": 47.94,
-            "diff": -4.89
+            "value": 43.43,
+            "league": 47.96,
+            "diff": -4.53
           },
           "avg_total_pf": {
-            "value": 39.75,
-            "league": 42.58,
-            "diff": -2.83
+            "value": 39.67,
+            "league": 42.6,
+            "diff": -2.93
           },
           "avg_abs_margin": {
-            "value": 15.8,
-            "league": 12.27,
-            "diff": 3.53
+            "value": 15.67,
+            "league": 12.42,
+            "diff": 3.25
           },
           "home_win_pct": {
-            "value": 0.35,
-            "league": 0.51,
-            "diff": -0.16
+            "value": 0.33,
+            "league": 0.5,
+            "diff": -0.17
           },
           "ot_rate": {
             "value": 0.0,
@@ -1612,9 +1612,9 @@
       "n_games": 16,
       "slug": "svi-mykhailiuk",
       "pts_with_ref": 13.19,
-      "pts_baseline": 7.63,
+      "pts_baseline": 7.62,
       "pts_swing": 5.56,
-      "fta_swing": 0.6,
+      "fta_swing": 0.61,
       "pf_swing": 0.57
     },
     {
@@ -1623,21 +1623,21 @@
       "n_games": 25,
       "slug": "devin-booker",
       "pts_with_ref": 28.6,
-      "pts_baseline": 24.56,
-      "pts_swing": 4.04,
+      "pts_baseline": 24.55,
+      "pts_swing": 4.05,
       "fta_swing": 1.82,
       "pf_swing": -0.21
     },
     {
       "player_id": "1628378",
       "name": "Donovan Mitchell",
-      "n_games": 23,
+      "n_games": 24,
       "slug": "donovan-mitchell",
-      "pts_with_ref": 29.17,
-      "pts_baseline": 25.33,
-      "pts_swing": 3.84,
-      "fta_swing": 0.94,
-      "pf_swing": 0.29
+      "pts_with_ref": 28.83,
+      "pts_baseline": 25.3,
+      "pts_swing": 3.54,
+      "fta_swing": 0.77,
+      "pf_swing": 0.33
     },
     {
       "player_id": "2748",
@@ -1689,9 +1689,9 @@
       "n_games": 30,
       "slug": "mikal-bridges",
       "pts_with_ref": 18.5,
-      "pts_baseline": 15.4,
-      "pts_swing": 3.1,
-      "fta_swing": 0.45,
+      "pts_baseline": 15.42,
+      "pts_swing": 3.08,
+      "fta_swing": 0.46,
       "pf_swing": 0.24
     },
     {
@@ -1811,7 +1811,7 @@
       "slug": "stephen-curry",
       "pts_with_ref": 26.64,
       "pts_baseline": 24.08,
-      "pts_swing": 2.57,
+      "pts_swing": 2.56,
       "fta_swing": 0.89,
       "pf_swing": -0.17
     },
@@ -1821,10 +1821,10 @@
       "n_games": 19,
       "slug": "grayson-allen",
       "pts_with_ref": 13.89,
-      "pts_baseline": 11.37,
-      "pts_swing": 2.52,
-      "fta_swing": -0.07,
-      "pf_swing": -0.26
+      "pts_baseline": 11.34,
+      "pts_swing": 2.56,
+      "fta_swing": -0.06,
+      "pf_swing": -0.25
     },
     {
       "player_id": "2731",
@@ -1854,8 +1854,8 @@
       "n_games": 41,
       "slug": "tim-hardaway-jr",
       "pts_with_ref": 15.27,
-      "pts_baseline": 12.81,
-      "pts_swing": 2.46,
+      "pts_baseline": 12.83,
+      "pts_swing": 2.44,
       "fta_swing": 0.41,
       "pf_swing": -0.15
     },
@@ -1920,7 +1920,7 @@
       "n_games": 24,
       "slug": "john-collins",
       "pts_with_ref": 18.58,
-      "pts_baseline": 16.4,
+      "pts_baseline": 16.39,
       "pts_swing": 2.19,
       "fta_swing": 0.75,
       "pf_swing": 0.06
@@ -1939,13 +1939,13 @@
     {
       "player_id": "1629027",
       "name": "Trae Young",
-      "n_games": 21,
+      "n_games": 22,
       "slug": "trae-young",
-      "pts_with_ref": 26.71,
-      "pts_baseline": 24.63,
-      "pts_swing": 2.09,
-      "fta_swing": 0.45,
-      "pf_swing": 0.24
+      "pts_with_ref": 26.36,
+      "pts_baseline": 24.3,
+      "pts_swing": 2.07,
+      "fta_swing": 0.47,
+      "pf_swing": 0.23
     },
     {
       "player_id": "204001",
@@ -1986,9 +1986,9 @@
       "n_games": 17,
       "slug": "aj-green",
       "pts_with_ref": 5.71,
-      "pts_baseline": 7.7,
-      "pts_swing": -1.99,
-      "fta_swing": -0.02,
+      "pts_baseline": 7.73,
+      "pts_swing": -2.02,
+      "fta_swing": -0.03,
       "pf_swing": 0.43
     },
     {
@@ -2008,9 +2008,9 @@
       "n_games": 35,
       "slug": "duncan-robinson",
       "pts_with_ref": 9.74,
-      "pts_baseline": 11.86,
-      "pts_swing": -2.11,
-      "fta_swing": 0.27,
+      "pts_baseline": 11.84,
+      "pts_swing": -2.09,
+      "fta_swing": 0.28,
       "pf_swing": -0.01
     },
     {
@@ -2151,10 +2151,10 @@
       "n_games": 27,
       "slug": "jalen-brunson",
       "pts_with_ref": 18.7,
-      "pts_baseline": 22.47,
+      "pts_baseline": 22.48,
       "pts_swing": -3.77,
       "fta_swing": -0.65,
-      "pf_swing": 0.04
+      "pf_swing": 0.05
     }
   ],
   "notable_games": [],
@@ -2175,13 +2175,13 @@
       "games": 51
     },
     {
-      "name": "Ken Mauer",
-      "slug": "ken-mauer",
-      "games": 47
-    },
-    {
       "name": "Scott Foster",
       "slug": "scott-foster",
+      "games": 48
+    },
+    {
+      "name": "Ken Mauer",
+      "slug": "ken-mauer",
       "games": 47
     }
   ]

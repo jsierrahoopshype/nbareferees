@@ -13,16 +13,16 @@
     ],
     "first_season": "2021-22",
     "last_season": "2026-27",
-    "games_total": 80,
-    "games_rs": 80,
+    "games_total": 81,
+    "games_rs": 81,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 80,
+    "quality_total": 81,
     "seasons_active": 6,
-    "quality_per_season": 13.33,
+    "quality_per_season": 13.5,
     "per_season": {
       "2021-22": {
         "rs": 11,
@@ -55,10 +55,10 @@
         "total": 38
       },
       "2026-27": {
-        "rs": 13,
+        "rs": 14,
         "po": 0,
         "pi": 0,
-        "total": 13
+        "total": 14
       }
     }
   },
@@ -154,6 +154,16 @@
       "avg_margin_for_team": -9.83
     },
     {
+      "team_abbr": "MIN",
+      "games": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_pct": 0.5,
+      "home_games": 2,
+      "home_wins": 0,
+      "avg_margin_for_team": -1.5
+    },
+    {
       "team_abbr": "DAL",
       "games": 6,
       "wins": 2,
@@ -244,14 +254,14 @@
       "avg_margin_for_team": 18.2
     },
     {
-      "team_abbr": "MIN",
+      "team_abbr": "MIL",
       "games": 5,
-      "wins": 2,
-      "losses": 3,
-      "win_pct": 0.4,
-      "home_games": 2,
-      "home_wins": 0,
-      "avg_margin_for_team": -3.4
+      "wins": 1,
+      "losses": 4,
+      "win_pct": 0.2,
+      "home_games": 4,
+      "home_wins": 1,
+      "avg_margin_for_team": -4.8
     },
     {
       "team_abbr": "MIA",
@@ -302,16 +312,6 @@
       "home_games": 0,
       "home_wins": 0,
       "avg_margin_for_team": 10.0
-    },
-    {
-      "team_abbr": "MIL",
-      "games": 4,
-      "wins": 1,
-      "losses": 3,
-      "win_pct": 0.25,
-      "home_games": 3,
-      "home_wins": 1,
-      "avg_margin_for_team": -4.0
     },
     {
       "team_abbr": "SAS",
@@ -366,29 +366,29 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 80,
-      "n_boxscore": 80,
-      "avg_total_points": 228.35,
-      "avg_total_fta": 47.15,
-      "avg_total_pf": 39.76,
-      "home_win_pct": 0.44,
-      "avg_abs_margin": 13.15,
+      "n": 81,
+      "n_boxscore": 81,
+      "avg_total_points": 228.0,
+      "avg_total_fta": 47.12,
+      "avg_total_pf": 39.75,
+      "home_win_pct": 0.43,
+      "avg_abs_margin": 13.09,
       "ot_games": 3,
       "ot_rate": 0.04,
       "expected": {
-        "avg_total_points": 227.78,
-        "avg_total_fta": 46.08,
-        "avg_total_pf": 39.72,
-        "avg_abs_margin": 12.73,
+        "avg_total_points": 227.74,
+        "avg_total_fta": 46.1,
+        "avg_total_pf": 39.76,
+        "avg_abs_margin": 12.75,
         "home_win_pct": 0.54,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": 0.57,
-        "avg_total_fta": 1.07,
-        "avg_total_pf": 0.04,
-        "avg_abs_margin": 0.42,
-        "home_win_pct": -0.1,
+        "avg_total_points": 0.26,
+        "avg_total_fta": 1.02,
+        "avg_total_pf": -0.01,
+        "avg_abs_margin": 0.34,
+        "home_win_pct": -0.11,
         "ot_rate": 0.0
       },
       "avg_total_points_qualifying": 128,
@@ -459,35 +459,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 13,
+      "games_rs": 14,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 226.46,
-            "league": 225.19,
-            "diff": 1.27
+            "value": 224.57,
+            "league": 225.15,
+            "diff": -0.58
           },
           "avg_total_fta": {
-            "value": 50.46,
-            "league": 47.94,
-            "diff": 2.52
+            "value": 50.07,
+            "league": 47.96,
+            "diff": 2.11
           },
           "avg_total_pf": {
-            "value": 42.92,
-            "league": 42.58,
-            "diff": 0.34
+            "value": 42.64,
+            "league": 42.6,
+            "diff": 0.04
           },
           "avg_abs_margin": {
-            "value": 10.31,
-            "league": 12.27,
-            "diff": -1.96
+            "value": 10.14,
+            "league": 12.42,
+            "diff": -2.28
           },
           "home_win_pct": {
-            "value": 0.38,
-            "league": 0.51,
-            "diff": -0.13
+            "value": 0.36,
+            "league": 0.5,
+            "diff": -0.14
           },
           "ot_rate": {
             "value": 0.0,
@@ -936,7 +936,7 @@
     {
       "name": "Ben Taylor",
       "slug": "ben-taylor",
-      "games": 10
+      "games": 11
     },
     {
       "name": "Sean Wright",

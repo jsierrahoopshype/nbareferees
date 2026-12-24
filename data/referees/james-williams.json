@@ -469,14 +469,14 @@
       "avg_total_fta_pctile": 23.62,
       "avg_total_fta_rank": 98,
       "avg_total_fta_qualifying": 128,
-      "avg_total_pf_pctile": 29.92,
-      "avg_total_pf_rank": 90,
+      "avg_total_pf_pctile": 29.13,
+      "avg_total_pf_rank": 91,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 20.47,
-      "avg_abs_margin_rank": 102,
+      "avg_abs_margin_pctile": 19.69,
+      "avg_abs_margin_rank": 103,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 50.39,
-      "home_win_pct_rank": 64,
+      "home_win_pct_pctile": 51.18,
+      "home_win_pct_rank": 63,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 87.4,
       "ot_rate_rank": 17,
@@ -538,28 +538,28 @@
         "rs": {
           "avg_total_points": {
             "value": 222.4,
-            "league": 225.19,
-            "diff": -2.79
+            "league": 225.15,
+            "diff": -2.75
           },
           "avg_total_fta": {
             "value": 44.7,
-            "league": 47.94,
-            "diff": -3.24
+            "league": 47.96,
+            "diff": -3.26
           },
           "avg_total_pf": {
             "value": 40.0,
-            "league": 42.58,
-            "diff": -2.58
+            "league": 42.6,
+            "diff": -2.6
           },
           "avg_abs_margin": {
             "value": 13.2,
-            "league": 12.27,
-            "diff": 0.93
+            "league": 12.42,
+            "diff": 0.78
           },
           "home_win_pct": {
             "value": 0.4,
-            "league": 0.51,
-            "diff": -0.11
+            "league": 0.5,
+            "diff": -0.1
           },
           "ot_rate": {
             "value": 0.0,
@@ -1880,10 +1880,10 @@
       "n_games": 15,
       "slug": "ousmane-dieng",
       "pts_with_ref": 7.87,
-      "pts_baseline": 4.6,
-      "pts_swing": 3.27,
-      "fta_swing": 0.31,
-      "pf_swing": -0.1
+      "pts_baseline": 4.58,
+      "pts_swing": 3.28,
+      "fta_swing": 0.32,
+      "pf_swing": -0.09
     },
     {
       "player_id": "200752",
@@ -1902,7 +1902,7 @@
       "n_games": 37,
       "slug": "duncan-robinson",
       "pts_with_ref": 13.89,
-      "pts_baseline": 10.86,
+      "pts_baseline": 10.85,
       "pts_swing": 3.04,
       "fta_swing": 0.38,
       "pf_swing": 0.06
@@ -1924,10 +1924,10 @@
       "n_games": 15,
       "slug": "jalen-green",
       "pts_with_ref": 21.6,
-      "pts_baseline": 18.67,
-      "pts_swing": 2.93,
-      "fta_swing": 0.38,
-      "pf_swing": 0.38
+      "pts_baseline": 18.69,
+      "pts_swing": 2.91,
+      "fta_swing": 0.39,
+      "pf_swing": 0.39
     },
     {
       "player_id": "202362",
@@ -2023,9 +2023,9 @@
       "n_games": 24,
       "slug": "devin-vassell",
       "pts_with_ref": 16.58,
-      "pts_baseline": 14.4,
-      "pts_swing": 2.19,
-      "fta_swing": -0.11,
+      "pts_baseline": 14.39,
+      "pts_swing": 2.2,
+      "fta_swing": -0.1,
       "pf_swing": -0.25
     },
     {
@@ -2079,7 +2079,7 @@
       "slug": "kevin-huerter",
       "pts_with_ref": 12.72,
       "pts_baseline": 10.77,
-      "pts_swing": 1.96,
+      "pts_swing": 1.95,
       "fta_swing": -0.13,
       "pf_swing": -0.09
     },
@@ -2100,7 +2100,7 @@
       "n_games": 35,
       "slug": "deandre-ayton",
       "pts_with_ref": 16.83,
-      "pts_baseline": 14.93,
+      "pts_baseline": 14.94,
       "pts_swing": 1.89,
       "fta_swing": 0.23,
       "pf_swing": -0.17
@@ -2122,9 +2122,9 @@
       "n_games": 53,
       "slug": "nikola-jokic",
       "pts_with_ref": 22.04,
-      "pts_baseline": 23.92,
+      "pts_baseline": 23.91,
       "pts_swing": -1.88,
-      "fta_swing": -0.23,
+      "fta_swing": -0.22,
       "pf_swing": 0.25
     },
     {
@@ -2271,6 +2271,17 @@
       "pf_swing": 0.15
     },
     {
+      "player_id": "4432816",
+      "name": "LaMelo Ball",
+      "n_games": 17,
+      "slug": "lamelo-ball",
+      "pts_with_ref": 17.82,
+      "pts_baseline": 20.46,
+      "pts_swing": -2.64,
+      "fta_swing": -0.33,
+      "pf_swing": 0.34
+    },
+    {
       "player_id": "101111",
       "name": "Charlie Villanueva",
       "n_games": 20,
@@ -2280,17 +2291,6 @@
       "pts_swing": -2.65,
       "fta_swing": -0.19,
       "pf_swing": -0.11
-    },
-    {
-      "player_id": "4432816",
-      "name": "LaMelo Ball",
-      "n_games": 17,
-      "slug": "lamelo-ball",
-      "pts_with_ref": 17.82,
-      "pts_baseline": 20.48,
-      "pts_swing": -2.66,
-      "fta_swing": -0.33,
-      "pf_swing": 0.34
     },
     {
       "player_id": "1626156",
@@ -2320,10 +2320,10 @@
       "n_games": 16,
       "slug": "jared-mccain",
       "pts_with_ref": 7.69,
-      "pts_baseline": 10.76,
-      "pts_swing": -3.07,
-      "fta_swing": 0.18,
-      "pf_swing": -0.23
+      "pts_baseline": 10.79,
+      "pts_swing": -3.1,
+      "fta_swing": 0.19,
+      "pf_swing": -0.22
     },
     {
       "player_id": "202703",
@@ -2364,8 +2364,8 @@
       "n_games": 18,
       "slug": "bones-hyland",
       "pts_with_ref": 5.72,
-      "pts_baseline": 9.21,
-      "pts_swing": -3.49,
+      "pts_baseline": 9.22,
+      "pts_swing": -3.5,
       "fta_swing": -0.53,
       "pf_swing": -0.17
     },
