@@ -1,10 +1,191 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T14:13:13Z",
-  "source": "https://official.nba.com/wp-json/api/v1/get-game-officials?date=2026-12-24",
-  "game_count": 0,
-  "games": [],
-  "official_code_index": {},
-  "unmatched": [],
-  "note": "No games on this date (off-season or a dark night). app.js keeps the server-rendered fallback."
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:12:53Z",
+  "source": "https://official.nba.com/wp-json/api/v1/get-game-officials?date=2026-12-25",
+  "game_count": 5,
+  "games": [
+    {
+      "away": "SAS",
+      "home": "NYK",
+      "tipoff_et": "",
+      "crew": [
+        {
+          "name": "James Capers",
+          "slug": "james-capers",
+          "official_code": "1148"
+        },
+        {
+          "name": "Karl Lane",
+          "slug": "karl-lane",
+          "official_code": "202026"
+        },
+        {
+          "name": "Sha'Rae Mitchell",
+          "slug": "sharae-mitchell",
+          "official_code": "1629178"
+        }
+      ],
+      "game_id": "0022600010",
+      "game_code": "20261225/SASNYK"
+    },
+    {
+      "away": "MIA",
+      "home": "BOS",
+      "tipoff_et": "",
+      "crew": [
+        {
+          "name": "Josh Tiven",
+          "slug": "josh-tiven",
+          "official_code": "201639"
+        },
+        {
+          "name": "Marat Kogut",
+          "slug": "marat-kogut",
+          "official_code": "201245"
+        },
+        {
+          "name": "Nate Green",
+          "slug": "nate-green",
+          "official_code": "1627524"
+        }
+      ],
+      "game_id": "0022600011",
+      "game_code": "20261225/MIABOS"
+    },
+    {
+      "away": "PHI",
+      "home": "LAL",
+      "tipoff_et": "",
+      "crew": [
+        {
+          "name": "Tony Brothers",
+          "slug": "tony-brothers",
+          "official_code": "1146"
+        },
+        {
+          "name": "Natalie Sago",
+          "slug": "natalie-sago",
+          "official_code": "1627541"
+        },
+        {
+          "name": "Robert Hussey",
+          "slug": "robert-hussey",
+          "official_code": "1628480"
+        }
+      ],
+      "game_id": "0022600012",
+      "game_code": "20261225/PHILAL"
+    },
+    {
+      "away": "OKC",
+      "home": "MIN",
+      "tipoff_et": "",
+      "crew": [
+        {
+          "name": "Marc Davis",
+          "slug": "marc-davis",
+          "official_code": "1830"
+        },
+        {
+          "name": "Ray Acosta",
+          "slug": "ray-acosta",
+          "official_code": "1626300"
+        },
+        {
+          "name": "John Butler",
+          "slug": "john-butler",
+          "official_code": "1628951"
+        }
+      ],
+      "game_id": "0022600013",
+      "game_code": "20261225/OKCMIN"
+    },
+    {
+      "away": "DEN",
+      "home": "GSW",
+      "tipoff_et": "",
+      "crew": [
+        {
+          "name": "Sean Wright",
+          "slug": "sean-wright",
+          "official_code": "2882"
+        },
+        {
+          "name": "Ed Malloy",
+          "slug": "ed-malloy",
+          "official_code": "2530"
+        },
+        {
+          "name": "Jason Goldenberg",
+          "slug": "jason-goldenberg",
+          "official_code": "1626301"
+        }
+      ],
+      "game_id": "0022600014",
+      "game_code": "20261225/DENGSW"
+    }
+  ],
+  "official_code_index": {
+    "1148": {
+      "name": "James Capers",
+      "slug": "james-capers"
+    },
+    "202026": {
+      "name": "Karl Lane",
+      "slug": "karl-lane"
+    },
+    "1629178": {
+      "name": "Sha'Rae Mitchell",
+      "slug": "sharae-mitchell"
+    },
+    "201639": {
+      "name": "Josh Tiven",
+      "slug": "josh-tiven"
+    },
+    "201245": {
+      "name": "Marat Kogut",
+      "slug": "marat-kogut"
+    },
+    "1627524": {
+      "name": "Nate Green",
+      "slug": "nate-green"
+    },
+    "1146": {
+      "name": "Tony Brothers",
+      "slug": "tony-brothers"
+    },
+    "1627541": {
+      "name": "Natalie Sago",
+      "slug": "natalie-sago"
+    },
+    "1628480": {
+      "name": "Robert Hussey",
+      "slug": "robert-hussey"
+    },
+    "1830": {
+      "name": "Marc Davis",
+      "slug": "marc-davis"
+    },
+    "1626300": {
+      "name": "Ray Acosta",
+      "slug": "ray-acosta"
+    },
+    "1628951": {
+      "name": "John Butler",
+      "slug": "john-butler"
+    },
+    "2882": {
+      "name": "Sean Wright",
+      "slug": "sean-wright"
+    },
+    "2530": {
+      "name": "Ed Malloy",
+      "slug": "ed-malloy"
+    },
+    "1626301": {
+      "name": "Jason Goldenberg",
+      "slug": "jason-goldenberg"
+    }
+  },
+  "unmatched": []
 }
