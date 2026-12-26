@@ -442,8 +442,8 @@
       "avg_total_pf_pctile": 48.03,
       "avg_total_pf_rank": 67,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 85.83,
-      "avg_abs_margin_rank": 19,
+      "avg_abs_margin_pctile": 85.04,
+      "avg_abs_margin_rank": 20,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 88.98,
       "home_win_pct_rank": 15,
@@ -508,23 +508,23 @@
         "rs": {
           "avg_total_points": {
             "value": 226.0,
-            "league": 225.15,
-            "diff": 0.85
+            "league": 225.04,
+            "diff": 0.96
           },
           "avg_total_fta": {
             "value": 49.07,
-            "league": 47.96,
-            "diff": 1.11
+            "league": 47.95,
+            "diff": 1.12
           },
           "avg_total_pf": {
             "value": 44.07,
-            "league": 42.6,
-            "diff": 1.47
+            "league": 42.55,
+            "diff": 1.52
           },
           "avg_abs_margin": {
             "value": 13.33,
-            "league": 12.42,
-            "diff": 0.91
+            "league": 12.47,
+            "diff": 0.86
           },
           "home_win_pct": {
             "value": 0.47,
@@ -1309,8 +1309,8 @@
       "n_games": 22,
       "slug": "shai-gilgeous-alexander",
       "pts_with_ref": 30.0,
-      "pts_baseline": 26.79,
-      "pts_swing": 3.21,
+      "pts_baseline": 26.8,
+      "pts_swing": 3.2,
       "fta_swing": -0.24,
       "pf_swing": 0.09
     },
@@ -1447,17 +1447,6 @@
       "pf_swing": -0.03
     },
     {
-      "player_id": "1628401",
-      "name": "Derrick White",
-      "n_games": 16,
-      "slug": "derrick-white",
-      "pts_with_ref": 14.12,
-      "pts_baseline": 11.82,
-      "pts_swing": 2.31,
-      "fta_swing": 1.57,
-      "pf_swing": -0.57
-    },
-    {
       "player_id": "203210",
       "name": "JaMychal Green",
       "n_games": 19,
@@ -1467,6 +1456,17 @@
       "pts_swing": 2.3,
       "fta_swing": -0.23,
       "pf_swing": -0.52
+    },
+    {
+      "player_id": "1628401",
+      "name": "Derrick White",
+      "n_games": 16,
+      "slug": "derrick-white",
+      "pts_with_ref": 14.12,
+      "pts_baseline": 11.83,
+      "pts_swing": 2.3,
+      "fta_swing": 1.57,
+      "pf_swing": -0.57
     },
     {
       "player_id": "203552",
@@ -1524,12 +1524,23 @@
       "pf_swing": -0.43
     },
     {
+      "player_id": "202331",
+      "name": "Paul George",
+      "n_games": 17,
+      "slug": "paul-george",
+      "pts_with_ref": 24.94,
+      "pts_baseline": 22.99,
+      "pts_swing": 1.95,
+      "fta_swing": 1.81,
+      "pf_swing": 0.06
+    },
+    {
       "player_id": "203501",
       "name": "Tim Hardaway Jr.",
       "n_games": 23,
       "slug": "tim-hardaway-jr",
       "pts_with_ref": 15.61,
-      "pts_baseline": 13.66,
+      "pts_baseline": 13.67,
       "pts_swing": 1.94,
       "fta_swing": 0.15,
       "pf_swing": -0.31
@@ -1557,26 +1568,15 @@
       "pf_swing": 0.12
     },
     {
-      "player_id": "202331",
-      "name": "Paul George",
-      "n_games": 17,
-      "slug": "paul-george",
-      "pts_with_ref": 24.94,
-      "pts_baseline": 23.05,
-      "pts_swing": 1.89,
-      "fta_swing": 1.8,
-      "pf_swing": 0.05
-    },
-    {
       "player_id": "1626157",
       "name": "Karl-Anthony Towns",
       "n_games": 19,
       "slug": "karl-anthony-towns",
       "pts_with_ref": 25.26,
-      "pts_baseline": 23.39,
-      "pts_swing": 1.88,
-      "fta_swing": -0.08,
-      "pf_swing": 0.81
+      "pts_baseline": 23.36,
+      "pts_swing": 1.9,
+      "fta_swing": -0.06,
+      "pf_swing": 0.8
     },
     {
       "player_id": "1628970",
@@ -1606,8 +1606,8 @@
       "n_games": 20,
       "slug": "josh-hart",
       "pts_with_ref": 8.2,
-      "pts_baseline": 10.0,
-      "pts_swing": -1.8,
+      "pts_baseline": 10.02,
+      "pts_swing": -1.82,
       "fta_swing": 0.07,
       "pf_swing": -0.08
     },

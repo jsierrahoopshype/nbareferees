@@ -412,7 +412,7 @@
       "ot_games": 24,
       "ot_rate": 0.05,
       "expected": {
-        "avg_total_points": 221.98,
+        "avg_total_points": 221.97,
         "avg_total_fta": 45.1,
         "avg_total_pf": 39.71,
         "avg_abs_margin": 11.85,
@@ -420,7 +420,7 @@
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -0.89,
+        "avg_total_points": -0.88,
         "avg_total_fta": -1.19,
         "avg_total_pf": -1.12,
         "avg_abs_margin": -0.14,
@@ -436,8 +436,8 @@
       "avg_total_pf_pctile": 5.51,
       "avg_total_pf_rank": 121,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 37.01,
-      "avg_abs_margin_rank": 81,
+      "avg_abs_margin_pctile": 37.8,
+      "avg_abs_margin_rank": 80,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 97.64,
       "home_win_pct_rank": 4,
@@ -502,23 +502,23 @@
         "rs": {
           "avg_total_points": {
             "value": 227.65,
-            "league": 225.15,
-            "diff": 2.5
+            "league": 225.04,
+            "diff": 2.61
           },
           "avg_total_fta": {
             "value": 44.65,
-            "league": 47.96,
-            "diff": -3.31
+            "league": 47.95,
+            "diff": -3.3
           },
           "avg_total_pf": {
             "value": 40.88,
-            "league": 42.6,
-            "diff": -1.72
+            "league": 42.55,
+            "diff": -1.67
           },
           "avg_abs_margin": {
             "value": 11.41,
-            "league": 12.42,
-            "diff": -1.01
+            "league": 12.47,
+            "diff": -1.06
           },
           "home_win_pct": {
             "value": 0.59,
@@ -1283,8 +1283,8 @@
       "n_games": 20,
       "slug": "paul-george",
       "pts_with_ref": 27.4,
-      "pts_baseline": 23.83,
-      "pts_swing": 3.57,
+      "pts_baseline": 23.8,
+      "pts_swing": 3.6,
       "fta_swing": 0.43,
       "pf_swing": -0.16
     },
@@ -1591,8 +1591,8 @@
       "n_games": 19,
       "slug": "josh-hart",
       "pts_with_ref": 7.37,
-      "pts_baseline": 9.35,
-      "pts_swing": -1.98,
+      "pts_baseline": 9.37,
+      "pts_swing": -2.0,
       "fta_swing": -0.34,
       "pf_swing": 0.3
     },
@@ -1646,7 +1646,7 @@
       "n_games": 27,
       "slug": "nikola-jokic",
       "pts_with_ref": 21.44,
-      "pts_baseline": 23.65,
+      "pts_baseline": 23.64,
       "pts_swing": -2.2,
       "fta_swing": -1.18,
       "pf_swing": -0.11
@@ -1712,21 +1712,10 @@
       "n_games": 26,
       "slug": "stephen-curry",
       "pts_with_ref": 24.62,
-      "pts_baseline": 27.03,
-      "pts_swing": -2.41,
+      "pts_baseline": 27.01,
+      "pts_swing": -2.4,
       "fta_swing": 1.0,
       "pf_swing": 0.02
-    },
-    {
-      "player_id": "4397014",
-      "name": "Quentin Grimes",
-      "n_games": 16,
-      "slug": "quentin-grimes",
-      "pts_with_ref": 7.62,
-      "pts_baseline": 10.03,
-      "pts_swing": -2.41,
-      "fta_swing": -0.09,
-      "pf_swing": -0.06
     },
     {
       "player_id": "1629028",
@@ -1738,6 +1727,17 @@
       "pts_swing": -2.42,
       "fta_swing": 0.16,
       "pf_swing": -0.21
+    },
+    {
+      "player_id": "4397014",
+      "name": "Quentin Grimes",
+      "n_games": 16,
+      "slug": "quentin-grimes",
+      "pts_with_ref": 7.62,
+      "pts_baseline": 10.04,
+      "pts_swing": -2.42,
+      "fta_swing": -0.1,
+      "pf_swing": -0.06
     },
     {
       "player_id": "1629639",
@@ -1800,9 +1800,9 @@
       "n_games": 17,
       "slug": "shai-gilgeous-alexander",
       "pts_with_ref": 20.59,
-      "pts_baseline": 23.67,
-      "pts_swing": -3.08,
-      "fta_swing": -0.87,
+      "pts_baseline": 23.7,
+      "pts_swing": -3.11,
+      "fta_swing": -0.86,
       "pf_swing": -0.14
     },
     {

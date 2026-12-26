@@ -409,7 +409,7 @@
         "avg_total_points": 225.83,
         "avg_total_fta": 44.96,
         "avg_total_pf": 39.21,
-        "avg_abs_margin": 12.29,
+        "avg_abs_margin": 12.3,
         "home_win_pct": 0.55,
         "ot_rate": 0.05
       },
@@ -417,7 +417,7 @@
         "avg_total_points": 1.19,
         "avg_total_fta": 0.7,
         "avg_total_pf": 0.69,
-        "avg_abs_margin": -0.36,
+        "avg_abs_margin": -0.37,
         "home_win_pct": -0.05,
         "ot_rate": 0.0
       },
@@ -430,8 +430,8 @@
       "avg_total_pf_pctile": 77.17,
       "avg_total_pf_rank": 30,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 21.26,
-      "avg_abs_margin_rank": 101,
+      "avg_abs_margin_pctile": 18.9,
+      "avg_abs_margin_rank": 104,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 0.0,
       "home_win_pct_rank": 128,
@@ -496,23 +496,23 @@
         "rs": {
           "avg_total_points": {
             "value": 232.73,
-            "league": 225.15,
-            "diff": 7.58
+            "league": 225.04,
+            "diff": 7.69
           },
           "avg_total_fta": {
             "value": 48.8,
-            "league": 47.96,
-            "diff": 0.84
+            "league": 47.95,
+            "diff": 0.85
           },
           "avg_total_pf": {
             "value": 42.6,
-            "league": 42.6,
-            "diff": 0.0
+            "league": 42.55,
+            "diff": 0.05
           },
           "avg_abs_margin": {
             "value": 11.0,
-            "league": 12.42,
-            "diff": -1.42
+            "league": 12.47,
+            "diff": -1.47
           },
           "home_win_pct": {
             "value": 0.4,
@@ -1195,10 +1195,10 @@
       "n_games": 22,
       "slug": "jalen-brunson",
       "pts_with_ref": 22.68,
-      "pts_baseline": 19.51,
-      "pts_swing": 3.17,
-      "fta_swing": 0.41,
-      "pf_swing": -0.2
+      "pts_baseline": 19.53,
+      "pts_swing": 3.15,
+      "fta_swing": 0.39,
+      "pf_swing": -0.19
     },
     {
       "player_id": "4871145",
@@ -1319,7 +1319,7 @@
       "pts_baseline": 15.93,
       "pts_swing": 2.13,
       "fta_swing": 0.41,
-      "pf_swing": 0.34
+      "pf_swing": 0.35
     },
     {
       "player_id": "1629640",
@@ -1382,10 +1382,10 @@
       "n_games": 20,
       "slug": "mikal-bridges",
       "pts_with_ref": 17.15,
-      "pts_baseline": 15.42,
-      "pts_swing": 1.73,
+      "pts_baseline": 15.38,
+      "pts_swing": 1.77,
       "fta_swing": 0.87,
-      "pf_swing": 0.1
+      "pf_swing": 0.09
     },
     {
       "player_id": "1628420",
@@ -1421,6 +1421,17 @@
       "pf_swing": 0.2
     },
     {
+      "player_id": "6475",
+      "name": "Klay Thompson",
+      "n_games": 15,
+      "slug": "klay-thompson",
+      "pts_with_ref": 17.27,
+      "pts_baseline": 15.64,
+      "pts_swing": 1.63,
+      "fta_swing": -0.11,
+      "pf_swing": 0.27
+    },
+    {
       "player_id": "3135045",
       "name": "Grayson Allen",
       "n_games": 21,
@@ -1430,17 +1441,6 @@
       "pts_swing": 1.62,
       "fta_swing": 1.26,
       "pf_swing": 0.35
-    },
-    {
-      "player_id": "6475",
-      "name": "Klay Thompson",
-      "n_games": 15,
-      "slug": "klay-thompson",
-      "pts_with_ref": 17.27,
-      "pts_baseline": 15.66,
-      "pts_swing": 1.6,
-      "fta_swing": -0.12,
-      "pf_swing": 0.27
     },
     {
       "player_id": "4397020",
@@ -1668,8 +1668,8 @@
       "n_games": 19,
       "slug": "davion-mitchell",
       "pts_with_ref": 5.74,
-      "pts_baseline": 8.57,
-      "pts_swing": -2.84,
+      "pts_baseline": 8.55,
+      "pts_swing": -2.82,
       "fta_swing": -0.53,
       "pf_swing": -0.48
     },
@@ -1690,8 +1690,8 @@
       "n_games": 17,
       "slug": "devin-vassell",
       "pts_with_ref": 10.88,
-      "pts_baseline": 14.07,
-      "pts_swing": -3.19,
+      "pts_baseline": 14.08,
+      "pts_swing": -3.2,
       "fta_swing": -0.82,
       "pf_swing": -0.57
     },

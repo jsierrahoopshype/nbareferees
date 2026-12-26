@@ -13,16 +13,16 @@
     ],
     "first_season": "1998-99",
     "last_season": "2026-27",
-    "games_total": 1827,
-    "games_rs": 1617,
+    "games_total": 1828,
+    "games_rs": 1618,
     "games_po": 207,
     "games_pi": 3,
     "finals_games": 20,
     "game7s": 8,
     "active": true,
-    "quality_total": 2667,
+    "quality_total": 2668,
     "seasons_active": 29,
-    "quality_per_season": 91.97,
+    "quality_per_season": 92.0,
     "per_season": {
       "1998-99": {
         "rs": 33,
@@ -193,10 +193,10 @@
         "total": 76
       },
       "2026-27": {
-        "rs": 21,
+        "rs": 22,
         "po": 0,
         "pi": 0,
-        "total": 21
+        "total": 22
       }
     }
   },
@@ -342,6 +342,16 @@
       "avg_margin_for_team": 0.77
     },
     {
+      "team_abbr": "MIN",
+      "games": 122,
+      "wins": 53,
+      "losses": 69,
+      "win_pct": 0.43,
+      "home_games": 61,
+      "home_wins": 28,
+      "avg_margin_for_team": -1.52
+    },
+    {
       "team_abbr": "LAL",
       "games": 121,
       "wins": 65,
@@ -360,16 +370,6 @@
       "home_games": 55,
       "home_wins": 34,
       "avg_margin_for_team": 0.11
-    },
-    {
-      "team_abbr": "MIN",
-      "games": 121,
-      "wins": 53,
-      "losses": 68,
-      "win_pct": 0.44,
-      "home_games": 60,
-      "home_wins": 28,
-      "avg_margin_for_team": -1.47
     },
     {
       "team_abbr": "PHI",
@@ -483,13 +483,13 @@
     },
     {
       "team_abbr": "OKC",
-      "games": 95,
-      "wins": 54,
+      "games": 96,
+      "wins": 55,
       "losses": 41,
       "win_pct": 0.57,
       "home_games": 44,
       "home_wins": 26,
-      "avg_margin_for_team": 2.64
+      "avg_margin_for_team": 2.69
     },
     {
       "team_abbr": "NOP",
@@ -514,17 +514,17 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 1617,
-      "n_boxscore": 1617,
-      "avg_total_points": 205.96,
+      "n": 1618,
+      "n_boxscore": 1618,
+      "avg_total_points": 205.97,
       "avg_total_fta": 46.8,
-      "avg_total_pf": 40.33,
+      "avg_total_pf": 40.32,
       "home_win_pct": 0.58,
       "avg_abs_margin": 11.13,
       "ot_games": 90,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 205.11,
+        "avg_total_points": 205.12,
         "avg_total_fta": 47.23,
         "avg_total_pf": 41.3,
         "avg_abs_margin": 11.22,
@@ -534,7 +534,7 @@
       "differential": {
         "avg_total_points": 0.85,
         "avg_total_fta": -0.43,
-        "avg_total_pf": -0.97,
+        "avg_total_pf": -0.98,
         "avg_abs_margin": -0.09,
         "home_win_pct": 0.0,
         "ot_rate": 0.0
@@ -607,35 +607,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 21,
+      "games_rs": 22,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 222.05,
-            "league": 225.15,
-            "diff": -3.1
+            "value": 222.0,
+            "league": 225.04,
+            "diff": -3.04
           },
           "avg_total_fta": {
-            "value": 47.14,
-            "league": 47.96,
-            "diff": -0.82
+            "value": 46.77,
+            "league": 47.95,
+            "diff": -1.18
           },
           "avg_total_pf": {
-            "value": 42.57,
-            "league": 42.6,
-            "diff": -0.03
+            "value": 42.09,
+            "league": 42.55,
+            "diff": -0.46
           },
           "avg_abs_margin": {
-            "value": 10.52,
-            "league": 12.42,
-            "diff": -1.9
+            "value": 10.36,
+            "league": 12.47,
+            "diff": -2.11
           },
           "home_win_pct": {
-            "value": 0.48,
+            "value": 0.45,
             "league": 0.5,
-            "diff": -0.02
+            "diff": -0.05
           },
           "ot_rate": {
             "value": 0.05,
@@ -2712,6 +2712,17 @@
       "pf_swing": 0.24
     },
     {
+      "player_id": "3934719",
+      "name": "OG Anunoby",
+      "n_games": 40,
+      "slug": "og-anunoby",
+      "pts_with_ref": 17.32,
+      "pts_baseline": 14.41,
+      "pts_swing": 2.91,
+      "fta_swing": 0.46,
+      "pf_swing": -0.08
+    },
+    {
       "player_id": "203504",
       "name": "Trey Burke",
       "n_games": 22,
@@ -2721,17 +2732,6 @@
       "pts_swing": 2.9,
       "fta_swing": 1.18,
       "pf_swing": -0.32
-    },
-    {
-      "player_id": "3934719",
-      "name": "OG Anunoby",
-      "n_games": 40,
-      "slug": "og-anunoby",
-      "pts_with_ref": 17.32,
-      "pts_baseline": 14.43,
-      "pts_swing": 2.9,
-      "fta_swing": 0.45,
-      "pf_swing": -0.08
     },
     {
       "player_id": "1888",
