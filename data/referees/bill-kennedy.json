@@ -13,16 +13,16 @@
     ],
     "first_season": "1995-96",
     "last_season": "2026-27",
-    "games_total": 1655,
-    "games_rs": 1512,
+    "games_total": 1656,
+    "games_rs": 1513,
     "games_po": 141,
     "games_pi": 2,
     "finals_games": 8,
     "game7s": 6,
     "active": true,
-    "quality_total": 2108,
+    "quality_total": 2109,
     "seasons_active": 29,
-    "quality_per_season": 72.69,
+    "quality_per_season": 72.72,
     "per_season": {
       "1995-96": {
         "rs": 19,
@@ -193,23 +193,33 @@
         "total": 35
       },
       "2026-27": {
-        "rs": 22,
+        "rs": 23,
         "po": 0,
         "pi": 0,
-        "total": 22
+        "total": 23
       }
     }
   },
   "team_records": [
     {
       "team_abbr": "LAC",
-      "games": 132,
+      "games": 133,
       "wins": 56,
-      "losses": 76,
+      "losses": 77,
       "win_pct": 0.42,
-      "home_games": 69,
+      "home_games": 70,
       "home_wins": 33,
-      "avg_margin_for_team": -0.74
+      "avg_margin_for_team": -0.9
+    },
+    {
+      "team_abbr": "MEM",
+      "games": 132,
+      "wins": 60,
+      "losses": 72,
+      "win_pct": 0.45,
+      "home_games": 57,
+      "home_wins": 28,
+      "avg_margin_for_team": -0.55
     },
     {
       "team_abbr": "DEN",
@@ -220,16 +230,6 @@
       "home_games": 71,
       "home_wins": 49,
       "avg_margin_for_team": 1.43
-    },
-    {
-      "team_abbr": "MEM",
-      "games": 131,
-      "wins": 59,
-      "losses": 72,
-      "win_pct": 0.45,
-      "home_games": 57,
-      "home_wins": 28,
-      "avg_margin_for_team": -0.72
     },
     {
       "team_abbr": "PHX",
@@ -514,17 +514,17 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 1512,
-      "n_boxscore": 1512,
-      "avg_total_points": 204.49,
-      "avg_total_fta": 47.38,
-      "avg_total_pf": 41.34,
+      "n": 1513,
+      "n_boxscore": 1513,
+      "avg_total_points": 204.5,
+      "avg_total_fta": 47.4,
+      "avg_total_pf": 41.35,
       "home_win_pct": 0.58,
-      "avg_abs_margin": 11.61,
+      "avg_abs_margin": 11.62,
       "ot_games": 87,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 203.27,
+        "avg_total_points": 203.29,
         "avg_total_fta": 47.48,
         "avg_total_pf": 41.45,
         "avg_abs_margin": 11.12,
@@ -532,27 +532,27 @@
         "ot_rate": 0.06
       },
       "differential": {
-        "avg_total_points": 1.22,
-        "avg_total_fta": -0.1,
-        "avg_total_pf": -0.11,
-        "avg_abs_margin": 0.49,
+        "avg_total_points": 1.21,
+        "avg_total_fta": -0.08,
+        "avg_total_pf": -0.1,
+        "avg_abs_margin": 0.5,
         "home_win_pct": 0.0,
         "ot_rate": 0.0
       },
       "avg_total_points_pctile": 68.5,
       "avg_total_points_rank": 41,
       "avg_total_points_qualifying": 128,
-      "avg_total_fta_pctile": 48.03,
-      "avg_total_fta_rank": 67,
+      "avg_total_fta_pctile": 48.82,
+      "avg_total_fta_rank": 66,
       "avg_total_fta_qualifying": 128,
       "avg_total_pf_pctile": 44.88,
       "avg_total_pf_rank": 71,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 83.46,
-      "avg_abs_margin_rank": 22,
+      "avg_abs_margin_pctile": 84.25,
+      "avg_abs_margin_rank": 21,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 56.69,
-      "home_win_pct_rank": 56,
+      "home_win_pct_pctile": 55.91,
+      "home_win_pct_rank": 57,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 70.87,
       "ot_rate_rank": 38,
@@ -607,35 +607,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 22,
+      "games_rs": 23,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 223.23,
-            "league": 225.04,
-            "diff": -1.81
+            "value": 223.17,
+            "league": 224.94,
+            "diff": -1.77
           },
           "avg_total_fta": {
-            "value": 48.59,
-            "league": 47.95,
-            "diff": 0.64
+            "value": 49.52,
+            "league": 48.03,
+            "diff": 1.49
           },
           "avg_total_pf": {
-            "value": 43.45,
-            "league": 42.55,
-            "diff": 0.9
+            "value": 43.78,
+            "league": 42.59,
+            "diff": 1.19
           },
           "avg_abs_margin": {
-            "value": 11.14,
-            "league": 12.47,
-            "diff": -1.33
+            "value": 11.61,
+            "league": 12.41,
+            "diff": -0.8
           },
           "home_win_pct": {
-            "value": 0.55,
+            "value": 0.52,
             "league": 0.5,
-            "diff": 0.05
+            "diff": 0.02
           },
           "ot_rate": {
             "value": 0.09,
@@ -2717,9 +2717,9 @@
       "n_games": 15,
       "slug": "nic-claxton",
       "pts_with_ref": 13.2,
-      "pts_baseline": 10.21,
-      "pts_swing": 2.99,
-      "fta_swing": 0.36,
+      "pts_baseline": 10.27,
+      "pts_swing": 2.93,
+      "fta_swing": 0.31,
       "pf_swing": 0.4
     },
     {
@@ -2728,10 +2728,10 @@
       "n_games": 17,
       "slug": "grant-williams",
       "pts_with_ref": 10.12,
-      "pts_baseline": 7.43,
-      "pts_swing": 2.69,
+      "pts_baseline": 7.41,
+      "pts_swing": 2.71,
       "fta_swing": 0.95,
-      "pf_swing": 0.0
+      "pf_swing": -0.0
     },
     {
       "player_id": "1629023",
@@ -2785,7 +2785,7 @@
       "pts_with_ref": 18.96,
       "pts_baseline": 16.58,
       "pts_swing": 2.39,
-      "fta_swing": 0.42,
+      "fta_swing": 0.4,
       "pf_swing": 0.18
     },
     {
@@ -2937,8 +2937,8 @@
       "n_games": 16,
       "slug": "tre-jones",
       "pts_with_ref": 8.19,
-      "pts_baseline": 10.26,
-      "pts_swing": -2.07,
+      "pts_baseline": 10.27,
+      "pts_swing": -2.08,
       "fta_swing": 0.61,
       "pf_swing": 0.14
     },
@@ -3108,6 +3108,17 @@
       "pf_swing": -0.34
     },
     {
+      "player_id": "4683021",
+      "name": "Deni Avdija",
+      "n_games": 18,
+      "slug": "deni-avdija",
+      "pts_with_ref": 11.72,
+      "pts_baseline": 14.44,
+      "pts_swing": -2.72,
+      "fta_swing": -0.7,
+      "pf_swing": 0.04
+    },
+    {
       "player_id": "642",
       "name": "Anthony Peeler",
       "n_games": 16,
@@ -3117,17 +3128,6 @@
       "pts_swing": -2.77,
       "fta_swing": -0.73,
       "pf_swing": -0.38
-    },
-    {
-      "player_id": "4683021",
-      "name": "Deni Avdija",
-      "n_games": 18,
-      "slug": "deni-avdija",
-      "pts_with_ref": 11.72,
-      "pts_baseline": 14.5,
-      "pts_swing": -2.78,
-      "fta_swing": -0.72,
-      "pf_swing": 0.04
     },
     {
       "player_id": "3934672",

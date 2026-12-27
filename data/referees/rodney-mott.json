@@ -531,7 +531,7 @@
       "ot_rate": 0.04,
       "expected": {
         "avg_total_points": 203.08,
-        "avg_total_fta": 47.73,
+        "avg_total_fta": 47.74,
         "avg_total_pf": 41.71,
         "avg_abs_margin": 11.12,
         "home_win_pct": 0.59,
@@ -539,7 +539,7 @@
       },
       "differential": {
         "avg_total_points": 0.65,
-        "avg_total_fta": -0.09,
+        "avg_total_fta": -0.1,
         "avg_total_pf": 0.53,
         "avg_abs_margin": 0.35,
         "home_win_pct": 0.02,
@@ -548,8 +548,8 @@
       "avg_total_points_pctile": 50.39,
       "avg_total_points_rank": 64,
       "avg_total_points_qualifying": 128,
-      "avg_total_fta_pctile": 48.82,
-      "avg_total_fta_rank": 66,
+      "avg_total_fta_pctile": 48.03,
+      "avg_total_fta_rank": 67,
       "avg_total_fta_qualifying": 128,
       "avg_total_pf_pctile": 74.02,
       "avg_total_pf_rank": 34,
@@ -620,23 +620,23 @@
         "rs": {
           "avg_total_points": {
             "value": 220.53,
-            "league": 225.04,
-            "diff": -4.51
+            "league": 224.94,
+            "diff": -4.41
           },
           "avg_total_fta": {
             "value": 46.33,
-            "league": 47.95,
-            "diff": -1.62
+            "league": 48.03,
+            "diff": -1.7
           },
           "avg_total_pf": {
             "value": 41.47,
-            "league": 42.55,
-            "diff": -1.08
+            "league": 42.59,
+            "diff": -1.12
           },
           "avg_abs_margin": {
             "value": 14.8,
-            "league": 12.47,
-            "diff": 2.33
+            "league": 12.41,
+            "diff": 2.39
           },
           "home_win_pct": {
             "value": 0.4,
@@ -2570,10 +2570,10 @@
       "n_games": 21,
       "slug": "jevon-carter",
       "pts_with_ref": 8.29,
-      "pts_baseline": 5.35,
-      "pts_swing": 2.94,
+      "pts_baseline": 5.34,
+      "pts_swing": 2.95,
       "fta_swing": -0.13,
-      "pf_swing": 0.37
+      "pf_swing": 0.38
     },
     {
       "player_id": "2424",
@@ -2730,17 +2730,6 @@
       "pf_swing": 0.21
     },
     {
-      "player_id": "1630198",
-      "name": "Isaiah Joe",
-      "n_games": 16,
-      "slug": "isaiah-joe",
-      "pts_with_ref": 10.5,
-      "pts_baseline": 8.27,
-      "pts_swing": 2.23,
-      "fta_swing": 0.01,
-      "pf_swing": 0.24
-    },
-    {
       "player_id": "674",
       "name": "Vitaly Potapenko",
       "n_games": 27,
@@ -2783,6 +2772,17 @@
       "pts_swing": 2.16,
       "fta_swing": 1.03,
       "pf_swing": -0.01
+    },
+    {
+      "player_id": "1630198",
+      "name": "Isaiah Joe",
+      "n_games": 16,
+      "slug": "isaiah-joe",
+      "pts_with_ref": 10.5,
+      "pts_baseline": 8.35,
+      "pts_swing": 2.15,
+      "fta_swing": 0.02,
+      "pf_swing": 0.23
     },
     {
       "player_id": "24",
@@ -2950,17 +2950,6 @@
       "pf_swing": -0.02
     },
     {
-      "player_id": "4431680",
-      "name": "Onyeka Okongwu",
-      "n_games": 17,
-      "slug": "onyeka-okongwu",
-      "pts_with_ref": 7.59,
-      "pts_baseline": 10.08,
-      "pts_swing": -2.49,
-      "fta_swing": -0.88,
-      "pf_swing": 0.41
-    },
-    {
       "player_id": "202322",
       "name": "John Wall",
       "n_games": 32,
@@ -2970,6 +2959,17 @@
       "pts_swing": -2.5,
       "fta_swing": -0.76,
       "pf_swing": -0.06
+    },
+    {
+      "player_id": "4431680",
+      "name": "Onyeka Okongwu",
+      "n_games": 17,
+      "slug": "onyeka-okongwu",
+      "pts_with_ref": 7.59,
+      "pts_baseline": 10.11,
+      "pts_swing": -2.52,
+      "fta_swing": -0.88,
+      "pf_swing": 0.41
     },
     {
       "player_id": "203954",
