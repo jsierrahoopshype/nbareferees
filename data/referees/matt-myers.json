@@ -427,8 +427,8 @@
       "avg_total_fta_pctile": 61.42,
       "avg_total_fta_rank": 50,
       "avg_total_fta_qualifying": 128,
-      "avg_total_pf_pctile": 69.29,
-      "avg_total_pf_rank": 40,
+      "avg_total_pf_pctile": 68.5,
+      "avg_total_pf_rank": 41,
       "avg_total_pf_qualifying": 128,
       "avg_abs_margin_pctile": 11.81,
       "avg_abs_margin_rank": 113,
@@ -496,23 +496,23 @@
         "rs": {
           "avg_total_points": {
             "value": 221.38,
-            "league": 224.94,
-            "diff": -3.56
+            "league": 224.89,
+            "diff": -3.51
           },
           "avg_total_fta": {
             "value": 47.06,
-            "league": 48.03,
-            "diff": -0.97
+            "league": 48.02,
+            "diff": -0.96
           },
           "avg_total_pf": {
             "value": 42.19,
-            "league": 42.59,
-            "diff": -0.4
+            "league": 42.55,
+            "diff": -0.36
           },
           "avg_abs_margin": {
             "value": 8.5,
-            "league": 12.41,
-            "diff": -3.91
+            "league": 12.42,
+            "diff": -3.92
           },
           "home_win_pct": {
             "value": 0.44,
@@ -1175,8 +1175,8 @@
       "pts_with_ref": 27.78,
       "pts_baseline": 24.34,
       "pts_swing": 3.44,
-      "fta_swing": -0.18,
-      "pf_swing": 0.08
+      "fta_swing": -0.16,
+      "pf_swing": 0.07
     },
     {
       "player_id": "4594268",
@@ -1195,8 +1195,8 @@
       "n_games": 28,
       "slug": "trae-young",
       "pts_with_ref": 26.93,
-      "pts_baseline": 23.88,
-      "pts_swing": 3.05,
+      "pts_baseline": 23.89,
+      "pts_swing": 3.04,
       "fta_swing": 0.22,
       "pf_swing": -0.03
     },
@@ -1245,26 +1245,26 @@
       "pf_swing": -0.19
     },
     {
-      "player_id": "4351851",
-      "name": "Anfernee Simons",
-      "n_games": 16,
-      "slug": "anfernee-simons",
-      "pts_with_ref": 15.62,
-      "pts_baseline": 13.16,
-      "pts_swing": 2.46,
-      "fta_swing": -0.32,
-      "pf_swing": 0.02
-    },
-    {
       "player_id": "3136195",
       "name": "Karl-Anthony Towns",
       "n_games": 19,
       "slug": "karl-anthony-towns",
       "pts_with_ref": 25.42,
-      "pts_baseline": 23.01,
-      "pts_swing": 2.42,
+      "pts_baseline": 23.02,
+      "pts_swing": 2.41,
       "fta_swing": 0.76,
       "pf_swing": -0.29
+    },
+    {
+      "player_id": "4351851",
+      "name": "Anfernee Simons",
+      "n_games": 16,
+      "slug": "anfernee-simons",
+      "pts_with_ref": 15.62,
+      "pts_baseline": 13.22,
+      "pts_swing": 2.4,
+      "fta_swing": -0.32,
+      "pf_swing": 0.03
     },
     {
       "player_id": "203507",
@@ -1275,7 +1275,7 @@
       "pts_baseline": 29.29,
       "pts_swing": 2.26,
       "fta_swing": -0.8,
-      "pf_swing": -0.23
+      "pf_swing": -0.24
     },
     {
       "player_id": "4395724",
@@ -1305,10 +1305,10 @@
       "n_games": 17,
       "slug": "tyrese-maxey",
       "pts_with_ref": 23.53,
-      "pts_baseline": 21.55,
-      "pts_swing": 1.98,
-      "fta_swing": -0.24,
-      "pf_swing": 0.5
+      "pts_baseline": 21.66,
+      "pts_swing": 1.87,
+      "fta_swing": -0.2,
+      "pf_swing": 0.49
     },
     {
       "player_id": "1626156",
@@ -1360,10 +1360,10 @@
       "n_games": 16,
       "slug": "deni-avdija",
       "pts_with_ref": 15.06,
-      "pts_baseline": 13.48,
-      "pts_swing": 1.58,
-      "fta_swing": -0.35,
-      "pf_swing": 0.04
+      "pts_baseline": 13.46,
+      "pts_swing": 1.6,
+      "fta_swing": -0.36,
+      "pf_swing": 0.03
     },
     {
       "player_id": "3934672",
@@ -1371,10 +1371,21 @@
       "n_games": 17,
       "slug": "jalen-brunson",
       "pts_with_ref": 25.53,
-      "pts_baseline": 23.98,
-      "pts_swing": 1.55,
-      "fta_swing": 0.45,
+      "pts_baseline": 23.99,
+      "pts_swing": 1.54,
+      "fta_swing": 0.43,
       "pf_swing": 0.34
+    },
+    {
+      "player_id": "4065732",
+      "name": "De'Andre Hunter",
+      "n_games": 18,
+      "slug": "deandre-hunter",
+      "pts_with_ref": 16.44,
+      "pts_baseline": 14.9,
+      "pts_swing": 1.54,
+      "fta_swing": -1.0,
+      "pf_swing": -0.28
     },
     {
       "player_id": "4397014",
@@ -1386,17 +1397,6 @@
       "pts_swing": 1.54,
       "fta_swing": 1.13,
       "pf_swing": 0.04
-    },
-    {
-      "player_id": "4065732",
-      "name": "De'Andre Hunter",
-      "n_games": 18,
-      "slug": "deandre-hunter",
-      "pts_with_ref": 16.44,
-      "pts_baseline": 14.91,
-      "pts_swing": 1.53,
-      "fta_swing": -1.0,
-      "pf_swing": -0.27
     },
     {
       "player_id": "2581184",
@@ -1450,7 +1450,7 @@
       "pts_with_ref": 23.74,
       "pts_baseline": 22.38,
       "pts_swing": 1.36,
-      "fta_swing": 1.05,
+      "fta_swing": 1.06,
       "pf_swing": 0.55
     },
     {
@@ -1481,10 +1481,10 @@
       "n_games": 15,
       "slug": "grant-williams",
       "pts_with_ref": 8.73,
-      "pts_baseline": 7.52,
-      "pts_swing": 1.21,
+      "pts_baseline": 7.56,
+      "pts_swing": 1.17,
       "fta_swing": 0.7,
-      "pf_swing": -0.08
+      "pf_swing": -0.09
     },
     {
       "player_id": "1630557",
@@ -1536,8 +1536,8 @@
       "n_games": 16,
       "slug": "brook-lopez",
       "pts_with_ref": 11.62,
-      "pts_baseline": 12.97,
-      "pts_swing": -1.35,
+      "pts_baseline": 12.99,
+      "pts_swing": -1.36,
       "fta_swing": -0.01,
       "pf_swing": 0.04
     },
@@ -1569,8 +1569,8 @@
       "n_games": 17,
       "slug": "domantas-sabonis",
       "pts_with_ref": 17.18,
-      "pts_baseline": 18.75,
-      "pts_swing": -1.57,
+      "pts_baseline": 18.77,
+      "pts_swing": -1.59,
       "fta_swing": -0.79,
       "pf_swing": 0.34
     },
@@ -1624,7 +1624,7 @@
       "n_games": 16,
       "slug": "jrue-holiday",
       "pts_with_ref": 13.88,
-      "pts_baseline": 15.87,
+      "pts_baseline": 15.88,
       "pts_swing": -2.0,
       "fta_swing": 0.04,
       "pf_swing": 0.27
@@ -1635,8 +1635,8 @@
       "n_games": 18,
       "slug": "jevon-carter",
       "pts_with_ref": 3.0,
-      "pts_baseline": 5.35,
-      "pts_swing": -2.35,
+      "pts_baseline": 5.34,
+      "pts_swing": -2.34,
       "fta_swing": -0.06,
       "pf_swing": 0.52
     },
@@ -1670,7 +1670,7 @@
       "pts_with_ref": 9.65,
       "pts_baseline": 12.18,
       "pts_swing": -2.54,
-      "fta_swing": -0.7,
+      "fta_swing": -0.69,
       "pf_swing": 0.01
     },
     {

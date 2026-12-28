@@ -420,7 +420,7 @@
       "expected": {
         "avg_total_points": 222.23,
         "avg_total_fta": 45.27,
-        "avg_total_pf": 39.64,
+        "avg_total_pf": 39.63,
         "avg_abs_margin": 11.99,
         "home_win_pct": 0.56,
         "ot_rate": 0.05
@@ -428,7 +428,7 @@
       "differential": {
         "avg_total_points": 2.4,
         "avg_total_fta": 2.82,
-        "avg_total_pf": 1.86,
+        "avg_total_pf": 1.87,
         "avg_abs_margin": -0.7,
         "home_win_pct": 0.01,
         "ot_rate": 0.04
@@ -508,23 +508,23 @@
         "rs": {
           "avg_total_points": {
             "value": 225.56,
-            "league": 224.94,
-            "diff": 0.62
+            "league": 224.89,
+            "diff": 0.67
           },
           "avg_total_fta": {
             "value": 49.0,
-            "league": 48.03,
-            "diff": 0.97
+            "league": 48.02,
+            "diff": 0.98
           },
           "avg_total_pf": {
             "value": 44.04,
-            "league": 42.59,
-            "diff": 1.45
+            "league": 42.55,
+            "diff": 1.49
           },
           "avg_abs_margin": {
             "value": 12.28,
-            "league": 12.41,
-            "diff": -0.13
+            "league": 12.42,
+            "diff": -0.14
           },
           "home_win_pct": {
             "value": 0.6,
@@ -1506,6 +1506,17 @@
       "pf_swing": 0.13
     },
     {
+      "player_id": "4684740",
+      "name": "Amen Thompson",
+      "n_games": 15,
+      "slug": "amen-thompson",
+      "pts_with_ref": 17.07,
+      "pts_baseline": 13.82,
+      "pts_swing": 3.25,
+      "fta_swing": 1.27,
+      "pf_swing": 0.02
+    },
+    {
       "player_id": "1629660",
       "name": "Ty Jerome",
       "n_games": 16,
@@ -1515,17 +1526,6 @@
       "pts_swing": 3.24,
       "fta_swing": 1.1,
       "pf_swing": -0.04
-    },
-    {
-      "player_id": "4684740",
-      "name": "Amen Thompson",
-      "n_games": 15,
-      "slug": "amen-thompson",
-      "pts_with_ref": 17.07,
-      "pts_baseline": 13.85,
-      "pts_swing": 3.22,
-      "fta_swing": 1.27,
-      "pf_swing": 0.04
     },
     {
       "player_id": "203967",
@@ -1561,26 +1561,26 @@
       "pf_swing": -0.04
     },
     {
-      "player_id": "1629027",
-      "name": "Trae Young",
-      "n_games": 25,
-      "slug": "trae-young",
-      "pts_with_ref": 26.96,
-      "pts_baseline": 24.22,
-      "pts_swing": 2.74,
-      "fta_swing": 0.86,
-      "pf_swing": 0.01
-    },
-    {
       "player_id": "5105839",
       "name": "Brice Sensabaugh",
       "n_games": 17,
       "slug": "brice-sensabaugh",
       "pts_with_ref": 15.0,
-      "pts_baseline": 12.26,
-      "pts_swing": 2.74,
+      "pts_baseline": 12.22,
+      "pts_swing": 2.78,
       "fta_swing": 0.77,
-      "pf_swing": 0.02
+      "pf_swing": 0.03
+    },
+    {
+      "player_id": "1629027",
+      "name": "Trae Young",
+      "n_games": 25,
+      "slug": "trae-young",
+      "pts_with_ref": 26.96,
+      "pts_baseline": 24.24,
+      "pts_swing": 2.72,
+      "fta_swing": 0.87,
+      "pf_swing": 0.01
     },
     {
       "player_id": "203493",
@@ -1676,9 +1676,9 @@
       "n_games": 19,
       "slug": "jabari-smith-jr",
       "pts_with_ref": 15.74,
-      "pts_baseline": 13.46,
+      "pts_baseline": 13.45,
       "pts_swing": 2.28,
-      "fta_swing": 0.35,
+      "fta_swing": 0.34,
       "pf_swing": 0.24
     },
     {
@@ -1698,9 +1698,9 @@
       "n_games": 26,
       "slug": "kevin-huerter",
       "pts_with_ref": 12.81,
-      "pts_baseline": 10.55,
-      "pts_swing": 2.25,
-      "fta_swing": 0.04,
+      "pts_baseline": 10.58,
+      "pts_swing": 2.23,
+      "fta_swing": 0.03,
       "pf_swing": 0.67
     },
     {
@@ -1709,9 +1709,9 @@
       "n_games": 22,
       "slug": "jamal-murray",
       "pts_with_ref": 22.5,
-      "pts_baseline": 20.27,
-      "pts_swing": 2.23,
-      "fta_swing": -0.01,
+      "pts_baseline": 20.29,
+      "pts_swing": 2.21,
+      "fta_swing": -0.02,
       "pf_swing": 0.21
     },
     {
@@ -1726,26 +1726,26 @@
       "pf_swing": -0.01
     },
     {
-      "player_id": "202699",
-      "name": "Tobias Harris",
-      "n_games": 42,
-      "slug": "tobias-harris",
-      "pts_with_ref": 18.88,
-      "pts_baseline": 16.74,
-      "pts_swing": 2.14,
-      "fta_swing": 0.29,
-      "pf_swing": -0.03
-    },
-    {
       "player_id": "1630228",
       "name": "Jonathan Kuminga",
       "n_games": 19,
       "slug": "jonathan-kuminga",
       "pts_with_ref": 13.58,
-      "pts_baseline": 11.44,
-      "pts_swing": 2.14,
+      "pts_baseline": 11.43,
+      "pts_swing": 2.15,
       "fta_swing": 0.08,
-      "pf_swing": 0.59
+      "pf_swing": 0.6
+    },
+    {
+      "player_id": "202699",
+      "name": "Tobias Harris",
+      "n_games": 42,
+      "slug": "tobias-harris",
+      "pts_with_ref": 18.88,
+      "pts_baseline": 16.75,
+      "pts_swing": 2.13,
+      "fta_swing": 0.28,
+      "pf_swing": -0.02
     },
     {
       "player_id": "203076",
@@ -1764,10 +1764,10 @@
       "n_games": 29,
       "slug": "fred-vanvleet",
       "pts_with_ref": 18.76,
-      "pts_baseline": 16.67,
-      "pts_swing": 2.09,
-      "fta_swing": -0.09,
-      "pf_swing": 0.17
+      "pts_baseline": 16.66,
+      "pts_swing": 2.1,
+      "fta_swing": -0.08,
+      "pf_swing": 0.16
     },
     {
       "player_id": "4432822",
@@ -1808,9 +1808,9 @@
       "n_games": 19,
       "slug": "austin-reaves",
       "pts_with_ref": 18.32,
-      "pts_baseline": 16.36,
-      "pts_swing": 1.96,
-      "fta_swing": 1.65,
+      "pts_baseline": 16.39,
+      "pts_swing": 1.93,
+      "fta_swing": 1.64,
       "pf_swing": -0.0
     },
     {
@@ -1874,8 +1874,8 @@
       "n_games": 22,
       "slug": "ayo-dosunmu",
       "pts_with_ref": 10.14,
-      "pts_baseline": 12.16,
-      "pts_swing": -2.02,
+      "pts_baseline": 12.13,
+      "pts_swing": -1.99,
       "fta_swing": 0.03,
       "pf_swing": -0.15
     },
@@ -1964,7 +1964,7 @@
       "pts_with_ref": 20.26,
       "pts_baseline": 22.71,
       "pts_swing": -2.44,
-      "fta_swing": -0.26,
+      "fta_swing": -0.27,
       "pf_swing": 0.22
     },
     {
@@ -2018,9 +2018,9 @@
       "slug": "sam-merrill",
       "pts_with_ref": 4.44,
       "pts_baseline": 7.57,
-      "pts_swing": -3.13,
-      "fta_swing": -0.11,
-      "pf_swing": -0.41
+      "pts_swing": -3.14,
+      "fta_swing": -0.1,
+      "pf_swing": -0.4
     }
   ],
   "notable_games": [

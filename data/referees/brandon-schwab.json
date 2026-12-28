@@ -382,7 +382,7 @@
       "ot_games": 14,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 227.09,
+        "avg_total_points": 227.08,
         "avg_total_fta": 45.11,
         "avg_total_pf": 38.96,
         "avg_abs_margin": 12.49,
@@ -390,7 +390,7 @@
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -0.93,
+        "avg_total_points": -0.92,
         "avg_total_fta": -0.56,
         "avg_total_pf": -0.74,
         "avg_abs_margin": 0.53,
@@ -406,8 +406,8 @@
       "avg_total_pf_pctile": 18.11,
       "avg_total_pf_rank": 105,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 85.83,
-      "avg_abs_margin_rank": 19,
+      "avg_abs_margin_pctile": 87.4,
+      "avg_abs_margin_rank": 17,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 55.12,
       "home_win_pct_rank": 58,
@@ -472,23 +472,23 @@
         "rs": {
           "avg_total_points": {
             "value": 220.65,
-            "league": 224.94,
-            "diff": -4.29
+            "league": 224.89,
+            "diff": -4.24
           },
           "avg_total_fta": {
             "value": 45.59,
-            "league": 48.03,
-            "diff": -2.44
+            "league": 48.02,
+            "diff": -2.43
           },
           "avg_total_pf": {
             "value": 41.65,
-            "league": 42.59,
-            "diff": -0.94
+            "league": 42.55,
+            "diff": -0.9
           },
           "avg_abs_margin": {
             "value": 15.71,
-            "league": 12.41,
-            "diff": 3.3
+            "league": 12.42,
+            "diff": 3.29
           },
           "home_win_pct": {
             "value": 0.59,
@@ -978,7 +978,7 @@
       "n_games": 16,
       "slug": "desmond-bane",
       "pts_with_ref": 20.62,
-      "pts_baseline": 18.4,
+      "pts_baseline": 18.39,
       "pts_swing": 2.23,
       "fta_swing": -0.04,
       "pf_swing": 0.25
@@ -1000,8 +1000,8 @@
       "n_games": 18,
       "slug": "jevon-carter",
       "pts_with_ref": 7.22,
-      "pts_baseline": 5.24,
-      "pts_swing": 1.98,
+      "pts_baseline": 5.23,
+      "pts_swing": 1.99,
       "fta_swing": 0.5,
       "pf_swing": -0.06
     },
@@ -1023,8 +1023,8 @@
       "slug": "isaiah-joe",
       "pts_with_ref": 11.14,
       "pts_baseline": 9.47,
-      "pts_swing": 1.66,
-      "fta_swing": -0.39,
+      "pts_swing": 1.67,
+      "fta_swing": -0.4,
       "pf_swing": -0.06
     },
     {
@@ -1045,7 +1045,7 @@
       "slug": "jose-alvarado",
       "pts_with_ref": 9.47,
       "pts_baseline": 8.29,
-      "pts_swing": 1.18,
+      "pts_swing": 1.17,
       "fta_swing": 0.27,
       "pf_swing": 0.02
     },
@@ -1066,10 +1066,10 @@
       "n_games": 18,
       "slug": "wendell-carter-jr",
       "pts_with_ref": 13.39,
-      "pts_baseline": 12.39,
+      "pts_baseline": 12.4,
       "pts_swing": 0.99,
-      "fta_swing": 0.76,
-      "pf_swing": -0.13
+      "fta_swing": 0.77,
+      "pf_swing": -0.12
     },
     {
       "player_id": "4065670",
@@ -1110,10 +1110,10 @@
       "n_games": 25,
       "slug": "luguentz-dort",
       "pts_with_ref": 12.4,
-      "pts_baseline": 11.82,
-      "pts_swing": 0.58,
-      "fta_swing": -0.05,
-      "pf_swing": -0.14
+      "pts_baseline": 11.8,
+      "pts_swing": 0.6,
+      "fta_swing": -0.04,
+      "pf_swing": -0.13
     },
     {
       "player_id": "4433134",
@@ -1154,10 +1154,10 @@
       "n_games": 15,
       "slug": "dennis-schroder",
       "pts_with_ref": 13.0,
-      "pts_baseline": 12.83,
-      "pts_swing": 0.17,
-      "fta_swing": 0.11,
-      "pf_swing": -0.03
+      "pts_baseline": 12.88,
+      "pts_swing": 0.12,
+      "fta_swing": 0.1,
+      "pf_swing": -0.02
     },
     {
       "player_id": "4395630",
@@ -1167,8 +1167,8 @@
       "pts_with_ref": 15.07,
       "pts_baseline": 15.03,
       "pts_swing": 0.04,
-      "fta_swing": 0.1,
-      "pf_swing": 0.08
+      "fta_swing": 0.11,
+      "pf_swing": 0.09
     },
     {
       "player_id": "4395651",
@@ -1204,6 +1204,17 @@
       "pf_swing": -0.1
     },
     {
+      "player_id": "4397688",
+      "name": "Trey Murphy III",
+      "n_games": 15,
+      "slug": "trey-murphy-iii",
+      "pts_with_ref": 14.93,
+      "pts_baseline": 15.18,
+      "pts_swing": -0.25,
+      "fta_swing": 0.2,
+      "pf_swing": -0.09
+    },
+    {
       "player_id": "2993874",
       "name": "Kyle Anderson",
       "n_games": 16,
@@ -1215,17 +1226,6 @@
       "pf_swing": -0.02
     },
     {
-      "player_id": "4397688",
-      "name": "Trey Murphy III",
-      "n_games": 15,
-      "slug": "trey-murphy-iii",
-      "pts_with_ref": 14.93,
-      "pts_baseline": 15.21,
-      "pts_swing": -0.27,
-      "fta_swing": 0.2,
-      "pf_swing": -0.09
-    },
-    {
       "player_id": "3157465",
       "name": "Duncan Robinson",
       "n_games": 19,
@@ -1234,7 +1234,7 @@
       "pts_baseline": 11.7,
       "pts_swing": -0.49,
       "fta_swing": -0.14,
-      "pf_swing": -0.22
+      "pf_swing": -0.23
     },
     {
       "player_id": "4432810",
@@ -1242,7 +1242,7 @@
       "n_games": 16,
       "slug": "isaiah-stewart",
       "pts_with_ref": 8.38,
-      "pts_baseline": 8.89,
+      "pts_baseline": 8.9,
       "pts_swing": -0.52,
       "fta_swing": -0.51,
       "pf_swing": -0.31
@@ -1264,10 +1264,10 @@
       "n_games": 15,
       "slug": "nikola-jokic",
       "pts_with_ref": 25.8,
-      "pts_baseline": 26.44,
-      "pts_swing": -0.64,
-      "fta_swing": 0.94,
-      "pf_swing": -0.1
+      "pts_baseline": 26.45,
+      "pts_swing": -0.65,
+      "fta_swing": 0.93,
+      "pf_swing": -0.09
     },
     {
       "player_id": "4222252",
@@ -1319,8 +1319,8 @@
       "n_games": 18,
       "slug": "bam-adebayo",
       "pts_with_ref": 18.28,
-      "pts_baseline": 19.12,
-      "pts_swing": -0.85,
+      "pts_baseline": 19.14,
+      "pts_swing": -0.86,
       "fta_swing": -0.72,
       "pf_swing": -0.14
     },
@@ -1341,10 +1341,21 @@
       "n_games": 17,
       "slug": "t-j-mcconnell",
       "pts_with_ref": 8.0,
-      "pts_baseline": 8.96,
-      "pts_swing": -0.96,
-      "fta_swing": -0.16,
-      "pf_swing": -0.16
+      "pts_baseline": 8.93,
+      "pts_swing": -0.93,
+      "fta_swing": -0.15,
+      "pf_swing": -0.15
+    },
+    {
+      "player_id": "4395712",
+      "name": "Andrew Nembhard",
+      "n_games": 18,
+      "slug": "andrew-nembhard",
+      "pts_with_ref": 10.28,
+      "pts_baseline": 11.72,
+      "pts_swing": -1.45,
+      "fta_swing": -0.42,
+      "pf_swing": 0.32
     },
     {
       "player_id": "4593803",
@@ -1358,24 +1369,13 @@
       "pf_swing": -0.43
     },
     {
-      "player_id": "4395712",
-      "name": "Andrew Nembhard",
-      "n_games": 18,
-      "slug": "andrew-nembhard",
-      "pts_with_ref": 10.28,
-      "pts_baseline": 11.79,
-      "pts_swing": -1.51,
-      "fta_swing": -0.41,
-      "pf_swing": 0.31
-    },
-    {
       "player_id": "3133626",
       "name": "Kenrich Williams",
       "n_games": 18,
       "slug": "kenrich-williams",
       "pts_with_ref": 5.67,
       "pts_baseline": 7.2,
-      "pts_swing": -1.53,
+      "pts_swing": -1.54,
       "fta_swing": -0.22,
       "pf_swing": 0.05
     },
@@ -1385,10 +1385,10 @@
       "n_games": 15,
       "slug": "tyrese-maxey",
       "pts_with_ref": 20.27,
-      "pts_baseline": 21.84,
-      "pts_swing": -1.57,
-      "fta_swing": -0.18,
-      "pf_swing": -0.46
+      "pts_baseline": 21.87,
+      "pts_swing": -1.6,
+      "fta_swing": -0.17,
+      "pf_swing": -0.47
     },
     {
       "player_id": "3133628",
@@ -1413,17 +1413,6 @@
       "pf_swing": -0.03
     },
     {
-      "player_id": "3936299",
-      "name": "Jamal Murray",
-      "n_games": 15,
-      "slug": "jamal-murray",
-      "pts_with_ref": 20.93,
-      "pts_baseline": 22.84,
-      "pts_swing": -1.91,
-      "fta_swing": -0.63,
-      "pf_swing": -0.35
-    },
-    {
       "player_id": "4277843",
       "name": "Gary Trent Jr.",
       "n_games": 18,
@@ -1435,6 +1424,17 @@
       "pf_swing": 0.17
     },
     {
+      "player_id": "3936299",
+      "name": "Jamal Murray",
+      "n_games": 15,
+      "slug": "jamal-murray",
+      "pts_with_ref": 20.93,
+      "pts_baseline": 22.9,
+      "pts_swing": -1.97,
+      "fta_swing": -0.63,
+      "pf_swing": -0.36
+    },
+    {
       "player_id": "6478",
       "name": "Nikola Vucevic",
       "n_games": 17,
@@ -1442,8 +1442,8 @@
       "pts_with_ref": 14.59,
       "pts_baseline": 16.83,
       "pts_swing": -2.24,
-      "fta_swing": -0.23,
-      "pf_swing": 0.0
+      "fta_swing": -0.22,
+      "pf_swing": -0.0
     },
     {
       "player_id": "4397136",
@@ -1473,9 +1473,9 @@
       "n_games": 17,
       "slug": "karl-anthony-towns",
       "pts_with_ref": 19.12,
-      "pts_baseline": 22.31,
-      "pts_swing": -3.19,
-      "fta_swing": -0.19,
+      "pts_baseline": 22.32,
+      "pts_swing": -3.2,
+      "fta_swing": -0.2,
       "pf_swing": -0.25
     },
     {
@@ -1495,10 +1495,10 @@
       "n_games": 16,
       "slug": "kelly-oubre-jr",
       "pts_with_ref": 11.88,
-      "pts_baseline": 15.59,
+      "pts_baseline": 15.6,
       "pts_swing": -3.72,
-      "fta_swing": 0.01,
-      "pf_swing": -0.12
+      "fta_swing": 0.02,
+      "pf_swing": -0.13
     },
     {
       "player_id": "3978",

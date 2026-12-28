@@ -488,8 +488,8 @@
       "avg_total_points_pctile": 26.77,
       "avg_total_points_rank": 94,
       "avg_total_points_qualifying": 128,
-      "avg_total_fta_pctile": 41.73,
-      "avg_total_fta_rank": 75,
+      "avg_total_fta_pctile": 42.52,
+      "avg_total_fta_rank": 74,
       "avg_total_fta_qualifying": 128,
       "avg_total_pf_pctile": 65.35,
       "avg_total_pf_rank": 45,
@@ -560,23 +560,23 @@
         "rs": {
           "avg_total_points": {
             "value": 224.53,
-            "league": 224.94,
-            "diff": -0.41
+            "league": 224.89,
+            "diff": -0.36
           },
           "avg_total_fta": {
             "value": 47.89,
-            "league": 48.03,
-            "diff": -0.14
+            "league": 48.02,
+            "diff": -0.13
           },
           "avg_total_pf": {
             "value": 43.05,
-            "league": 42.59,
-            "diff": 0.46
+            "league": 42.55,
+            "diff": 0.5
           },
           "avg_abs_margin": {
             "value": 10.32,
-            "league": 12.41,
-            "diff": -2.09
+            "league": 12.42,
+            "diff": -2.1
           },
           "home_win_pct": {
             "value": 0.53,
@@ -2133,7 +2133,7 @@
       "pts_baseline": 9.14,
       "pts_swing": 3.86,
       "fta_swing": 0.25,
-      "pf_swing": -0.04
+      "pf_swing": -0.03
     },
     {
       "player_id": "4395723",
@@ -2284,8 +2284,8 @@
       "n_games": 19,
       "slug": "anfernee-simons",
       "pts_with_ref": 14.68,
-      "pts_baseline": 12.4,
-      "pts_swing": 2.28,
+      "pts_baseline": 12.42,
+      "pts_swing": 2.27,
       "fta_swing": 0.07,
       "pf_swing": -0.09
     },
@@ -2407,8 +2407,19 @@
       "pts_with_ref": 20.19,
       "pts_baseline": 18.3,
       "pts_swing": 1.89,
-      "fta_swing": 0.56,
-      "pf_swing": 0.5
+      "fta_swing": 0.55,
+      "pf_swing": 0.51
+    },
+    {
+      "player_id": "203935",
+      "name": "Marcus Smart",
+      "n_games": 43,
+      "slug": "marcus-smart",
+      "pts_with_ref": 13.33,
+      "pts_baseline": 11.47,
+      "pts_swing": 1.86,
+      "fta_swing": 0.16,
+      "pf_swing": 0.12
     },
     {
       "player_id": "2590",
@@ -2420,17 +2431,6 @@
       "pts_swing": 1.85,
       "fta_swing": 0.27,
       "pf_swing": -0.33
-    },
-    {
-      "player_id": "203935",
-      "name": "Marcus Smart",
-      "n_games": 43,
-      "slug": "marcus-smart",
-      "pts_with_ref": 13.33,
-      "pts_baseline": 11.48,
-      "pts_swing": 1.85,
-      "fta_swing": 0.16,
-      "pf_swing": 0.12
     },
     {
       "player_id": "203093",
@@ -2488,6 +2488,17 @@
       "pf_swing": 0.92
     },
     {
+      "player_id": "1629661",
+      "name": "Cameron Johnson",
+      "n_games": 16,
+      "slug": "cameron-johnson",
+      "pts_with_ref": 10.5,
+      "pts_baseline": 12.4,
+      "pts_swing": -1.9,
+      "fta_swing": 0.44,
+      "pf_swing": -0.56
+    },
+    {
       "player_id": "2731",
       "name": "Emeka Okafor",
       "n_games": 26,
@@ -2521,17 +2532,6 @@
       "pf_swing": -0.04
     },
     {
-      "player_id": "1629661",
-      "name": "Cameron Johnson",
-      "n_games": 16,
-      "slug": "cameron-johnson",
-      "pts_with_ref": 10.5,
-      "pts_baseline": 12.43,
-      "pts_swing": -1.93,
-      "fta_swing": 0.45,
-      "pf_swing": -0.56
-    },
-    {
       "player_id": "2034",
       "name": "Mike Miller",
       "n_games": 34,
@@ -2560,8 +2560,8 @@
       "slug": "jarrett-allen",
       "pts_with_ref": 10.26,
       "pts_baseline": 12.23,
-      "pts_swing": -1.97,
-      "fta_swing": -0.36,
+      "pts_swing": -1.98,
+      "fta_swing": -0.37,
       "pf_swing": 0.13
     },
     {
@@ -2598,6 +2598,17 @@
       "pf_swing": -0.23
     },
     {
+      "player_id": "1627832",
+      "name": "Fred VanVleet",
+      "n_games": 29,
+      "slug": "fred-vanvleet",
+      "pts_with_ref": 11.72,
+      "pts_baseline": 14.03,
+      "pts_swing": -2.31,
+      "fta_swing": -0.26,
+      "pf_swing": -0.11
+    },
+    {
       "player_id": "2225",
       "name": "Tony Parker",
       "n_games": 39,
@@ -2620,25 +2631,14 @@
       "pf_swing": -0.78
     },
     {
-      "player_id": "1627832",
-      "name": "Fred VanVleet",
-      "n_games": 29,
-      "slug": "fred-vanvleet",
-      "pts_with_ref": 11.72,
-      "pts_baseline": 14.04,
-      "pts_swing": -2.32,
-      "fta_swing": -0.27,
-      "pf_swing": -0.11
-    },
-    {
       "player_id": "1628960",
       "name": "Grayson Allen",
       "n_games": 34,
       "slug": "grayson-allen",
       "pts_with_ref": 8.0,
-      "pts_baseline": 10.56,
-      "pts_swing": -2.56,
-      "fta_swing": -0.18,
+      "pts_baseline": 10.57,
+      "pts_swing": -2.57,
+      "fta_swing": -0.19,
       "pf_swing": 0.22
     },
     {

@@ -544,23 +544,23 @@
         "rs": {
           "avg_total_points": {
             "value": 225.25,
-            "league": 224.94,
-            "diff": 0.31
+            "league": 224.89,
+            "diff": 0.36
           },
           "avg_total_fta": {
             "value": 49.71,
-            "league": 48.03,
-            "diff": 1.68
+            "league": 48.02,
+            "diff": 1.69
           },
           "avg_total_pf": {
             "value": 45.12,
-            "league": 42.59,
-            "diff": 2.53
+            "league": 42.55,
+            "diff": 2.57
           },
           "avg_abs_margin": {
             "value": 12.5,
-            "league": 12.41,
-            "diff": 0.09
+            "league": 12.42,
+            "diff": 0.08
           },
           "home_win_pct": {
             "value": 0.67,
@@ -1766,8 +1766,8 @@
       "n_games": 24,
       "slug": "domantas-sabonis",
       "pts_with_ref": 18.67,
-      "pts_baseline": 15.58,
-      "pts_swing": 3.09,
+      "pts_baseline": 15.59,
+      "pts_swing": 3.07,
       "fta_swing": 1.38,
       "pf_swing": -0.05
     },
@@ -1783,26 +1783,15 @@
       "pf_swing": -0.06
     },
     {
-      "player_id": "4278562",
-      "name": "Paul Reed",
-      "n_games": 19,
-      "slug": "paul-reed",
-      "pts_with_ref": 9.26,
-      "pts_baseline": 6.39,
-      "pts_swing": 2.87,
-      "fta_swing": 0.17,
-      "pf_swing": 0.35
-    },
-    {
       "player_id": "4278039",
       "name": "Nickeil Alexander-Walker",
       "n_games": 23,
       "slug": "nickeil-alexander-walker",
       "pts_with_ref": 13.78,
-      "pts_baseline": 10.94,
-      "pts_swing": 2.85,
+      "pts_baseline": 10.88,
+      "pts_swing": 2.9,
       "fta_swing": 0.41,
-      "pf_swing": 0.02
+      "pf_swing": 0.03
     },
     {
       "player_id": "1629639",
@@ -1810,10 +1799,21 @@
       "n_games": 15,
       "slug": "tyler-herro",
       "pts_with_ref": 21.93,
-      "pts_baseline": 19.09,
-      "pts_swing": 2.84,
-      "fta_swing": -0.11,
+      "pts_baseline": 19.05,
+      "pts_swing": 2.88,
+      "fta_swing": -0.09,
       "pf_swing": 0.13
+    },
+    {
+      "player_id": "4278562",
+      "name": "Paul Reed",
+      "n_games": 19,
+      "slug": "paul-reed",
+      "pts_with_ref": 9.26,
+      "pts_baseline": 6.4,
+      "pts_swing": 2.86,
+      "fta_swing": 0.18,
+      "pf_swing": 0.35
     },
     {
       "player_id": "203935",
@@ -1821,8 +1821,8 @@
       "n_games": 28,
       "slug": "marcus-smart",
       "pts_with_ref": 13.32,
-      "pts_baseline": 10.56,
-      "pts_swing": 2.76,
+      "pts_baseline": 10.54,
+      "pts_swing": 2.78,
       "fta_swing": 0.7,
       "pf_swing": 0.63
     },
@@ -1975,9 +1975,9 @@
       "n_games": 23,
       "slug": "malik-monk",
       "pts_with_ref": 9.91,
-      "pts_baseline": 12.07,
+      "pts_baseline": 12.06,
       "pts_swing": -2.15,
-      "fta_swing": -0.34,
+      "fta_swing": -0.33,
       "pf_swing": -0.33
     },
     {
@@ -2014,17 +2014,6 @@
       "pf_swing": -0.2
     },
     {
-      "player_id": "4066757",
-      "name": "Sam Merrill",
-      "n_games": 17,
-      "slug": "sam-merrill",
-      "pts_with_ref": 5.76,
-      "pts_baseline": 7.96,
-      "pts_swing": -2.19,
-      "fta_swing": -0.53,
-      "pf_swing": 0.12
-    },
-    {
       "player_id": "101181",
       "name": "Jose Calderon",
       "n_games": 35,
@@ -2034,6 +2023,17 @@
       "pts_swing": -2.2,
       "fta_swing": -0.29,
       "pf_swing": 0.07
+    },
+    {
+      "player_id": "4066757",
+      "name": "Sam Merrill",
+      "n_games": 17,
+      "slug": "sam-merrill",
+      "pts_with_ref": 5.76,
+      "pts_baseline": 7.96,
+      "pts_swing": -2.2,
+      "fta_swing": -0.52,
+      "pf_swing": 0.14
     },
     {
       "player_id": "101198",
@@ -2080,17 +2080,6 @@
       "pf_swing": -0.1
     },
     {
-      "player_id": "1628378",
-      "name": "Donovan Mitchell",
-      "n_games": 38,
-      "slug": "donovan-mitchell",
-      "pts_with_ref": 23.68,
-      "pts_baseline": 26.01,
-      "pts_swing": -2.32,
-      "fta_swing": -0.44,
-      "pf_swing": 0.22
-    },
-    {
       "player_id": "1938",
       "name": "Manu Ginobili",
       "n_games": 25,
@@ -2102,15 +2091,26 @@
       "pf_swing": 0.25
     },
     {
+      "player_id": "1628378",
+      "name": "Donovan Mitchell",
+      "n_games": 38,
+      "slug": "donovan-mitchell",
+      "pts_with_ref": 23.68,
+      "pts_baseline": 26.02,
+      "pts_swing": -2.34,
+      "fta_swing": -0.44,
+      "pf_swing": 0.22
+    },
+    {
       "player_id": "4432165",
       "name": "Jalen Suggs",
       "n_games": 15,
       "slug": "jalen-suggs",
       "pts_with_ref": 10.27,
-      "pts_baseline": 12.63,
-      "pts_swing": -2.37,
+      "pts_baseline": 12.62,
+      "pts_swing": -2.36,
       "fta_swing": -1.0,
-      "pf_swing": -0.53
+      "pf_swing": -0.52
     },
     {
       "player_id": "204001",
@@ -2146,17 +2146,6 @@
       "pf_swing": -0.32
     },
     {
-      "player_id": "4431678",
-      "name": "Tyrese Maxey",
-      "n_games": 23,
-      "slug": "tyrese-maxey",
-      "pts_with_ref": 20.83,
-      "pts_baseline": 23.33,
-      "pts_swing": -2.51,
-      "fta_swing": -0.55,
-      "pf_swing": -0.42
-    },
-    {
       "player_id": "2760",
       "name": "Anderson Varejao",
       "n_games": 17,
@@ -2168,13 +2157,24 @@
       "pf_swing": -0.13
     },
     {
+      "player_id": "4431678",
+      "name": "Tyrese Maxey",
+      "n_games": 23,
+      "slug": "tyrese-maxey",
+      "pts_with_ref": 20.83,
+      "pts_baseline": 23.38,
+      "pts_swing": -2.55,
+      "fta_swing": -0.54,
+      "pf_swing": -0.42
+    },
+    {
       "player_id": "201935",
       "name": "James Harden",
       "n_games": 53,
       "slug": "james-harden",
       "pts_with_ref": 20.13,
-      "pts_baseline": 22.88,
-      "pts_swing": -2.75,
+      "pts_baseline": 22.9,
+      "pts_swing": -2.76,
       "fta_swing": -0.71,
       "pf_swing": -0.16
     },
@@ -2223,17 +2223,6 @@
       "pf_swing": -0.44
     },
     {
-      "player_id": "4066457",
-      "name": "Austin Reaves",
-      "n_games": 19,
-      "slug": "austin-reaves",
-      "pts_with_ref": 14.26,
-      "pts_baseline": 17.37,
-      "pts_swing": -3.1,
-      "fta_swing": -0.62,
-      "pf_swing": -0.04
-    },
-    {
       "player_id": "1629628",
       "name": "RJ Barrett",
       "n_games": 22,
@@ -2243,6 +2232,17 @@
       "pts_swing": -3.11,
       "fta_swing": -1.37,
       "pf_swing": 0.11
+    },
+    {
+      "player_id": "4066457",
+      "name": "Austin Reaves",
+      "n_games": 19,
+      "slug": "austin-reaves",
+      "pts_with_ref": 14.26,
+      "pts_baseline": 17.4,
+      "pts_swing": -3.13,
+      "fta_swing": -0.62,
+      "pf_swing": -0.04
     },
     {
       "player_id": "202391",

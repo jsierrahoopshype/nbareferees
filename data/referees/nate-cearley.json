@@ -11,16 +11,16 @@
     ],
     "first_season": "2025-26",
     "last_season": "2026-27",
-    "games_total": 22,
-    "games_rs": 22,
+    "games_total": 23,
+    "games_rs": 23,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 22,
+    "quality_total": 23,
     "seasons_active": 2,
-    "quality_per_season": 11.0,
+    "quality_per_season": 11.5,
     "per_season": {
       "2025-26": {
         "rs": 8,
@@ -29,10 +29,10 @@
         "total": 8
       },
       "2026-27": {
-        "rs": 14,
+        "rs": 15,
         "po": 0,
         "pi": 0,
-        "total": 14
+        "total": 15
       }
     }
   },
@@ -76,6 +76,16 @@
       "home_games": 1,
       "home_wins": 0,
       "avg_margin_for_team": -11.0
+    },
+    {
+      "team_abbr": "UTA",
+      "games": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_pct": 0.33,
+      "home_games": 2,
+      "home_wins": 0,
+      "avg_margin_for_team": -0.67
     },
     {
       "team_abbr": "ORL",
@@ -158,16 +168,6 @@
       "avg_margin_for_team": -3.5
     },
     {
-      "team_abbr": "UTA",
-      "games": 2,
-      "wins": 0,
-      "losses": 2,
-      "win_pct": 0.0,
-      "home_games": 2,
-      "home_wins": 0,
-      "avg_margin_for_team": -3.5
-    },
-    {
       "team_abbr": "MEM",
       "games": 2,
       "wins": 1,
@@ -176,6 +176,16 @@
       "home_games": 0,
       "home_wins": 0,
       "avg_margin_for_team": -1.5
+    },
+    {
+      "team_abbr": "SAC",
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 0.5,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": 3.0
     },
     {
       "team_abbr": "IND",
@@ -258,16 +268,6 @@
       "avg_margin_for_team": 8.0
     },
     {
-      "team_abbr": "SAC",
-      "games": 1,
-      "wins": 1,
-      "losses": 0,
-      "win_pct": 1.0,
-      "home_games": 0,
-      "home_wins": 0,
-      "avg_margin_for_team": 11.0
-    },
-    {
       "team_abbr": "ATL",
       "games": 1,
       "wins": 0,
@@ -290,30 +290,30 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 22,
-      "n_boxscore": 22,
-      "avg_total_points": 230.77,
-      "avg_total_fta": 50.5,
-      "avg_total_pf": 44.86,
-      "home_win_pct": 0.45,
-      "avg_abs_margin": 11.32,
+      "n": 23,
+      "n_boxscore": 23,
+      "avg_total_points": 231.13,
+      "avg_total_fta": 50.39,
+      "avg_total_pf": 44.65,
+      "home_win_pct": 0.43,
+      "avg_abs_margin": 11.04,
       "ot_games": 1,
-      "ot_rate": 0.05,
+      "ot_rate": 0.04,
       "expected": {
-        "avg_total_points": 226.95,
-        "avg_total_fta": 47.62,
-        "avg_total_pf": 41.53,
-        "avg_abs_margin": 12.71,
+        "avg_total_points": 226.83,
+        "avg_total_fta": 47.63,
+        "avg_total_pf": 41.55,
+        "avg_abs_margin": 12.7,
         "home_win_pct": 0.52,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": 3.82,
-        "avg_total_fta": 2.88,
-        "avg_total_pf": 3.33,
-        "avg_abs_margin": -1.39,
-        "home_win_pct": -0.07,
-        "ot_rate": 0.01
+        "avg_total_points": 4.3,
+        "avg_total_fta": 2.76,
+        "avg_total_pf": 3.1,
+        "avg_abs_margin": -1.66,
+        "home_win_pct": -0.09,
+        "ot_rate": 0.0
       },
       "avg_total_points_qualifying": 128,
       "avg_total_fta_qualifying": 128,
@@ -383,35 +383,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 14,
+      "games_rs": 15,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 228.93,
-            "league": 224.94,
-            "diff": 3.99
+            "value": 229.6,
+            "league": 224.89,
+            "diff": 4.71
           },
           "avg_total_fta": {
-            "value": 53.21,
-            "league": 48.03,
-            "diff": 5.18
+            "value": 52.87,
+            "league": 48.02,
+            "diff": 4.85
           },
           "avg_total_pf": {
-            "value": 46.93,
-            "league": 42.59,
-            "diff": 4.34
+            "value": 46.47,
+            "league": 42.55,
+            "diff": 3.92
           },
           "avg_abs_margin": {
-            "value": 10.5,
-            "league": 12.41,
-            "diff": -1.91
+            "value": 10.13,
+            "league": 12.42,
+            "diff": -2.29
           },
           "home_win_pct": {
-            "value": 0.43,
+            "value": 0.4,
             "league": 0.5,
-            "diff": -0.07
+            "diff": -0.1
           },
           "ot_rate": {
             "value": 0.07,
@@ -498,6 +498,15 @@
       "game_date": "2026-11-22",
       "game_id": "401910033",
       "player_slug": "svi-mykhailiuk"
+    },
+    {
+      "player_name": "Darius Acuff Jr.",
+      "pts": 37,
+      "team_abbr": "SAC",
+      "opp_abbr": "UTA",
+      "game_date": "2026-12-27",
+      "game_id": "401910200",
+      "player_slug": "darius-acuff-jr"
     },
     {
       "player_name": "Shai Gilgeous-Alexander",
@@ -678,15 +687,6 @@
       "game_date": "2026-11-27",
       "game_id": "401909326",
       "player_slug": "jalen-brunson"
-    },
-    {
-      "player_name": "Deni Avdija",
-      "pts": 27,
-      "team_abbr": "POR",
-      "opp_abbr": "DAL",
-      "game_date": "2026-12-10",
-      "game_id": "401938765",
-      "player_slug": "deni-avdija"
     }
   ],
   "player_swings": [],
