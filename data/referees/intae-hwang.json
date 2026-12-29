@@ -14,16 +14,16 @@
     ],
     "first_season": "2022-23",
     "last_season": "2026-27",
-    "games_total": 111,
-    "games_rs": 111,
+    "games_total": 112,
+    "games_rs": 112,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 111,
+    "quality_total": 112,
     "seasons_active": 5,
-    "quality_per_season": 22.2,
+    "quality_per_season": 22.4,
     "per_season": {
       "2022-23": {
         "rs": 7,
@@ -50,10 +50,10 @@
         "total": 14
       },
       "2026-27": {
-        "rs": 15,
+        "rs": 16,
         "po": 0,
         "pi": 0,
-        "total": 15
+        "total": 16
       }
     }
   },
@@ -159,6 +159,16 @@
       "avg_margin_for_team": -0.33
     },
     {
+      "team_abbr": "BOS",
+      "games": 9,
+      "wins": 7,
+      "losses": 2,
+      "win_pct": 0.78,
+      "home_games": 3,
+      "home_wins": 2,
+      "avg_margin_for_team": 12.67
+    },
+    {
       "team_abbr": "BKN",
       "games": 9,
       "wins": 5,
@@ -209,14 +219,14 @@
       "avg_margin_for_team": -10.88
     },
     {
-      "team_abbr": "BOS",
+      "team_abbr": "CLE",
       "games": 8,
       "wins": 6,
       "losses": 2,
       "win_pct": 0.75,
-      "home_games": 2,
-      "home_wins": 1,
-      "avg_margin_for_team": 12.5
+      "home_games": 4,
+      "home_wins": 3,
+      "avg_margin_for_team": 6.75
     },
     {
       "team_abbr": "IND",
@@ -257,16 +267,6 @@
       "home_games": 3,
       "home_wins": 2,
       "avg_margin_for_team": 9.14
-    },
-    {
-      "team_abbr": "CLE",
-      "games": 7,
-      "wins": 6,
-      "losses": 1,
-      "win_pct": 0.86,
-      "home_games": 4,
-      "home_wins": 3,
-      "avg_margin_for_team": 9.71
     },
     {
       "team_abbr": "OKC",
@@ -361,29 +361,29 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 111,
-      "n_boxscore": 111,
-      "avg_total_points": 228.78,
-      "avg_total_fta": 44.22,
-      "avg_total_pf": 37.97,
-      "home_win_pct": 0.5,
-      "avg_abs_margin": 12.33,
+      "n": 112,
+      "n_boxscore": 112,
+      "avg_total_points": 229.01,
+      "avg_total_fta": 44.38,
+      "avg_total_pf": 37.98,
+      "home_win_pct": 0.51,
+      "avg_abs_margin": 12.35,
       "ot_games": 12,
       "ot_rate": 0.11,
       "expected": {
-        "avg_total_points": 227.49,
-        "avg_total_fta": 44.68,
-        "avg_total_pf": 38.47,
+        "avg_total_points": 227.46,
+        "avg_total_fta": 44.71,
+        "avg_total_pf": 38.5,
         "avg_abs_margin": 12.59,
         "home_win_pct": 0.54,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 1.29,
-        "avg_total_fta": -0.46,
-        "avg_total_pf": -0.5,
-        "avg_abs_margin": -0.26,
-        "home_win_pct": -0.04,
+        "avg_total_points": 1.55,
+        "avg_total_fta": -0.33,
+        "avg_total_pf": -0.52,
+        "avg_abs_margin": -0.24,
+        "home_win_pct": -0.03,
         "ot_rate": 0.06
       },
       "avg_total_points_qualifying": 128,
@@ -454,40 +454,40 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 15,
+      "games_rs": 16,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 227.4,
-            "league": 224.89,
-            "diff": 2.51
+            "value": 229.06,
+            "league": 224.87,
+            "diff": 4.19
           },
           "avg_total_fta": {
-            "value": 45.93,
-            "league": 48.02,
-            "diff": -2.09
+            "value": 46.94,
+            "league": 48.01,
+            "diff": -1.07
           },
           "avg_total_pf": {
-            "value": 40.93,
-            "league": 42.55,
-            "diff": -1.62
+            "value": 40.81,
+            "league": 42.51,
+            "diff": -1.7
           },
           "avg_abs_margin": {
-            "value": 11.53,
-            "league": 12.42,
-            "diff": -0.89
+            "value": 11.69,
+            "league": 12.41,
+            "diff": -0.72
           },
           "home_win_pct": {
-            "value": 0.47,
-            "league": 0.5,
-            "diff": -0.03
+            "value": 0.5,
+            "league": 0.51,
+            "diff": -0.01
           },
           "ot_rate": {
-            "value": 0.13,
+            "value": 0.12,
             "league": 0.04,
-            "diff": 0.09
+            "diff": 0.08
           }
         }
       }

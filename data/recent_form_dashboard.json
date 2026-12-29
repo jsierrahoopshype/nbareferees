@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "in_season": true,
   "spotlight": [
     {
@@ -14,6 +14,19 @@
       "diff": 16.75,
       "n": 5,
       "pctile_rank": 99.98
+    },
+    {
+      "official_id": "tyler-ford",
+      "name": "Tyler Ford",
+      "slug": "tyler-ford",
+      "window": "n10",
+      "window_label": "Last 10 games",
+      "stat": "avg_abs_margin",
+      "value": 5.2,
+      "baseline": 12.38,
+      "diff": -7.18,
+      "n": 10,
+      "pctile_rank": 0.03
     },
     {
       "official_id": "biniam-maru",
@@ -40,19 +53,6 @@
       "diff": -0.11,
       "n": 10,
       "pctile_rank": 0.05
-    },
-    {
-      "official_id": "tyler-ford",
-      "name": "Tyler Ford",
-      "slug": "tyler-ford",
-      "window": "n10",
-      "window_label": "Last 10 games",
-      "stat": "avg_abs_margin",
-      "value": 5.7,
-      "baseline": 12.4,
-      "diff": -6.7,
-      "n": 10,
-      "pctile_rank": 0.1
     },
     {
       "official_id": "scott-twardoski",
