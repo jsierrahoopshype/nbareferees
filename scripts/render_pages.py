@@ -3807,6 +3807,64 @@ a.cl-row:hover .cl-val{color:var(--accent)}
   .table-wrap:not(.pin-first) .data-table td.col-extra{display:none}
   .table-wrap:not(.pin-first).cols-expanded .data-table td.col-extra{display:flex}
 }
+.fold-btn{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;
+  background:none;border:0;padding:0;text-align:left}
+@media(max-width:860px){
+  /* closed lines (see the script): a 44px line, its mark at the end */
+  .fold-closed{display:none!important}
+  .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:.8rem;
+    width:100%;min-height:44px;cursor:pointer}
+  .fold-btn::after{content:"";flex:none;width:.5rem;height:.5rem;margin:0 .3rem .15rem 0;
+    border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .fold-btn[aria-expanded="true"]::after{transform:rotate(225deg);margin-bottom:-.25rem}
+  .fold-line,.lb-subhead:has(>.fold-btn){display:block;font-family:var(--sans);font-size:1rem;
+    font-weight:700;letter-spacing:0;text-transform:none;color:var(--text);
+    margin:0;border-top:1px solid var(--border)}
+  .block:has(>.block-head .fold-btn){margin:0;border-top:1px solid var(--border)}
+  .block:has(>.block-head .fold-btn) .block-head{margin:0;padding:0}
+  .block:has(>.block-head .fold-btn) h2{font-size:1rem;margin:0}
+
+  /* a game in two lines: date, teams and score, then the crew and the round */
+  .table-wrap .data-table tr:has(>td.crew){display:flex;flex-wrap:wrap;align-items:center;
+    gap:0 .55rem;border:0;border-top:1px solid var(--border);border-radius:0;
+    background:none;margin:0;padding:.35rem 0;font-size:14px}
+  .table-wrap .data-table tr:has(>td.crew)>td,
+  .table-wrap .data-table tr:has(>td.crew)>td:first-child:not(.rank){display:flex;align-items:center;width:auto;flex:none;
+    padding:0;border:0;margin:0;min-height:26px;font-size:14px;font-family:var(--sans);
+    font-weight:400;gap:.3rem;color:var(--text-secondary)}
+  .table-wrap .data-table tr:has(>td.crew)>td::before,
+  .table-wrap .data-table tr:has(>td.crew)>td:first-child:not(.rank)::before{content:none}
+  .table-wrap .data-table tr:has(>td.crew)>td[data-label="L2M plays"]::before,
+  .table-wrap .data-table tr:has(>td.crew)>td[data-label="Graded incorrect"]::before{
+    content:attr(data-label);font-weight:400;font-size:14px;font-family:var(--sans);letter-spacing:0;text-transform:none}
+  .table-wrap .data-table tr:has(>td.crew)>td[data-label="Score"]{color:var(--text);margin-left:auto}
+  .table-wrap .data-table tr:has(>td.crew)>td.crew{flex-wrap:wrap;gap:0 .5rem;flex:0 1 auto;min-width:0;justify-content:flex-start}
+  .table-wrap .data-table td.crew a{display:inline-flex;align-items:center;min-height:26px}
+  /* the tricode is on screen, the full name's link lies over it */
+  .table-wrap .data-table tr:has(>td.crew)>td.matchup{flex-wrap:nowrap;color:var(--text)}
+  .table-wrap .data-table tr:has(>td.crew) .team-cell{position:relative;display:inline-flex;
+    align-items:center;min-height:26px;min-width:2.2rem;justify-content:center}
+  .table-wrap .data-table tr:has(>td.crew) .team-name a{position:absolute;inset:0;overflow:hidden;
+    color:transparent;font-size:1px}
+  .table-wrap .data-table tr:has(>td.crew) .team-tag{font-size:14px;font-weight:700;margin:0;
+    color:var(--accent);font-family:var(--sans);background:none;padding:0;border:0}
+  .table-wrap .data-table tr:has(>td.crew) .round-tag{font-size:14px;letter-spacing:0;text-transform:none;
+    font-family:var(--sans);background:none;padding:0;border:0;color:inherit}
+
+  /* the directory: its search box first, then the list, then the other pages */
+  #directory{display:flex;flex-direction:column}
+  #directory .more-data-links{order:1;margin:1rem 0 0}
+  /* these two strips ran off the side of the screen */
+  .record-strip{display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1rem;overflow:visible}
+  .record-strip>*{min-width:0;border:0;padding:0;margin:0;width:auto}
+
+  /* nothing on the front page or in a log is smaller than 14px */
+  .caption,.lb-subhead,.record-label,.record-n,.tg-name,.team-tag,.cl-crew,.cl-n,.cl-label,
+  .cl-rank,.cl-sub,.lb-tab,.lb-rank,.vs,.dot-active,.stat-label,.chip-label,.record-ref,
+  .history-rank,.history-date,.history-matchup,.history-crew,.crew-names,.more-data-links a,
+  .index-subnav a,.col-toggle,.tier-desc,.backlink,.site-foot,.search-empty,
+  #ref-directory td,#ref-directory td::before,.tonight-date,.badge,.rf-baseline,.rf-status{font-size:14px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 """
 
@@ -3817,11 +3875,13 @@ JS = r"""(function(){
   if(search){
     var table=document.getElementById("ref-directory");
     var empty=document.getElementById("search-empty");
-    var rows=[].slice.call(table.querySelectorAll("tbody .ref-row"));
+    // named apart from the other "rows" of this script: they share one scope, and
+    // the birthday card's list used to replace this one and break the search
+    var dirRows=[].slice.call(table.querySelectorAll("tbody .ref-row"));
     search.addEventListener("input",function(){
       var q=search.value.trim().toLowerCase();
       var shown=0;
-      rows.forEach(function(r){
+      dirRows.forEach(function(r){
         var hit=!q||r.getAttribute("data-name").indexOf(q)!==-1;
         r.style.display=hit?"":"none";
         if(hit)shown++;
@@ -3956,6 +4016,79 @@ JS = r"""(function(){
   }
   window.initSortableTables=initSortableTables;
   initSortableTables(document);
+  // --- closed lines on a phone (game logs by season, and the front page) ---
+  // Below 860px the long lists start closed behind a line that says what is
+  // inside and how many. They are in the page either way: this only hides them
+  // from view, and without this script everything shows. Which ones are open and
+  // the scroll are kept in the history entry, so Back returns to the same place.
+  var folds=[];
+  function setFold(f,open){
+    f.open=open;
+    f.btn.setAttribute("aria-expanded",open?"true":"false");
+    f.body.forEach(function(el){el.classList.toggle("fold-closed",!open);});
+  }
+  function addFold(head,body,count,open){
+    if(!head||!body.length)return null;
+    var btn=document.createElement("button");
+    btn.type="button";
+    btn.className="fold-btn";
+    while(head.firstChild)btn.appendChild(head.firstChild);
+    if(count)btn.appendChild(document.createTextNode(" ("+count+")"));
+    head.appendChild(btn);
+    var f={btn:btn,body:body};
+    btn.addEventListener("click",function(){setFold(f,!f.open);});
+    folds.push(f);
+    setFold(f,open);
+    return f;
+  }
+  var directory=document.getElementById("ref-directory");
+  if(window.matchMedia&&window.matchMedia("(max-width:860px)").matches){
+    // a referee's game log: one line per season, the newest one open
+    [].slice.call(document.querySelectorAll("main>.block")).filter(function(s){
+      return s.querySelector("td.crew");
+    }).forEach(function(s,i){
+      addFold(s.querySelector("h2"),[s.querySelector(".table-wrap")],"",i===0);
+    });
+    if(directory){
+      var after=function(el){
+        var out=[];
+        while(el&&(el=el.nextElementSibling)&&!el.classList.contains("history-foot"))out.push(el);
+        return out;
+      };
+      [].slice.call(document.querySelectorAll(".submod-anchor .lb-subhead")).forEach(function(h){
+        var t=h.textContent.trim().toLowerCase();
+        if(t==="leaders by era")
+          addFold(h,after(h),h.parentNode.querySelectorAll(".lb-tab").length+" tables",false);
+        if(t==="most frequent official, by team")addFold(h,after(h),after(h)[0].children.length+" teams",false);
+        if(t==="top scoring games")addFold(h,after(h),after(h)[0].children.length,false);
+      });
+      var line=document.createElement("div");
+      line.className="fold-line";
+      line.textContent="All referees";
+      var wrap=directory.parentNode,toggle=document.querySelector(".col-toggle");
+      wrap.parentNode.insertBefore(line,toggle);
+      var all=addFold(line,[toggle,wrap],directory.querySelectorAll(".ref-row").length,false);
+      // a search opens the list on its matches, and an emptied one closes it again
+      search.addEventListener("input",function(){
+        var q=!!search.value.trim();
+        if(q&&!all.open){setFold(all,true);all.bySearch=true;}
+        else if(!q&&all.bySearch){setFold(all,false);all.bySearch=false;}
+      });
+    }
+  }
+  if(folds.length){
+    var place=history.state&&history.state.folds;
+    if(place){
+      folds.forEach(function(f,i){setFold(f,place.open.indexOf(i)!==-1);});
+      requestAnimationFrame(function(){window.scrollTo(0,place.y);});
+    }
+    window.addEventListener("pagehide",function(){
+      var open=[];
+      folds.forEach(function(f,i){if(f.open)open.push(i);});
+      history.replaceState({folds:{open:open,y:Math.round(window.scrollY)}},"",location.href);
+    });
+  }
+
   // --- mobile column toggle (directory) ---
   // Card view on a narrow screen shows only Referee/Seasons/Games by
   // default (.col-extra hidden); this reveals Jersey/Age/RS/PO without
