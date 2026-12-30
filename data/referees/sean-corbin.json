@@ -13,16 +13,16 @@
     ],
     "first_season": "1993-94",
     "last_season": "2026-27",
-    "games_total": 1742,
-    "games_rs": 1644,
+    "games_total": 1743,
+    "games_rs": 1645,
     "games_po": 96,
     "games_pi": 2,
     "finals_games": 0,
     "game7s": 1,
     "active": true,
-    "quality_total": 1924,
+    "quality_total": 1925,
     "seasons_active": 32,
-    "quality_per_season": 60.12,
+    "quality_per_season": 60.16,
     "per_season": {
       "1993-94": {
         "rs": 46,
@@ -211,10 +211,10 @@
         "total": 67
       },
       "2026-27": {
-        "rs": 22,
+        "rs": 23,
         "po": 0,
         "pi": 0,
-        "total": 22
+        "total": 23
       }
     }
   },
@@ -400,6 +400,16 @@
       "avg_margin_for_team": -3.17
     },
     {
+      "team_abbr": "IND",
+      "games": 113,
+      "wins": 56,
+      "losses": 57,
+      "win_pct": 0.5,
+      "home_games": 63,
+      "home_wins": 40,
+      "avg_margin_for_team": -0.72
+    },
+    {
       "team_abbr": "TOR",
       "games": 112,
       "wins": 60,
@@ -430,16 +440,6 @@
       "avg_margin_for_team": 0.29
     },
     {
-      "team_abbr": "IND",
-      "games": 112,
-      "wins": 55,
-      "losses": 57,
-      "win_pct": 0.49,
-      "home_games": 62,
-      "home_wins": 39,
-      "avg_margin_for_team": -0.74
-    },
-    {
       "team_abbr": "POR",
       "games": 109,
       "wins": 57,
@@ -451,13 +451,13 @@
     },
     {
       "team_abbr": "LAC",
-      "games": 107,
+      "games": 108,
       "wins": 52,
-      "losses": 55,
-      "win_pct": 0.49,
+      "losses": 56,
+      "win_pct": 0.48,
       "home_games": 53,
       "home_wins": 33,
-      "avg_margin_for_team": -1.09
+      "avg_margin_for_team": -1.1
     },
     {
       "team_abbr": "DEN",
@@ -532,17 +532,17 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 1644,
-      "n_boxscore": 1643,
-      "avg_total_points": 204.16,
+      "n": 1645,
+      "n_boxscore": 1644,
+      "avg_total_points": 204.18,
       "avg_total_fta": 48.5,
       "avg_total_pf": 41.93,
       "home_win_pct": 0.62,
-      "avg_abs_margin": 11.51,
+      "avg_abs_margin": 11.5,
       "ot_games": 93,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 203.15,
+        "avg_total_points": 203.17,
         "avg_total_fta": 48.29,
         "avg_total_pf": 42.11,
         "avg_abs_margin": 11.18,
@@ -553,7 +553,7 @@
         "avg_total_points": 1.01,
         "avg_total_fta": 0.21,
         "avg_total_pf": -0.18,
-        "avg_abs_margin": 0.33,
+        "avg_abs_margin": 0.32,
         "home_win_pct": 0.04,
         "ot_rate": 0.0
       },
@@ -566,11 +566,11 @@
       "avg_total_pf_pctile": 39.37,
       "avg_total_pf_rank": 78,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 73.23,
-      "avg_abs_margin_rank": 35,
+      "avg_abs_margin_pctile": 72.44,
+      "avg_abs_margin_rank": 36,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 91.34,
-      "home_win_pct_rank": 12,
+      "home_win_pct_pctile": 90.55,
+      "home_win_pct_rank": 13,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 35.43,
       "ot_rate_rank": 83,
@@ -625,35 +625,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 22,
+      "games_rs": 23,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 225.36,
-            "league": 224.87,
-            "diff": 0.49
+            "value": 225.91,
+            "league": 224.84,
+            "diff": 1.07
           },
           "avg_total_fta": {
-            "value": 50.0,
-            "league": 48.01,
-            "diff": 1.99
+            "value": 49.65,
+            "league": 47.96,
+            "diff": 1.69
           },
           "avg_total_pf": {
-            "value": 44.27,
-            "league": 42.51,
-            "diff": 1.76
+            "value": 44.04,
+            "league": 42.49,
+            "diff": 1.55
           },
           "avg_abs_margin": {
-            "value": 13.0,
-            "league": 12.41,
-            "diff": 0.59
+            "value": 12.52,
+            "league": 12.48,
+            "diff": 0.04
           },
           "home_win_pct": {
-            "value": 0.59,
+            "value": 0.61,
             "league": 0.51,
-            "diff": 0.08
+            "diff": 0.1
           },
           "ot_rate": {
             "value": 0.0,
@@ -3058,17 +3058,6 @@
       "pf_swing": 0.06
     },
     {
-      "player_id": "1628370",
-      "name": "Malik Monk",
-      "n_games": 26,
-      "slug": "malik-monk",
-      "pts_with_ref": 14.54,
-      "pts_baseline": 12.14,
-      "pts_swing": 2.39,
-      "fta_swing": 0.27,
-      "pf_swing": -0.29
-    },
-    {
       "player_id": "110",
       "name": "Kobe Bryant",
       "n_games": 61,
@@ -3078,6 +3067,17 @@
       "pts_swing": 2.38,
       "fta_swing": 0.76,
       "pf_swing": -0.14
+    },
+    {
+      "player_id": "1628370",
+      "name": "Malik Monk",
+      "n_games": 26,
+      "slug": "malik-monk",
+      "pts_with_ref": 14.54,
+      "pts_baseline": 12.16,
+      "pts_swing": 2.38,
+      "fta_swing": 0.27,
+      "pf_swing": -0.28
     },
     {
       "player_id": "549",
@@ -3230,8 +3230,8 @@
       "pts_with_ref": 13.47,
       "pts_baseline": 15.92,
       "pts_swing": -2.45,
-      "fta_swing": -1.05,
-      "pf_swing": 0.03
+      "fta_swing": -1.06,
+      "pf_swing": 0.04
     },
     {
       "player_id": "2747",

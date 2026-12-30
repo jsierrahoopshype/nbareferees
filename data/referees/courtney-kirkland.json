@@ -13,16 +13,16 @@
     ],
     "first_season": "2000-01",
     "last_season": "2026-27",
-    "games_total": 1541,
-    "games_rs": 1455,
+    "games_total": 1542,
+    "games_rs": 1456,
     "games_po": 84,
     "games_pi": 2,
     "finals_games": 7,
     "game7s": 1,
     "active": true,
-    "quality_total": 1821,
+    "quality_total": 1822,
     "seasons_active": 27,
-    "quality_per_season": 67.44,
+    "quality_per_season": 67.48,
     "per_season": {
       "2000-01": {
         "rs": 59,
@@ -181,10 +181,10 @@
         "total": 69
       },
       "2026-27": {
-        "rs": 14,
+        "rs": 15,
         "po": 0,
         "pi": 0,
-        "total": 14
+        "total": 15
       }
     }
   },
@@ -280,6 +280,16 @@
       "avg_margin_for_team": 0.43
     },
     {
+      "team_abbr": "CHI",
+      "games": 108,
+      "wins": 46,
+      "losses": 62,
+      "win_pct": 0.43,
+      "home_games": 55,
+      "home_wins": 31,
+      "avg_margin_for_team": -2.24
+    },
+    {
       "team_abbr": "DEN",
       "games": 108,
       "wins": 53,
@@ -288,16 +298,6 @@
       "home_games": 48,
       "home_wins": 29,
       "avg_margin_for_team": 0.4
-    },
-    {
-      "team_abbr": "CHI",
-      "games": 107,
-      "wins": 46,
-      "losses": 61,
-      "win_pct": 0.43,
-      "home_games": 55,
-      "home_wins": 31,
-      "avg_margin_for_team": -2.25
     },
     {
       "team_abbr": "WAS",
@@ -381,13 +381,13 @@
     },
     {
       "team_abbr": "ATL",
-      "games": 99,
-      "wins": 49,
+      "games": 100,
+      "wins": 50,
       "losses": 50,
-      "win_pct": 0.49,
-      "home_games": 49,
-      "home_wins": 30,
-      "avg_margin_for_team": 0.15
+      "win_pct": 0.5,
+      "home_games": 50,
+      "home_wins": 31,
+      "avg_margin_for_team": 0.16
     },
     {
       "team_abbr": "PHX",
@@ -502,17 +502,17 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 1455,
-      "n_boxscore": 1455,
-      "avg_total_points": 205.84,
+      "n": 1456,
+      "n_boxscore": 1456,
+      "avg_total_points": 205.85,
       "avg_total_fta": 46.53,
       "avg_total_pf": 40.83,
       "home_win_pct": 0.58,
-      "avg_abs_margin": 11.41,
+      "avg_abs_margin": 11.4,
       "ot_games": 75,
       "ot_rate": 0.05,
       "expected": {
-        "avg_total_points": 206.58,
+        "avg_total_points": 206.59,
         "avg_total_fta": 47.0,
         "avg_total_pf": 41.01,
         "avg_abs_margin": 11.28,
@@ -523,7 +523,7 @@
         "avg_total_points": -0.74,
         "avg_total_fta": -0.47,
         "avg_total_pf": -0.18,
-        "avg_abs_margin": 0.13,
+        "avg_abs_margin": 0.12,
         "home_win_pct": 0.0,
         "ot_rate": -0.01
       },
@@ -536,8 +536,8 @@
       "avg_total_pf_pctile": 40.16,
       "avg_total_pf_rank": 77,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 56.69,
-      "avg_abs_margin_rank": 56,
+      "avg_abs_margin_pctile": 55.91,
+      "avg_abs_margin_rank": 57,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 54.33,
       "home_win_pct_rank": 59,
@@ -595,35 +595,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 14,
+      "games_rs": 15,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
             "value": 223.0,
-            "league": 224.87,
-            "diff": -1.87
+            "league": 224.84,
+            "diff": -1.84
           },
           "avg_total_fta": {
-            "value": 54.79,
-            "league": 48.01,
-            "diff": 6.78
+            "value": 53.87,
+            "league": 47.96,
+            "diff": 5.91
           },
           "avg_total_pf": {
-            "value": 47.43,
-            "league": 42.51,
-            "diff": 4.92
+            "value": 47.07,
+            "league": 42.49,
+            "diff": 4.58
           },
           "avg_abs_margin": {
-            "value": 16.86,
-            "league": 12.41,
-            "diff": 4.45
+            "value": 15.8,
+            "league": 12.48,
+            "diff": 3.32
           },
           "home_win_pct": {
-            "value": 0.71,
+            "value": 0.73,
             "league": 0.51,
-            "diff": 0.2
+            "diff": 0.22
           },
           "ot_rate": {
             "value": 0.07,
@@ -2388,8 +2388,8 @@
       "n_games": 21,
       "slug": "gary-trent-jr",
       "pts_with_ref": 16.38,
-      "pts_baseline": 12.61,
-      "pts_swing": 3.77,
+      "pts_baseline": 12.6,
+      "pts_swing": 3.78,
       "fta_swing": -0.01,
       "pf_swing": 0.27
     },
@@ -2735,6 +2735,17 @@
       "pf_swing": -0.25
     },
     {
+      "player_id": "4065732",
+      "name": "De'Andre Hunter",
+      "n_games": 25,
+      "slug": "deandre-hunter",
+      "pts_with_ref": 12.64,
+      "pts_baseline": 14.86,
+      "pts_swing": -2.22,
+      "fta_swing": -0.06,
+      "pf_swing": -0.27
+    },
+    {
       "player_id": "203521",
       "name": "Matthew Dellavedova",
       "n_games": 20,
@@ -2755,17 +2766,6 @@
       "pts_swing": -2.23,
       "fta_swing": -1.04,
       "pf_swing": 0.26
-    },
-    {
-      "player_id": "4065732",
-      "name": "De'Andre Hunter",
-      "n_games": 25,
-      "slug": "deandre-hunter",
-      "pts_with_ref": 12.64,
-      "pts_baseline": 14.87,
-      "pts_swing": -2.23,
-      "fta_swing": -0.07,
-      "pf_swing": -0.28
     },
     {
       "player_id": "1629023",
@@ -2884,7 +2884,7 @@
       "slug": "joel-embiid",
       "pts_with_ref": 24.33,
       "pts_baseline": 27.31,
-      "pts_swing": -2.98,
+      "pts_swing": -2.97,
       "fta_swing": -0.73,
       "pf_swing": -0.06
     },

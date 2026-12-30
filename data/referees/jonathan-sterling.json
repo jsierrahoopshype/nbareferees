@@ -401,7 +401,7 @@
       "ot_rate": 0.05,
       "expected": {
         "avg_total_points": 224.47,
-        "avg_total_fta": 45.01,
+        "avg_total_fta": 45.0,
         "avg_total_pf": 39.55,
         "avg_abs_margin": 12.13,
         "home_win_pct": 0.55,
@@ -409,7 +409,7 @@
       },
       "differential": {
         "avg_total_points": 1.45,
-        "avg_total_fta": 0.11,
+        "avg_total_fta": 0.12,
         "avg_total_pf": 0.72,
         "avg_abs_margin": 0.61,
         "home_win_pct": 0.06,
@@ -490,23 +490,23 @@
         "rs": {
           "avg_total_points": {
             "value": 231.57,
-            "league": 224.87,
-            "diff": 6.7
+            "league": 224.84,
+            "diff": 6.73
           },
           "avg_total_fta": {
             "value": 48.1,
-            "league": 48.01,
-            "diff": 0.09
+            "league": 47.96,
+            "diff": 0.14
           },
           "avg_total_pf": {
             "value": 43.67,
-            "league": 42.51,
-            "diff": 1.16
+            "league": 42.49,
+            "diff": 1.18
           },
           "avg_abs_margin": {
             "value": 17.0,
-            "league": 12.41,
-            "diff": 4.59
+            "league": 12.48,
+            "diff": 4.52
           },
           "home_win_pct": {
             "value": 0.62,
@@ -1116,7 +1116,7 @@
       "n_games": 18,
       "slug": "jevon-carter",
       "pts_with_ref": 9.44,
-      "pts_baseline": 5.53,
+      "pts_baseline": 5.52,
       "pts_swing": 3.92,
       "fta_swing": -0.04,
       "pf_swing": 0.1
@@ -1199,17 +1199,6 @@
       "pf_swing": 0.49
     },
     {
-      "player_id": "4871144",
-      "name": "Alperen Sengun",
-      "n_games": 15,
-      "slug": "alperen-sengun",
-      "pts_with_ref": 19.8,
-      "pts_baseline": 17.53,
-      "pts_swing": 2.27,
-      "fta_swing": 1.55,
-      "pf_swing": -0.01
-    },
-    {
       "player_id": "201937",
       "name": "Ricky Rubio",
       "n_games": 18,
@@ -1221,6 +1210,28 @@
       "pf_swing": 0.01
     },
     {
+      "player_id": "4871144",
+      "name": "Alperen Sengun",
+      "n_games": 15,
+      "slug": "alperen-sengun",
+      "pts_with_ref": 19.8,
+      "pts_baseline": 17.56,
+      "pts_swing": 2.24,
+      "fta_swing": 1.53,
+      "pf_swing": -0.01
+    },
+    {
+      "player_id": "201572",
+      "name": "Brook Lopez",
+      "n_games": 22,
+      "slug": "brook-lopez",
+      "pts_with_ref": 15.14,
+      "pts_baseline": 12.94,
+      "pts_swing": 2.2,
+      "fta_swing": 1.3,
+      "pf_swing": -0.19
+    },
+    {
       "player_id": "1630532",
       "name": "Franz Wagner",
       "n_games": 15,
@@ -1230,17 +1241,6 @@
       "pts_swing": 2.2,
       "fta_swing": 0.64,
       "pf_swing": 0.96
-    },
-    {
-      "player_id": "201572",
-      "name": "Brook Lopez",
-      "n_games": 22,
-      "slug": "brook-lopez",
-      "pts_with_ref": 15.14,
-      "pts_baseline": 12.95,
-      "pts_swing": 2.18,
-      "fta_swing": 1.3,
-      "pf_swing": -0.19
     },
     {
       "player_id": "1629632",
@@ -1262,7 +1262,7 @@
       "pts_baseline": 6.32,
       "pts_swing": 2.15,
       "fta_swing": 0.23,
-      "pf_swing": 0.01
+      "pf_swing": 0.02
     },
     {
       "player_id": "101108",
@@ -1320,6 +1320,17 @@
       "pf_swing": 0.06
     },
     {
+      "player_id": "203897",
+      "name": "Zach LaVine",
+      "n_games": 18,
+      "slug": "zach-lavine",
+      "pts_with_ref": 24.89,
+      "pts_baseline": 23.13,
+      "pts_swing": 1.76,
+      "fta_swing": 0.0,
+      "pf_swing": 0.04
+    },
+    {
       "player_id": "1630231",
       "name": "KJ Martin",
       "n_games": 15,
@@ -1329,17 +1340,6 @@
       "pts_swing": 1.75,
       "fta_swing": 0.04,
       "pf_swing": -0.01
-    },
-    {
-      "player_id": "203897",
-      "name": "Zach LaVine",
-      "n_games": 18,
-      "slug": "zach-lavine",
-      "pts_with_ref": 24.89,
-      "pts_baseline": 23.16,
-      "pts_swing": 1.73,
-      "fta_swing": -0.0,
-      "pf_swing": 0.04
     },
     {
       "player_id": "1629234",
@@ -1402,10 +1402,21 @@
       "n_games": 21,
       "slug": "brandon-ingram",
       "pts_with_ref": 22.81,
-      "pts_baseline": 21.34,
+      "pts_baseline": 21.35,
       "pts_swing": 1.46,
-      "fta_swing": 1.12,
+      "fta_swing": 1.13,
       "pf_swing": -0.45
+    },
+    {
+      "player_id": "202696",
+      "name": "Nikola Vucevic",
+      "n_games": 22,
+      "slug": "nikola-vucevic",
+      "pts_with_ref": 16.23,
+      "pts_baseline": 17.7,
+      "pts_swing": -1.47,
+      "fta_swing": -0.01,
+      "pf_swing": 0.78
     },
     {
       "player_id": "1628401",
@@ -1419,26 +1430,15 @@
       "pf_swing": 0.41
     },
     {
-      "player_id": "203484",
-      "name": "Kentavious Caldwell-Pope",
-      "n_games": 25,
-      "slug": "kentavious-caldwell-pope",
-      "pts_with_ref": 8.84,
-      "pts_baseline": 10.32,
-      "pts_swing": -1.48,
-      "fta_swing": -0.12,
-      "pf_swing": 0.07
-    },
-    {
       "player_id": "1628389",
       "name": "Bam Adebayo",
       "n_games": 22,
       "slug": "bam-adebayo",
       "pts_with_ref": 15.64,
-      "pts_baseline": 17.15,
-      "pts_swing": -1.51,
-      "fta_swing": -0.32,
-      "pf_swing": -0.36
+      "pts_baseline": 17.14,
+      "pts_swing": -1.5,
+      "fta_swing": -0.31,
+      "pf_swing": -0.35
     },
     {
       "player_id": "1628381",
@@ -1468,8 +1468,8 @@
       "n_games": 26,
       "slug": "domantas-sabonis",
       "pts_with_ref": 15.31,
-      "pts_baseline": 17.0,
-      "pts_swing": -1.69,
+      "pts_baseline": 16.98,
+      "pts_swing": -1.68,
       "fta_swing": -0.72,
       "pf_swing": 0.38
     },
@@ -1490,10 +1490,10 @@
       "n_games": 22,
       "slug": "dennis-schroder",
       "pts_with_ref": 12.95,
-      "pts_baseline": 14.76,
-      "pts_swing": -1.8,
-      "fta_swing": 0.41,
-      "pf_swing": 0.06
+      "pts_baseline": 14.77,
+      "pts_swing": -1.82,
+      "fta_swing": 0.42,
+      "pf_swing": 0.07
     },
     {
       "player_id": "1628973",
