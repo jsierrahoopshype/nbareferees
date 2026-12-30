@@ -5,11 +5,13 @@
   if(search){
     var table=document.getElementById("ref-directory");
     var empty=document.getElementById("search-empty");
-    var rows=[].slice.call(table.querySelectorAll("tbody .ref-row"));
+    // named apart from the other "rows" of this script: they share one scope, and
+    // the birthday card's list used to replace this one and break the search
+    var dirRows=[].slice.call(table.querySelectorAll("tbody .ref-row"));
     search.addEventListener("input",function(){
       var q=search.value.trim().toLowerCase();
       var shown=0;
-      rows.forEach(function(r){
+      dirRows.forEach(function(r){
         var hit=!q||r.getAttribute("data-name").indexOf(q)!==-1;
         r.style.display=hit?"":"none";
         if(hit)shown++;
@@ -144,6 +146,79 @@
   }
   window.initSortableTables=initSortableTables;
   initSortableTables(document);
+  // --- closed lines on a phone (game logs by season, and the front page) ---
+  // Below 860px the long lists start closed behind a line that says what is
+  // inside and how many. They are in the page either way: this only hides them
+  // from view, and without this script everything shows. Which ones are open and
+  // the scroll are kept in the history entry, so Back returns to the same place.
+  var folds=[];
+  function setFold(f,open){
+    f.open=open;
+    f.btn.setAttribute("aria-expanded",open?"true":"false");
+    f.body.forEach(function(el){el.classList.toggle("fold-closed",!open);});
+  }
+  function addFold(head,body,count,open){
+    if(!head||!body.length)return null;
+    var btn=document.createElement("button");
+    btn.type="button";
+    btn.className="fold-btn";
+    while(head.firstChild)btn.appendChild(head.firstChild);
+    if(count)btn.appendChild(document.createTextNode(" ("+count+")"));
+    head.appendChild(btn);
+    var f={btn:btn,body:body};
+    btn.addEventListener("click",function(){setFold(f,!f.open);});
+    folds.push(f);
+    setFold(f,open);
+    return f;
+  }
+  var directory=document.getElementById("ref-directory");
+  if(window.matchMedia&&window.matchMedia("(max-width:860px)").matches){
+    // a referee's game log: one line per season, the newest one open
+    [].slice.call(document.querySelectorAll("main>.block")).filter(function(s){
+      return s.querySelector("td.crew");
+    }).forEach(function(s,i){
+      addFold(s.querySelector("h2"),[s.querySelector(".table-wrap")],"",i===0);
+    });
+    if(directory){
+      var after=function(el){
+        var out=[];
+        while(el&&(el=el.nextElementSibling)&&!el.classList.contains("history-foot"))out.push(el);
+        return out;
+      };
+      [].slice.call(document.querySelectorAll(".submod-anchor .lb-subhead")).forEach(function(h){
+        var t=h.textContent.trim().toLowerCase();
+        if(t==="leaders by era")
+          addFold(h,after(h),h.parentNode.querySelectorAll(".lb-tab").length+" tables",false);
+        if(t==="most frequent official, by team")addFold(h,after(h),after(h)[0].children.length+" teams",false);
+        if(t==="top scoring games")addFold(h,after(h),after(h)[0].children.length,false);
+      });
+      var line=document.createElement("div");
+      line.className="fold-line";
+      line.textContent="All referees";
+      var wrap=directory.parentNode,toggle=document.querySelector(".col-toggle");
+      wrap.parentNode.insertBefore(line,toggle);
+      var all=addFold(line,[toggle,wrap],directory.querySelectorAll(".ref-row").length,false);
+      // a search opens the list on its matches, and an emptied one closes it again
+      search.addEventListener("input",function(){
+        var q=!!search.value.trim();
+        if(q&&!all.open){setFold(all,true);all.bySearch=true;}
+        else if(!q&&all.bySearch){setFold(all,false);all.bySearch=false;}
+      });
+    }
+  }
+  if(folds.length){
+    var place=history.state&&history.state.folds;
+    if(place){
+      folds.forEach(function(f,i){setFold(f,place.open.indexOf(i)!==-1);});
+      requestAnimationFrame(function(){window.scrollTo(0,place.y);});
+    }
+    window.addEventListener("pagehide",function(){
+      var open=[];
+      folds.forEach(function(f,i){if(f.open)open.push(i);});
+      history.replaceState({folds:{open:open,y:Math.round(window.scrollY)}},"",location.href);
+    });
+  }
+
   // --- mobile column toggle (directory) ---
   // Card view on a narrow screen shows only Referee/Seasons/Games by
   // default (.col-extra hidden); this reveals Jersey/Age/RS/PO without
