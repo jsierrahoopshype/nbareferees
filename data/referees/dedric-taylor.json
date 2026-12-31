@@ -424,7 +424,7 @@
       "ot_games": 28,
       "ot_rate": 0.04,
       "expected": {
-        "avg_total_points": 219.54,
+        "avg_total_points": 219.53,
         "avg_total_fta": 45.4,
         "avg_total_pf": 39.88,
         "avg_abs_margin": 11.83,
@@ -432,7 +432,7 @@
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 0.11,
+        "avg_total_points": 0.12,
         "avg_total_fta": 0.5,
         "avg_total_pf": -0.07,
         "avg_abs_margin": -0.3,
@@ -448,8 +448,8 @@
       "avg_total_pf_pctile": 48.03,
       "avg_total_pf_rank": 67,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 23.62,
-      "avg_abs_margin_rank": 98,
+      "avg_abs_margin_pctile": 22.83,
+      "avg_abs_margin_rank": 99,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 70.08,
       "home_win_pct_rank": 39,
@@ -514,23 +514,23 @@
         "rs": {
           "avg_total_points": {
             "value": 223.05,
-            "league": 224.84,
-            "diff": -1.79
+            "league": 224.77,
+            "diff": -1.72
           },
           "avg_total_fta": {
             "value": 45.14,
-            "league": 47.96,
-            "diff": -2.82
+            "league": 48.06,
+            "diff": -2.92
           },
           "avg_total_pf": {
             "value": 41.71,
-            "league": 42.49,
-            "diff": -0.78
+            "league": 42.51,
+            "diff": -0.8
           },
           "avg_abs_margin": {
             "value": 11.9,
-            "league": 12.48,
-            "diff": -0.58
+            "league": 12.45,
+            "diff": -0.55
           },
           "home_win_pct": {
             "value": 0.52,
@@ -1524,9 +1524,9 @@
       "n_games": 22,
       "slug": "derrick-white",
       "pts_with_ref": 18.59,
-      "pts_baseline": 13.37,
-      "pts_swing": 5.22,
-      "fta_swing": 1.32,
+      "pts_baseline": 13.36,
+      "pts_swing": 5.23,
+      "fta_swing": 1.33,
       "pf_swing": -0.24
     },
     {
@@ -1614,7 +1614,7 @@
       "pts_with_ref": 27.13,
       "pts_baseline": 24.64,
       "pts_swing": 2.49,
-      "fta_swing": 0.63,
+      "fta_swing": 0.62,
       "pf_swing": 0.08
     },
     {
@@ -1860,17 +1860,6 @@
       "pf_swing": 0.1
     },
     {
-      "player_id": "4431678",
-      "name": "Tyrese Maxey",
-      "n_games": 19,
-      "slug": "tyrese-maxey",
-      "pts_with_ref": 19.42,
-      "pts_baseline": 21.32,
-      "pts_swing": -1.89,
-      "fta_swing": 0.27,
-      "pf_swing": -0.04
-    },
-    {
       "player_id": "203115",
       "name": "Will Barton",
       "n_games": 26,
@@ -1887,10 +1876,21 @@
       "n_games": 28,
       "slug": "jaylen-brown",
       "pts_with_ref": 15.68,
-      "pts_baseline": 17.59,
-      "pts_swing": -1.91,
-      "fta_swing": -0.69,
+      "pts_baseline": 17.61,
+      "pts_swing": -1.93,
+      "fta_swing": -0.7,
       "pf_swing": 0.78
+    },
+    {
+      "player_id": "4431678",
+      "name": "Tyrese Maxey",
+      "n_games": 19,
+      "slug": "tyrese-maxey",
+      "pts_with_ref": 19.42,
+      "pts_baseline": 21.35,
+      "pts_swing": -1.93,
+      "fta_swing": 0.26,
+      "pf_swing": -0.03
     },
     {
       "player_id": "202691",
@@ -1964,8 +1964,8 @@
       "n_games": 46,
       "slug": "kentavious-caldwell-pope",
       "pts_with_ref": 8.63,
-      "pts_baseline": 10.96,
-      "pts_swing": -2.33,
+      "pts_baseline": 10.97,
+      "pts_swing": -2.34,
       "fta_swing": -0.74,
       "pf_swing": -0.03
     },
@@ -1997,8 +1997,8 @@
       "n_games": 20,
       "slug": "deandre-ayton",
       "pts_with_ref": 12.3,
-      "pts_baseline": 14.89,
-      "pts_swing": -2.59,
+      "pts_baseline": 14.87,
+      "pts_swing": -2.57,
       "fta_swing": -0.14,
       "pf_swing": 0.31
     },

@@ -13,16 +13,16 @@
     ],
     "first_season": "1994-95",
     "last_season": "2026-27",
-    "games_total": 2086,
-    "games_rs": 1837,
+    "games_total": 2087,
+    "games_rs": 1838,
     "games_po": 247,
     "games_pi": 2,
     "finals_games": 26,
     "game7s": 16,
     "active": true,
-    "quality_total": 3065,
+    "quality_total": 3066,
     "seasons_active": 33,
-    "quality_per_season": 92.88,
+    "quality_per_season": 92.91,
     "per_season": {
       "1994-95": {
         "rs": 47,
@@ -217,23 +217,23 @@
         "total": 75
       },
       "2026-27": {
-        "rs": 23,
+        "rs": 24,
         "po": 0,
         "pi": 0,
-        "total": 23
+        "total": 24
       }
     }
   },
   "team_records": [
     {
       "team_abbr": "BOS",
-      "games": 184,
-      "wins": 97,
+      "games": 185,
+      "wins": 98,
       "losses": 87,
       "win_pct": 0.53,
       "home_games": 83,
       "home_wins": 52,
-      "avg_margin_for_team": 0.65
+      "avg_margin_for_team": 0.72
     },
     {
       "team_abbr": "MIA",
@@ -456,6 +456,16 @@
       "avg_margin_for_team": -2.87
     },
     {
+      "team_abbr": "CHI",
+      "games": 125,
+      "wins": 63,
+      "losses": 62,
+      "win_pct": 0.5,
+      "home_games": 68,
+      "home_wins": 45,
+      "avg_margin_for_team": 0.18
+    },
+    {
       "team_abbr": "HOU",
       "games": 125,
       "wins": 73,
@@ -464,16 +474,6 @@
       "home_games": 65,
       "home_wins": 41,
       "avg_margin_for_team": 1.39
-    },
-    {
-      "team_abbr": "CHI",
-      "games": 124,
-      "wins": 63,
-      "losses": 61,
-      "win_pct": 0.51,
-      "home_games": 67,
-      "home_wins": 45,
-      "avg_margin_for_team": 0.31
     },
     {
       "team_abbr": "MIN",
@@ -538,9 +538,9 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 1837,
-      "n_boxscore": 1835,
-      "avg_total_points": 204.44,
+      "n": 1838,
+      "n_boxscore": 1836,
+      "avg_total_points": 204.45,
       "avg_total_fta": 48.47,
       "avg_total_pf": 42.69,
       "home_win_pct": 0.59,
@@ -548,17 +548,17 @@
       "ot_games": 118,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 203.32,
-        "avg_total_fta": 47.93,
-        "avg_total_pf": 41.86,
+        "avg_total_points": 203.33,
+        "avg_total_fta": 47.94,
+        "avg_total_pf": 41.87,
         "avg_abs_margin": 11.16,
         "home_win_pct": 0.58,
         "ot_rate": 0.06
       },
       "differential": {
         "avg_total_points": 1.12,
-        "avg_total_fta": 0.54,
-        "avg_total_pf": 0.83,
+        "avg_total_fta": 0.53,
+        "avg_total_pf": 0.82,
         "avg_abs_margin": -0.58,
         "home_win_pct": 0.01,
         "ot_rate": 0.0
@@ -566,8 +566,8 @@
       "avg_total_points_pctile": 64.57,
       "avg_total_points_rank": 46,
       "avg_total_points_qualifying": 128,
-      "avg_total_fta_pctile": 67.72,
-      "avg_total_fta_rank": 42,
+      "avg_total_fta_pctile": 66.93,
+      "avg_total_fta_rank": 43,
       "avg_total_fta_qualifying": 128,
       "avg_total_pf_pctile": 83.46,
       "avg_total_pf_rank": 22,
@@ -631,35 +631,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 23,
+      "games_rs": 24,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 228.3,
-            "league": 224.84,
-            "diff": 3.46
+            "value": 227.75,
+            "league": 224.77,
+            "diff": 2.98
           },
           "avg_total_fta": {
-            "value": 51.3,
-            "league": 47.96,
-            "diff": 3.34
+            "value": 51.29,
+            "league": 48.06,
+            "diff": 3.23
           },
           "avg_total_pf": {
-            "value": 45.26,
-            "league": 42.49,
-            "diff": 2.77
+            "value": 45.08,
+            "league": 42.51,
+            "diff": 2.57
           },
           "avg_abs_margin": {
-            "value": 11.78,
-            "league": 12.48,
-            "diff": -0.7
+            "value": 11.92,
+            "league": 12.45,
+            "diff": -0.53
           },
           "home_win_pct": {
-            "value": 0.43,
+            "value": 0.42,
             "league": 0.51,
-            "diff": -0.08
+            "diff": -0.09
           },
           "ot_rate": {
             "value": 0.04,
@@ -3038,8 +3038,8 @@
       "n_games": 19,
       "slug": "herbert-jones",
       "pts_with_ref": 12.58,
-      "pts_baseline": 9.4,
-      "pts_swing": 3.18,
+      "pts_baseline": 9.39,
+      "pts_swing": 3.19,
       "fta_swing": 0.95,
       "pf_swing": 0.32
     },
@@ -3064,17 +3064,6 @@
       "pts_swing": 3.03,
       "fta_swing": 0.73,
       "pf_swing": 0.67
-    },
-    {
-      "player_id": "1626181",
-      "name": "Norman Powell",
-      "n_games": 45,
-      "slug": "norman-powell",
-      "pts_with_ref": 15.93,
-      "pts_baseline": 12.99,
-      "pts_swing": 2.95,
-      "fta_swing": 1.14,
-      "pf_swing": 0.18
     },
     {
       "player_id": "202322",
@@ -3108,6 +3097,17 @@
       "pts_swing": 2.86,
       "fta_swing": -0.27,
       "pf_swing": 0.34
+    },
+    {
+      "player_id": "1626181",
+      "name": "Norman Powell",
+      "n_games": 46,
+      "slug": "norman-powell",
+      "pts_with_ref": 15.96,
+      "pts_baseline": 13.16,
+      "pts_swing": 2.8,
+      "fta_swing": 1.06,
+      "pf_swing": 0.16
     },
     {
       "player_id": "1629012",
@@ -3308,17 +3308,6 @@
       "pf_swing": -0.1
     },
     {
-      "player_id": "1626164",
-      "name": "Devin Booker",
-      "n_games": 31,
-      "slug": "devin-booker",
-      "pts_with_ref": 22.68,
-      "pts_baseline": 24.71,
-      "pts_swing": -2.04,
-      "fta_swing": -0.36,
-      "pf_swing": 0.22
-    },
-    {
       "player_id": "525",
       "name": "Jelani McCoy",
       "n_games": 15,
@@ -3328,6 +3317,17 @@
       "pts_swing": -2.05,
       "fta_swing": -0.07,
       "pf_swing": -0.29
+    },
+    {
+      "player_id": "1626164",
+      "name": "Devin Booker",
+      "n_games": 31,
+      "slug": "devin-booker",
+      "pts_with_ref": 22.68,
+      "pts_baseline": 24.72,
+      "pts_swing": -2.05,
+      "fta_swing": -0.36,
+      "pf_swing": 0.22
     },
     {
       "player_id": "770",
@@ -3418,17 +3418,6 @@
       "pf_swing": -0.19
     },
     {
-      "player_id": "1628374",
-      "name": "Lauri Markkanen",
-      "n_games": 15,
-      "slug": "lauri-markkanen",
-      "pts_with_ref": 18.27,
-      "pts_baseline": 20.58,
-      "pts_swing": -2.32,
-      "fta_swing": 0.31,
-      "pf_swing": -0.03
-    },
-    {
       "player_id": "1628378",
       "name": "Donovan Mitchell",
       "n_games": 46,
@@ -3438,6 +3427,17 @@
       "pts_swing": -2.33,
       "fta_swing": -0.79,
       "pf_swing": -0.05
+    },
+    {
+      "player_id": "1628374",
+      "name": "Lauri Markkanen",
+      "n_games": 15,
+      "slug": "lauri-markkanen",
+      "pts_with_ref": 18.27,
+      "pts_baseline": 20.6,
+      "pts_swing": -2.34,
+      "fta_swing": 0.31,
+      "pf_swing": -0.02
     },
     {
       "player_id": "203114",

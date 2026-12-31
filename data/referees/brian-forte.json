@@ -471,7 +471,7 @@
       "ot_rate": 0.06,
       "expected": {
         "avg_total_points": 212.66,
-        "avg_total_fta": 45.63,
+        "avg_total_fta": 45.64,
         "avg_total_pf": 39.81,
         "avg_abs_margin": 11.57,
         "home_win_pct": 0.57,
@@ -479,7 +479,7 @@
       },
       "differential": {
         "avg_total_points": -1.35,
-        "avg_total_fta": -0.51,
+        "avg_total_fta": -0.52,
         "avg_total_pf": -0.43,
         "avg_abs_margin": -0.2,
         "home_win_pct": -0.01,
@@ -560,23 +560,23 @@
         "rs": {
           "avg_total_points": {
             "value": 230.46,
-            "league": 224.84,
-            "diff": 5.62
+            "league": 224.77,
+            "diff": 5.69
           },
           "avg_total_fta": {
             "value": 45.92,
-            "league": 47.96,
-            "diff": -2.04
+            "league": 48.06,
+            "diff": -2.14
           },
           "avg_total_pf": {
             "value": 41.67,
-            "league": 42.49,
-            "diff": -0.82
+            "league": 42.51,
+            "diff": -0.84
           },
           "avg_abs_margin": {
             "value": 11.46,
-            "league": 12.48,
-            "diff": -1.02
+            "league": 12.45,
+            "diff": -0.99
           },
           "home_win_pct": {
             "value": 0.5,
@@ -2048,8 +2048,8 @@
       "pts_with_ref": 12.79,
       "pts_baseline": 10.09,
       "pts_swing": 2.7,
-      "fta_swing": -0.1,
-      "pf_swing": 0.29
+      "fta_swing": -0.12,
+      "pf_swing": 0.3
     },
     {
       "player_id": "203504",
@@ -2090,9 +2090,9 @@
       "n_games": 23,
       "slug": "jaren-jackson-jr",
       "pts_with_ref": 20.87,
-      "pts_baseline": 18.5,
-      "pts_swing": 2.37,
-      "fta_swing": 0.26,
+      "pts_baseline": 18.48,
+      "pts_swing": 2.39,
+      "fta_swing": 0.27,
       "pf_swing": 0.29
     },
     {
@@ -2169,8 +2169,19 @@
       "pts_with_ref": 25.52,
       "pts_baseline": 23.37,
       "pts_swing": 2.15,
-      "fta_swing": -0.03,
+      "fta_swing": -0.04,
       "pf_swing": -0.06
+    },
+    {
+      "player_id": "4278067",
+      "name": "Nic Claxton",
+      "n_games": 23,
+      "slug": "nic-claxton",
+      "pts_with_ref": 12.35,
+      "pts_baseline": 10.21,
+      "pts_swing": 2.14,
+      "fta_swing": 1.05,
+      "pf_swing": -0.35
     },
     {
       "player_id": "203077",
@@ -2182,17 +2193,6 @@
       "pts_swing": 2.13,
       "fta_swing": 1.15,
       "pf_swing": -0.21
-    },
-    {
-      "player_id": "4278067",
-      "name": "Nic Claxton",
-      "n_games": 23,
-      "slug": "nic-claxton",
-      "pts_with_ref": 12.35,
-      "pts_baseline": 10.22,
-      "pts_swing": 2.13,
-      "fta_swing": 1.05,
-      "pf_swing": -0.35
     },
     {
       "player_id": "2733",
@@ -2360,17 +2360,6 @@
       "pf_swing": -0.43
     },
     {
-      "player_id": "4431678",
-      "name": "Tyrese Maxey",
-      "n_games": 22,
-      "slug": "tyrese-maxey",
-      "pts_with_ref": 20.59,
-      "pts_baseline": 22.9,
-      "pts_swing": -2.31,
-      "fta_swing": -0.46,
-      "pf_swing": 0.09
-    },
-    {
       "player_id": "1629003",
       "name": "Shake Milton",
       "n_games": 17,
@@ -2380,6 +2369,17 @@
       "pts_swing": -2.32,
       "fta_swing": 0.01,
       "pf_swing": -0.24
+    },
+    {
+      "player_id": "4431678",
+      "name": "Tyrese Maxey",
+      "n_games": 22,
+      "slug": "tyrese-maxey",
+      "pts_with_ref": 20.59,
+      "pts_baseline": 22.92,
+      "pts_swing": -2.32,
+      "fta_swing": -0.46,
+      "pf_swing": 0.09
     },
     {
       "player_id": "1629632",
@@ -2398,10 +2398,10 @@
       "n_games": 16,
       "slug": "zion-williamson",
       "pts_with_ref": 20.75,
-      "pts_baseline": 23.13,
-      "pts_swing": -2.38,
-      "fta_swing": -2.12,
-      "pf_swing": -0.38
+      "pts_baseline": 23.12,
+      "pts_swing": -2.37,
+      "fta_swing": -2.13,
+      "pf_swing": -0.37
     },
     {
       "player_id": "101135",
