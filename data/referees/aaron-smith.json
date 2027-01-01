@@ -412,17 +412,17 @@
       "ot_games": 24,
       "ot_rate": 0.05,
       "expected": {
-        "avg_total_points": 221.96,
+        "avg_total_points": 221.97,
         "avg_total_fta": 45.1,
-        "avg_total_pf": 39.71,
+        "avg_total_pf": 39.7,
         "avg_abs_margin": 11.85,
         "home_win_pct": 0.56,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -0.87,
+        "avg_total_points": -0.88,
         "avg_total_fta": -1.19,
-        "avg_total_pf": -1.12,
+        "avg_total_pf": -1.11,
         "avg_abs_margin": -0.14,
         "home_win_pct": 0.04,
         "ot_rate": 0.0
@@ -436,8 +436,8 @@
       "avg_total_pf_pctile": 5.51,
       "avg_total_pf_rank": 121,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 37.01,
-      "avg_abs_margin_rank": 81,
+      "avg_abs_margin_pctile": 37.8,
+      "avg_abs_margin_rank": 80,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 97.64,
       "home_win_pct_rank": 4,
@@ -502,8 +502,8 @@
         "rs": {
           "avg_total_points": {
             "value": 227.65,
-            "league": 224.77,
-            "diff": 2.88
+            "league": 224.91,
+            "diff": 2.74
           },
           "avg_total_fta": {
             "value": 44.65,
@@ -512,13 +512,13 @@
           },
           "avg_total_pf": {
             "value": 40.88,
-            "league": 42.51,
-            "diff": -1.63
+            "league": 42.5,
+            "diff": -1.62
           },
           "avg_abs_margin": {
             "value": 11.41,
-            "league": 12.45,
-            "diff": -1.04
+            "league": 12.5,
+            "diff": -1.09
           },
           "home_win_pct": {
             "value": 0.59,
@@ -1272,10 +1272,10 @@
       "n_games": 16,
       "slug": "jordan-poole",
       "pts_with_ref": 22.5,
-      "pts_baseline": 16.93,
-      "pts_swing": 5.57,
+      "pts_baseline": 16.92,
+      "pts_swing": 5.58,
       "fta_swing": 0.86,
-      "pf_swing": -0.01
+      "pf_swing": -0.0
     },
     {
       "player_id": "202331",
@@ -1360,10 +1360,10 @@
       "n_games": 24,
       "slug": "jarrett-allen",
       "pts_with_ref": 15.92,
-      "pts_baseline": 13.45,
-      "pts_swing": 2.47,
+      "pts_baseline": 13.46,
+      "pts_swing": 2.46,
       "fta_swing": -0.13,
-      "pf_swing": -0.17
+      "pf_swing": -0.18
     },
     {
       "player_id": "203476",
@@ -1459,8 +1459,8 @@
       "n_games": 22,
       "slug": "royce-oneale",
       "pts_with_ref": 8.91,
-      "pts_baseline": 7.17,
-      "pts_swing": 1.74,
+      "pts_baseline": 7.16,
+      "pts_swing": 1.75,
       "fta_swing": -0.19,
       "pf_swing": 0.1
     },
@@ -1509,17 +1509,6 @@
       "pf_swing": -0.06
     },
     {
-      "player_id": "4432158",
-      "name": "Evan Mobley",
-      "n_games": 17,
-      "slug": "evan-mobley",
-      "pts_with_ref": 15.12,
-      "pts_baseline": 16.76,
-      "pts_swing": -1.65,
-      "fta_swing": -0.1,
-      "pf_swing": -0.63
-    },
-    {
       "player_id": "203493",
       "name": "Reggie Bullock Jr.",
       "n_games": 25,
@@ -1529,6 +1518,17 @@
       "pts_swing": -1.67,
       "fta_swing": -0.01,
       "pf_swing": 0.21
+    },
+    {
+      "player_id": "4432158",
+      "name": "Evan Mobley",
+      "n_games": 17,
+      "slug": "evan-mobley",
+      "pts_with_ref": 15.12,
+      "pts_baseline": 16.79,
+      "pts_swing": -1.67,
+      "fta_swing": -0.09,
+      "pf_swing": -0.63
     },
     {
       "player_id": "200746",
@@ -1613,10 +1613,10 @@
       "n_games": 18,
       "slug": "obi-toppin",
       "pts_with_ref": 7.06,
-      "pts_baseline": 9.2,
-      "pts_swing": -2.14,
+      "pts_baseline": 9.17,
+      "pts_swing": -2.11,
       "fta_swing": -0.11,
-      "pf_swing": 0.26
+      "pf_swing": 0.27
     },
     {
       "player_id": "1626166",
@@ -1668,9 +1668,9 @@
       "n_games": 27,
       "slug": "nikola-jokic",
       "pts_with_ref": 21.44,
-      "pts_baseline": 23.66,
+      "pts_baseline": 23.65,
       "pts_swing": -2.21,
-      "fta_swing": -1.18,
+      "fta_swing": -1.19,
       "pf_swing": -0.11
     },
     {
@@ -1718,6 +1718,17 @@
       "pf_swing": 0.02
     },
     {
+      "player_id": "1629639",
+      "name": "Tyler Herro",
+      "n_games": 19,
+      "slug": "tyler-herro",
+      "pts_with_ref": 16.63,
+      "pts_baseline": 19.04,
+      "pts_swing": -2.41,
+      "fta_swing": -1.36,
+      "pf_swing": 0.24
+    },
+    {
       "player_id": "1629028",
       "name": "Deandre Ayton",
       "n_games": 18,
@@ -1729,24 +1740,13 @@
       "pf_swing": -0.22
     },
     {
-      "player_id": "1629639",
-      "name": "Tyler Herro",
-      "n_games": 19,
-      "slug": "tyler-herro",
-      "pts_with_ref": 16.63,
-      "pts_baseline": 19.05,
-      "pts_swing": -2.42,
-      "fta_swing": -1.36,
-      "pf_swing": 0.24
-    },
-    {
       "player_id": "4397014",
       "name": "Quentin Grimes",
       "n_games": 16,
       "slug": "quentin-grimes",
       "pts_with_ref": 7.62,
       "pts_baseline": 10.08,
-      "pts_swing": -2.46,
+      "pts_swing": -2.45,
       "fta_swing": -0.1,
       "pf_swing": -0.07
     },
@@ -1800,10 +1800,10 @@
       "n_games": 17,
       "slug": "shai-gilgeous-alexander",
       "pts_with_ref": 20.59,
-      "pts_baseline": 23.73,
-      "pts_swing": -3.14,
-      "fta_swing": -0.85,
-      "pf_swing": -0.13
+      "pts_baseline": 23.77,
+      "pts_swing": -3.18,
+      "fta_swing": -0.88,
+      "pf_swing": -0.14
     },
     {
       "player_id": "203078",

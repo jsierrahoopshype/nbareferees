@@ -400,7 +400,7 @@
       "ot_games": 15,
       "ot_rate": 0.04,
       "expected": {
-        "avg_total_points": 225.51,
+        "avg_total_points": 225.52,
         "avg_total_fta": 45.11,
         "avg_total_pf": 39.51,
         "avg_abs_margin": 12.18,
@@ -408,7 +408,7 @@
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -3.92,
+        "avg_total_points": -3.93,
         "avg_total_fta": -1.76,
         "avg_total_pf": -1.37,
         "avg_abs_margin": -0.65,
@@ -490,8 +490,8 @@
         "rs": {
           "avg_total_points": {
             "value": 223.56,
-            "league": 224.77,
-            "diff": -1.21
+            "league": 224.91,
+            "diff": -1.35
           },
           "avg_total_fta": {
             "value": 45.88,
@@ -500,13 +500,13 @@
           },
           "avg_total_pf": {
             "value": 40.38,
-            "league": 42.51,
-            "diff": -2.13
+            "league": 42.5,
+            "diff": -2.12
           },
           "avg_abs_margin": {
             "value": 10.44,
-            "league": 12.45,
-            "diff": -2.01
+            "league": 12.5,
+            "diff": -2.06
           },
           "home_win_pct": {
             "value": 0.5,
@@ -1128,7 +1128,7 @@
       "slug": "brook-lopez",
       "pts_with_ref": 16.17,
       "pts_baseline": 12.85,
-      "pts_swing": 3.31,
+      "pts_swing": 3.32,
       "fta_swing": -0.09,
       "pf_swing": -0.16
     },
@@ -1171,8 +1171,8 @@
       "n_games": 18,
       "slug": "darius-garland",
       "pts_with_ref": 21.61,
-      "pts_baseline": 19.57,
-      "pts_swing": 2.04,
+      "pts_baseline": 19.58,
+      "pts_swing": 2.03,
       "fta_swing": 1.56,
       "pf_swing": 0.08
     },
@@ -1193,8 +1193,8 @@
       "n_games": 16,
       "slug": "nikola-jokic",
       "pts_with_ref": 25.62,
-      "pts_baseline": 23.74,
-      "pts_swing": 1.89,
+      "pts_baseline": 23.73,
+      "pts_swing": 1.9,
       "fta_swing": -0.15,
       "pf_swing": 0.36
     },
@@ -1206,7 +1206,7 @@
       "pts_with_ref": 12.38,
       "pts_baseline": 10.89,
       "pts_swing": 1.49,
-      "fta_swing": -0.57,
+      "fta_swing": -0.58,
       "pf_swing": -0.21
     },
     {
@@ -1342,28 +1342,6 @@
       "pf_swing": 0.01
     },
     {
-      "player_id": "1626164",
-      "name": "Devin Booker",
-      "n_games": 23,
-      "slug": "devin-booker",
-      "pts_with_ref": 25.22,
-      "pts_baseline": 26.59,
-      "pts_swing": -1.37,
-      "fta_swing": 0.31,
-      "pf_swing": 0.24
-    },
-    {
-      "player_id": "3133626",
-      "name": "Kenrich Williams",
-      "n_games": 16,
-      "slug": "kenrich-williams",
-      "pts_with_ref": 5.31,
-      "pts_baseline": 6.68,
-      "pts_swing": -1.37,
-      "fta_swing": -0.14,
-      "pf_swing": -0.39
-    },
-    {
       "player_id": "6578",
       "name": "Harrison Barnes",
       "n_games": 21,
@@ -1375,6 +1353,17 @@
       "pf_swing": 0.27
     },
     {
+      "player_id": "3133626",
+      "name": "Kenrich Williams",
+      "n_games": 16,
+      "slug": "kenrich-williams",
+      "pts_with_ref": 5.31,
+      "pts_baseline": 6.7,
+      "pts_swing": -1.39,
+      "fta_swing": -0.14,
+      "pf_swing": -0.38
+    },
+    {
       "player_id": "1626179",
       "name": "Terry Rozier",
       "n_games": 23,
@@ -1384,6 +1373,17 @@
       "pts_swing": -1.4,
       "fta_swing": -0.98,
       "pf_swing": -0.3
+    },
+    {
+      "player_id": "1626164",
+      "name": "Devin Booker",
+      "n_games": 23,
+      "slug": "devin-booker",
+      "pts_with_ref": 25.22,
+      "pts_baseline": 26.61,
+      "pts_swing": -1.4,
+      "fta_swing": 0.3,
+      "pf_swing": 0.24
     },
     {
       "player_id": "1630182",
@@ -1414,9 +1414,9 @@
       "slug": "karl-anthony-towns",
       "pts_with_ref": 21.17,
       "pts_baseline": 22.75,
-      "pts_swing": -1.58,
-      "fta_swing": 0.14,
-      "pf_swing": -0.04
+      "pts_swing": -1.59,
+      "fta_swing": 0.13,
+      "pf_swing": -0.05
     },
     {
       "player_id": "203114",
@@ -1512,21 +1512,10 @@
       "n_games": 21,
       "slug": "pascal-siakam",
       "pts_with_ref": 19.57,
-      "pts_baseline": 21.54,
-      "pts_swing": -1.97,
+      "pts_baseline": 21.52,
+      "pts_swing": -1.95,
       "fta_swing": 0.02,
       "pf_swing": 0.18
-    },
-    {
-      "player_id": "4437244",
-      "name": "Jalen Green",
-      "n_games": 16,
-      "slug": "jalen-green",
-      "pts_with_ref": 17.25,
-      "pts_baseline": 19.33,
-      "pts_swing": -2.08,
-      "fta_swing": -1.41,
-      "pf_swing": 0.09
     },
     {
       "player_id": "1628379",
@@ -1551,6 +1540,17 @@
       "pf_swing": -0.18
     },
     {
+      "player_id": "4437244",
+      "name": "Jalen Green",
+      "n_games": 16,
+      "slug": "jalen-green",
+      "pts_with_ref": 17.25,
+      "pts_baseline": 19.37,
+      "pts_swing": -2.12,
+      "fta_swing": -1.42,
+      "pf_swing": 0.09
+    },
+    {
       "player_id": "203914",
       "name": "Gary Harris",
       "n_games": 16,
@@ -1567,10 +1567,10 @@
       "n_games": 20,
       "slug": "miles-bridges",
       "pts_with_ref": 12.7,
-      "pts_baseline": 15.16,
-      "pts_swing": -2.46,
-      "fta_swing": 0.63,
-      "pf_swing": -0.01
+      "pts_baseline": 15.15,
+      "pts_swing": -2.45,
+      "fta_swing": 0.62,
+      "pf_swing": -0.0
     },
     {
       "player_id": "1628984",
@@ -1584,17 +1584,6 @@
       "pf_swing": -0.45
     },
     {
-      "player_id": "4397020",
-      "name": "Luguentz Dort",
-      "n_games": 17,
-      "slug": "luguentz-dort",
-      "pts_with_ref": 7.88,
-      "pts_baseline": 10.49,
-      "pts_swing": -2.61,
-      "fta_swing": -0.98,
-      "pf_swing": -0.1
-    },
-    {
       "player_id": "1629628",
       "name": "RJ Barrett",
       "n_games": 18,
@@ -1606,15 +1595,26 @@
       "pf_swing": -0.42
     },
     {
+      "player_id": "4397020",
+      "name": "Luguentz Dort",
+      "n_games": 17,
+      "slug": "luguentz-dort",
+      "pts_with_ref": 7.88,
+      "pts_baseline": 10.51,
+      "pts_swing": -2.63,
+      "fta_swing": -0.98,
+      "pf_swing": -0.09
+    },
+    {
       "player_id": "203903",
       "name": "Jordan Clarkson",
       "n_games": 19,
       "slug": "jordan-clarkson",
       "pts_with_ref": 12.42,
-      "pts_baseline": 15.13,
+      "pts_baseline": 15.12,
       "pts_swing": -2.7,
-      "fta_swing": -0.38,
-      "pf_swing": -0.11
+      "fta_swing": -0.39,
+      "pf_swing": -0.1
     },
     {
       "player_id": "201568",

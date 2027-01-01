@@ -13,16 +13,16 @@
     ],
     "first_season": "2009-10",
     "last_season": "2026-27",
-    "games_total": 885,
-    "games_rs": 856,
+    "games_total": 886,
+    "games_rs": 857,
     "games_po": 29,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 928,
+    "quality_total": 929,
     "seasons_active": 18,
-    "quality_per_season": 51.56,
+    "quality_per_season": 51.61,
     "per_season": {
       "2009-10": {
         "rs": 5,
@@ -127,10 +127,10 @@
         "total": 68
       },
       "2026-27": {
-        "rs": 23,
+        "rs": 24,
         "po": 0,
         "pi": 0,
-        "total": 23
+        "total": 24
       }
     }
   },
@@ -357,13 +357,13 @@
     },
     {
       "team_abbr": "SAS",
-      "games": 52,
-      "wins": 28,
+      "games": 53,
+      "wins": 29,
       "losses": 24,
-      "win_pct": 0.54,
+      "win_pct": 0.55,
       "home_games": 26,
       "home_wins": 13,
-      "avg_margin_for_team": 1.85
+      "avg_margin_for_team": 2.23
     },
     {
       "team_abbr": "CHI",
@@ -387,13 +387,13 @@
     },
     {
       "team_abbr": "CHA",
-      "games": 49,
+      "games": 50,
       "wins": 19,
-      "losses": 30,
-      "win_pct": 0.39,
-      "home_games": 18,
+      "losses": 31,
+      "win_pct": 0.38,
+      "home_games": 19,
       "home_wins": 4,
-      "avg_margin_for_team": -2.67
+      "avg_margin_for_team": -3.06
     },
     {
       "team_abbr": "TOR",
@@ -438,33 +438,33 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 856,
-      "n_boxscore": 856,
-      "avg_total_points": 215.44,
+      "n": 857,
+      "n_boxscore": 857,
+      "avg_total_points": 215.43,
       "avg_total_fta": 44.82,
       "avg_total_pf": 39.27,
       "home_win_pct": 0.56,
-      "avg_abs_margin": 12.03,
+      "avg_abs_margin": 12.04,
       "ot_games": 41,
       "ot_rate": 0.05,
       "expected": {
-        "avg_total_points": 214.82,
+        "avg_total_points": 214.83,
         "avg_total_fta": 45.2,
         "avg_total_pf": 39.59,
-        "avg_abs_margin": 11.65,
+        "avg_abs_margin": 11.66,
         "home_win_pct": 0.57,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": 0.62,
+        "avg_total_points": 0.6,
         "avg_total_fta": -0.38,
         "avg_total_pf": -0.32,
         "avg_abs_margin": 0.38,
         "home_win_pct": -0.01,
         "ot_rate": 0.0
       },
-      "avg_total_points_pctile": 48.82,
-      "avg_total_points_rank": 66,
+      "avg_total_points_pctile": 47.24,
+      "avg_total_points_rank": 68,
       "avg_total_points_qualifying": 128,
       "avg_total_fta_pctile": 35.43,
       "avg_total_fta_rank": 83,
@@ -531,35 +531,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 23,
+      "games_rs": 24,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 225.09,
-            "league": 224.77,
-            "diff": 0.32
+            "value": 224.38,
+            "league": 224.91,
+            "diff": -0.53
           },
           "avg_total_fta": {
-            "value": 50.61,
+            "value": 50.29,
             "league": 48.06,
-            "diff": 2.55
+            "diff": 2.23
           },
           "avg_total_pf": {
-            "value": 42.3,
-            "league": 42.51,
-            "diff": -0.21
+            "value": 42.17,
+            "league": 42.5,
+            "diff": -0.33
           },
           "avg_abs_margin": {
-            "value": 10.3,
-            "league": 12.45,
-            "diff": -2.15
+            "value": 10.79,
+            "league": 12.5,
+            "diff": -1.71
           },
           "home_win_pct": {
-            "value": 0.57,
+            "value": 0.54,
             "league": 0.51,
-            "diff": 0.06
+            "diff": 0.03
           },
           "ot_rate": {
             "value": 0.0,
@@ -1800,17 +1800,6 @@
       "pf_swing": 0.33
     },
     {
-      "player_id": "1628378",
-      "name": "Donovan Mitchell",
-      "n_games": 33,
-      "slug": "donovan-mitchell",
-      "pts_with_ref": 28.48,
-      "pts_baseline": 25.41,
-      "pts_swing": 3.08,
-      "fta_swing": -0.17,
-      "pf_swing": -0.09
-    },
-    {
       "player_id": "1627733",
       "name": "Dragan Bender",
       "n_games": 15,
@@ -1820,6 +1809,17 @@
       "pts_swing": 3.07,
       "fta_swing": -0.03,
       "pf_swing": -0.22
+    },
+    {
+      "player_id": "1628378",
+      "name": "Donovan Mitchell",
+      "n_games": 33,
+      "slug": "donovan-mitchell",
+      "pts_with_ref": 28.48,
+      "pts_baseline": 25.44,
+      "pts_swing": 3.05,
+      "fta_swing": -0.18,
+      "pf_swing": -0.09
     },
     {
       "player_id": "4395628",
@@ -1987,6 +1987,17 @@
       "pf_swing": -0.04
     },
     {
+      "player_id": "1627783",
+      "name": "Pascal Siakam",
+      "n_games": 32,
+      "slug": "pascal-siakam",
+      "pts_with_ref": 21.28,
+      "pts_baseline": 19.21,
+      "pts_swing": 2.08,
+      "fta_swing": -0.05,
+      "pf_swing": -0.1
+    },
+    {
       "player_id": "1629029",
       "name": "Luka Doncic",
       "n_games": 24,
@@ -1998,15 +2009,15 @@
       "pf_swing": -0.63
     },
     {
-      "player_id": "1627783",
-      "name": "Pascal Siakam",
-      "n_games": 32,
-      "slug": "pascal-siakam",
-      "pts_with_ref": 21.28,
-      "pts_baseline": 19.23,
-      "pts_swing": 2.05,
-      "fta_swing": -0.05,
-      "pf_swing": -0.09
+      "player_id": "1627734",
+      "name": "Domantas Sabonis",
+      "n_games": 30,
+      "slug": "domantas-sabonis",
+      "pts_with_ref": 17.97,
+      "pts_baseline": 15.94,
+      "pts_swing": 2.02,
+      "fta_swing": 0.41,
+      "pf_swing": -0.42
     },
     {
       "player_id": "1885",
@@ -2020,15 +2031,15 @@
       "pf_swing": 0.07
     },
     {
-      "player_id": "1627734",
-      "name": "Domantas Sabonis",
-      "n_games": 30,
-      "slug": "domantas-sabonis",
-      "pts_with_ref": 17.97,
-      "pts_baseline": 15.96,
+      "player_id": "3135045",
+      "name": "Grayson Allen",
+      "n_games": 23,
+      "slug": "grayson-allen",
+      "pts_with_ref": 13.74,
+      "pts_baseline": 11.73,
       "pts_swing": 2.01,
-      "fta_swing": 0.4,
-      "pf_swing": -0.42
+      "fta_swing": 0.47,
+      "pf_swing": 0.2
     },
     {
       "player_id": "2748",
@@ -2062,17 +2073,6 @@
       "pts_swing": 1.96,
       "fta_swing": 0.67,
       "pf_swing": -0.11
-    },
-    {
-      "player_id": "3135045",
-      "name": "Grayson Allen",
-      "n_games": 22,
-      "slug": "grayson-allen",
-      "pts_with_ref": 13.55,
-      "pts_baseline": 11.61,
-      "pts_swing": 1.94,
-      "fta_swing": 0.57,
-      "pf_swing": 0.16
     },
     {
       "player_id": "203507",
@@ -2179,8 +2179,8 @@
       "n_games": 23,
       "slug": "collin-sexton",
       "pts_with_ref": 16.52,
-      "pts_baseline": 18.72,
-      "pts_swing": -2.2,
+      "pts_baseline": 18.71,
+      "pts_swing": -2.19,
       "fta_swing": -0.97,
       "pf_swing": -0.36
     },
@@ -2234,8 +2234,8 @@
       "n_games": 15,
       "slug": "christian-braun",
       "pts_with_ref": 7.6,
-      "pts_baseline": 10.32,
-      "pts_swing": -2.72,
+      "pts_baseline": 10.33,
+      "pts_swing": -2.73,
       "fta_swing": -0.47,
       "pf_swing": -0.11
     },
@@ -2267,10 +2267,10 @@
       "n_games": 15,
       "slug": "kevin-porter-jr",
       "pts_with_ref": 10.07,
-      "pts_baseline": 13.23,
-      "pts_swing": -3.16,
+      "pts_baseline": 13.24,
+      "pts_swing": -3.17,
       "fta_swing": -0.26,
-      "pf_swing": -0.21
+      "pf_swing": -0.2
     },
     {
       "player_id": "202326",
@@ -2300,10 +2300,10 @@
       "n_games": 20,
       "slug": "onyeka-okongwu",
       "pts_with_ref": 7.55,
-      "pts_baseline": 11.17,
-      "pts_swing": -3.62,
+      "pts_baseline": 11.16,
+      "pts_swing": -3.61,
       "fta_swing": -0.58,
-      "pf_swing": -0.33
+      "pf_swing": -0.32
     },
     {
       "player_id": "2755",
@@ -2337,7 +2337,7 @@
     {
       "name": "Zach Zarba",
       "slug": "zach-zarba",
-      "games": 45
+      "games": 46
     },
     {
       "name": "Tony Brothers",

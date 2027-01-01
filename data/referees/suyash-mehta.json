@@ -391,7 +391,7 @@
         "avg_total_points": 226.51,
         "avg_total_fta": 45.03,
         "avg_total_pf": 39.07,
-        "avg_abs_margin": 12.38,
+        "avg_abs_margin": 12.39,
         "home_win_pct": 0.55,
         "ot_rate": 0.05
       },
@@ -399,12 +399,12 @@
         "avg_total_points": -0.03,
         "avg_total_fta": 0.94,
         "avg_total_pf": 0.11,
-        "avg_abs_margin": -0.29,
+        "avg_abs_margin": -0.3,
         "home_win_pct": -0.01,
         "ot_rate": -0.02
       },
-      "avg_total_points_pctile": 26.77,
-      "avg_total_points_rank": 94,
+      "avg_total_points_pctile": 27.56,
+      "avg_total_points_rank": 93,
       "avg_total_points_qualifying": 128,
       "avg_total_fta_pctile": 78.74,
       "avg_total_fta_rank": 28,
@@ -412,8 +412,8 @@
       "avg_total_pf_pctile": 54.33,
       "avg_total_pf_rank": 59,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 23.62,
-      "avg_abs_margin_rank": 98,
+      "avg_abs_margin_pctile": 22.83,
+      "avg_abs_margin_rank": 99,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 17.32,
       "home_win_pct_rank": 106,
@@ -478,8 +478,8 @@
         "rs": {
           "avg_total_points": {
             "value": 220.0,
-            "league": 224.77,
-            "diff": -4.77
+            "league": 224.91,
+            "diff": -4.91
           },
           "avg_total_fta": {
             "value": 46.56,
@@ -488,13 +488,13 @@
           },
           "avg_total_pf": {
             "value": 41.88,
-            "league": 42.51,
-            "diff": -0.63
+            "league": 42.5,
+            "diff": -0.62
           },
           "avg_abs_margin": {
             "value": 12.5,
-            "league": 12.45,
-            "diff": 0.05
+            "league": 12.5,
+            "diff": 0.0
           },
           "home_win_pct": {
             "value": 0.56,
@@ -1024,9 +1024,9 @@
       "n_games": 17,
       "slug": "domantas-sabonis",
       "pts_with_ref": 21.53,
-      "pts_baseline": 18.41,
-      "pts_swing": 3.12,
-      "fta_swing": -0.01,
+      "pts_baseline": 18.38,
+      "pts_swing": 3.15,
+      "fta_swing": 0.01,
       "pf_swing": -0.41
     },
     {
@@ -1035,21 +1035,10 @@
       "n_games": 15,
       "slug": "jordan-poole",
       "pts_with_ref": 19.27,
-      "pts_baseline": 16.51,
-      "pts_swing": 2.76,
-      "fta_swing": 0.4,
-      "pf_swing": -0.43
-    },
-    {
-      "player_id": "6478",
-      "name": "Nikola Vucevic",
-      "n_games": 19,
-      "slug": "nikola-vucevic",
-      "pts_with_ref": 19.11,
-      "pts_baseline": 16.5,
-      "pts_swing": 2.61,
-      "fta_swing": 0.01,
-      "pf_swing": 0.02
+      "pts_baseline": 16.49,
+      "pts_swing": 2.77,
+      "fta_swing": 0.39,
+      "pf_swing": -0.42
     },
     {
       "player_id": "2991043",
@@ -1061,6 +1050,17 @@
       "pts_swing": 2.59,
       "fta_swing": 0.73,
       "pf_swing": 0.37
+    },
+    {
+      "player_id": "6478",
+      "name": "Nikola Vucevic",
+      "n_games": 19,
+      "slug": "nikola-vucevic",
+      "pts_with_ref": 19.11,
+      "pts_baseline": 16.53,
+      "pts_swing": 2.58,
+      "fta_swing": 0.01,
+      "pf_swing": 0.02
     },
     {
       "player_id": "3134907",
@@ -1079,10 +1079,10 @@
       "n_games": 19,
       "slug": "jarrett-allen",
       "pts_with_ref": 16.53,
-      "pts_baseline": 14.34,
-      "pts_swing": 2.18,
+      "pts_baseline": 14.36,
+      "pts_swing": 2.17,
       "fta_swing": 0.61,
-      "pf_swing": 0.19
+      "pf_swing": 0.18
     },
     {
       "player_id": "4395702",
@@ -1123,8 +1123,8 @@
       "n_games": 18,
       "slug": "royce-oneale",
       "pts_with_ref": 9.78,
-      "pts_baseline": 8.27,
-      "pts_swing": 1.51,
+      "pts_baseline": 8.26,
+      "pts_swing": 1.52,
       "fta_swing": -0.3,
       "pf_swing": -0.24
     },
@@ -1134,8 +1134,8 @@
       "n_games": 15,
       "slug": "devin-vassell",
       "pts_with_ref": 15.93,
-      "pts_baseline": 14.44,
-      "pts_swing": 1.49,
+      "pts_baseline": 14.46,
+      "pts_swing": 1.47,
       "fta_swing": 1.03,
       "pf_swing": 0.24
     },
@@ -1145,10 +1145,10 @@
       "n_games": 16,
       "slug": "dayron-sharpe",
       "pts_with_ref": 9.0,
-      "pts_baseline": 7.61,
-      "pts_swing": 1.39,
-      "fta_swing": -0.02,
-      "pf_swing": -0.73
+      "pts_baseline": 7.6,
+      "pts_swing": 1.4,
+      "fta_swing": -0.01,
+      "pf_swing": -0.72
     },
     {
       "player_id": "4395723",
@@ -1178,21 +1178,10 @@
       "n_games": 19,
       "slug": "miles-bridges",
       "pts_with_ref": 19.58,
-      "pts_baseline": 18.45,
-      "pts_swing": 1.13,
+      "pts_baseline": 18.44,
+      "pts_swing": 1.14,
       "fta_swing": 0.2,
       "pf_swing": -0.05
-    },
-    {
-      "player_id": "1628976",
-      "name": "Wendell Carter Jr.",
-      "n_games": 15,
-      "slug": "wendell-carter-jr",
-      "pts_with_ref": 13.67,
-      "pts_baseline": 12.55,
-      "pts_swing": 1.12,
-      "fta_swing": 0.57,
-      "pf_swing": -0.61
     },
     {
       "player_id": "3135046",
@@ -1206,15 +1195,15 @@
       "pf_swing": 0.09
     },
     {
-      "player_id": "3908809",
-      "name": "Donovan Mitchell",
-      "n_games": 16,
-      "slug": "donovan-mitchell",
-      "pts_with_ref": 27.38,
-      "pts_baseline": 26.31,
-      "pts_swing": 1.06,
-      "fta_swing": 1.09,
-      "pf_swing": -0.11
+      "player_id": "1628976",
+      "name": "Wendell Carter Jr.",
+      "n_games": 15,
+      "slug": "wendell-carter-jr",
+      "pts_with_ref": 13.67,
+      "pts_baseline": 12.55,
+      "pts_swing": 1.11,
+      "fta_swing": 0.57,
+      "pf_swing": -0.61
     },
     {
       "player_id": "3032977",
@@ -1222,9 +1211,9 @@
       "n_games": 15,
       "slug": "giannis-antetokounmpo",
       "pts_with_ref": 30.07,
-      "pts_baseline": 29.03,
+      "pts_baseline": 29.04,
       "pts_swing": 1.03,
-      "fta_swing": -0.7,
+      "fta_swing": -0.73,
       "pf_swing": -0.26
     },
     {
@@ -1248,6 +1237,17 @@
       "pts_swing": 1.01,
       "fta_swing": -0.26,
       "pf_swing": -0.27
+    },
+    {
+      "player_id": "3908809",
+      "name": "Donovan Mitchell",
+      "n_games": 16,
+      "slug": "donovan-mitchell",
+      "pts_with_ref": 27.38,
+      "pts_baseline": 26.37,
+      "pts_swing": 1.0,
+      "fta_swing": 1.08,
+      "pf_swing": -0.11
     },
     {
       "player_id": "4278049",
@@ -1277,9 +1277,9 @@
       "n_games": 19,
       "slug": "devin-booker",
       "pts_with_ref": 27.16,
-      "pts_baseline": 26.35,
-      "pts_swing": 0.81,
-      "fta_swing": 1.75,
+      "pts_baseline": 26.38,
+      "pts_swing": 0.78,
+      "fta_swing": 1.74,
       "pf_swing": -0.14
     },
     {
@@ -1300,7 +1300,7 @@
       "slug": "mikal-bridges",
       "pts_with_ref": 15.19,
       "pts_baseline": 14.55,
-      "pts_swing": 0.64,
+      "pts_swing": 0.63,
       "fta_swing": 0.79,
       "pf_swing": 0.75
     },
@@ -1316,6 +1316,17 @@
       "pf_swing": -0.3
     },
     {
+      "player_id": "4431679",
+      "name": "Precious Achiuwa",
+      "n_games": 18,
+      "slug": "precious-achiuwa",
+      "pts_with_ref": 8.0,
+      "pts_baseline": 8.6,
+      "pts_swing": -0.6,
+      "fta_swing": 0.72,
+      "pf_swing": 0.4
+    },
+    {
       "player_id": "4395625",
       "name": "RJ Barrett",
       "n_games": 15,
@@ -1325,17 +1336,6 @@
       "pts_swing": -0.62,
       "fta_swing": -0.67,
       "pf_swing": 0.33
-    },
-    {
-      "player_id": "4431679",
-      "name": "Precious Achiuwa",
-      "n_games": 18,
-      "slug": "precious-achiuwa",
-      "pts_with_ref": 8.0,
-      "pts_baseline": 8.64,
-      "pts_swing": -0.64,
-      "fta_swing": 0.7,
-      "pf_swing": 0.4
     },
     {
       "player_id": "2531367",
@@ -1475,10 +1475,10 @@
       "n_games": 17,
       "slug": "zach-lavine",
       "pts_with_ref": 22.0,
-      "pts_baseline": 23.29,
-      "pts_swing": -1.29,
+      "pts_baseline": 23.34,
+      "pts_swing": -1.34,
       "fta_swing": 0.09,
-      "pf_swing": 0.79
+      "pf_swing": 0.78
     },
     {
       "player_id": "1628983",
@@ -1510,7 +1510,7 @@
       "pts_with_ref": 7.93,
       "pts_baseline": 9.53,
       "pts_swing": -1.6,
-      "fta_swing": -0.63,
+      "fta_swing": -0.62,
       "pf_swing": -0.03
     },
     {
@@ -1530,9 +1530,9 @@
       "n_games": 19,
       "slug": "naz-reid",
       "pts_with_ref": 10.68,
-      "pts_baseline": 12.53,
+      "pts_baseline": 12.52,
       "pts_swing": -1.84,
-      "fta_swing": -0.36,
+      "fta_swing": -0.37,
       "pf_swing": -0.07
     },
     {

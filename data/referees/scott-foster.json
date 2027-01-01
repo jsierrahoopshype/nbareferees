@@ -548,7 +548,7 @@
       "ot_games": 118,
       "ot_rate": 0.06,
       "expected": {
-        "avg_total_points": 203.33,
+        "avg_total_points": 203.34,
         "avg_total_fta": 47.94,
         "avg_total_pf": 41.87,
         "avg_abs_margin": 11.16,
@@ -556,7 +556,7 @@
         "ot_rate": 0.06
       },
       "differential": {
-        "avg_total_points": 1.12,
+        "avg_total_points": 1.11,
         "avg_total_fta": 0.53,
         "avg_total_pf": 0.82,
         "avg_abs_margin": -0.58,
@@ -572,8 +572,8 @@
       "avg_total_pf_pctile": 83.46,
       "avg_total_pf_rank": 22,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 7.87,
-      "avg_abs_margin_rank": 118,
+      "avg_abs_margin_pctile": 7.09,
+      "avg_abs_margin_rank": 119,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 57.48,
       "home_win_pct_rank": 55,
@@ -638,8 +638,8 @@
         "rs": {
           "avg_total_points": {
             "value": 227.75,
-            "league": 224.77,
-            "diff": 2.98
+            "league": 224.91,
+            "diff": 2.84
           },
           "avg_total_fta": {
             "value": 51.29,
@@ -648,13 +648,13 @@
           },
           "avg_total_pf": {
             "value": 45.08,
-            "league": 42.51,
-            "diff": 2.57
+            "league": 42.5,
+            "diff": 2.58
           },
           "avg_abs_margin": {
             "value": 11.92,
-            "league": 12.45,
-            "diff": -0.53
+            "league": 12.5,
+            "diff": -0.58
           },
           "home_win_pct": {
             "value": 0.42,
@@ -3016,9 +3016,9 @@
       "n_games": 17,
       "slug": "jalen-suggs",
       "pts_with_ref": 16.41,
-      "pts_baseline": 12.86,
-      "pts_swing": 3.56,
-      "fta_swing": 1.77,
+      "pts_baseline": 12.83,
+      "pts_swing": 3.58,
+      "fta_swing": 1.76,
       "pf_swing": -0.42
     },
     {
@@ -3049,10 +3049,10 @@
       "n_games": 21,
       "slug": "grayson-allen",
       "pts_with_ref": 14.71,
-      "pts_baseline": 11.55,
-      "pts_swing": 3.17,
-      "fta_swing": 0.23,
-      "pf_swing": 0.23
+      "pts_baseline": 11.57,
+      "pts_swing": 3.15,
+      "fta_swing": 0.24,
+      "pf_swing": 0.22
     },
     {
       "player_id": "204001",
@@ -3115,9 +3115,9 @@
       "n_games": 16,
       "slug": "collin-sexton",
       "pts_with_ref": 20.56,
-      "pts_baseline": 17.8,
-      "pts_swing": 2.76,
-      "fta_swing": 0.46,
+      "pts_baseline": 17.79,
+      "pts_swing": 2.77,
+      "fta_swing": 0.47,
       "pf_swing": 0.72
     },
     {
@@ -3247,9 +3247,9 @@
       "n_games": 22,
       "slug": "moritz-wagner",
       "pts_with_ref": 10.82,
-      "pts_baseline": 8.71,
-      "pts_swing": 2.11,
-      "fta_swing": 0.16,
+      "pts_baseline": 8.7,
+      "pts_swing": 2.12,
+      "fta_swing": 0.15,
       "pf_swing": 0.43
     },
     {
@@ -3324,8 +3324,8 @@
       "n_games": 31,
       "slug": "devin-booker",
       "pts_with_ref": 22.68,
-      "pts_baseline": 24.72,
-      "pts_swing": -2.05,
+      "pts_baseline": 24.73,
+      "pts_swing": -2.06,
       "fta_swing": -0.36,
       "pf_swing": 0.22
     },
@@ -3418,17 +3418,6 @@
       "pf_swing": -0.19
     },
     {
-      "player_id": "1628378",
-      "name": "Donovan Mitchell",
-      "n_games": 46,
-      "slug": "donovan-mitchell",
-      "pts_with_ref": 23.17,
-      "pts_baseline": 25.51,
-      "pts_swing": -2.33,
-      "fta_swing": -0.79,
-      "pf_swing": -0.05
-    },
-    {
       "player_id": "1628374",
       "name": "Lauri Markkanen",
       "n_games": 15,
@@ -3438,6 +3427,17 @@
       "pts_swing": -2.34,
       "fta_swing": 0.31,
       "pf_swing": -0.02
+    },
+    {
+      "player_id": "1628378",
+      "name": "Donovan Mitchell",
+      "n_games": 46,
+      "slug": "donovan-mitchell",
+      "pts_with_ref": 23.17,
+      "pts_baseline": 25.53,
+      "pts_swing": -2.35,
+      "fta_swing": -0.79,
+      "pf_swing": -0.05
     },
     {
       "player_id": "203114",

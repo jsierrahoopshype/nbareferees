@@ -448,7 +448,7 @@
       "ot_games": 48,
       "ot_rate": 0.05,
       "expected": {
-        "avg_total_points": 214.13,
+        "avg_total_points": 214.14,
         "avg_total_fta": 45.4,
         "avg_total_pf": 39.7,
         "avg_abs_margin": 11.63,
@@ -456,7 +456,7 @@
         "ot_rate": 0.06
       },
       "differential": {
-        "avg_total_points": 0.37,
+        "avg_total_points": 0.36,
         "avg_total_fta": 0.78,
         "avg_total_pf": 0.56,
         "avg_abs_margin": 0.28,
@@ -475,8 +475,8 @@
       "avg_abs_margin_pctile": 67.72,
       "avg_abs_margin_rank": 42,
       "avg_abs_margin_qualifying": 128,
-      "home_win_pct_pctile": 5.51,
-      "home_win_pct_rank": 121,
+      "home_win_pct_pctile": 4.72,
+      "home_win_pct_rank": 122,
       "home_win_pct_qualifying": 128,
       "ot_rate_pctile": 14.17,
       "ot_rate_rank": 110,
@@ -538,8 +538,8 @@
         "rs": {
           "avg_total_points": {
             "value": 226.09,
-            "league": 224.77,
-            "diff": 1.32
+            "league": 224.91,
+            "diff": 1.18
           },
           "avg_total_fta": {
             "value": 44.61,
@@ -548,13 +548,13 @@
           },
           "avg_total_pf": {
             "value": 39.87,
-            "league": 42.51,
-            "diff": -2.64
+            "league": 42.5,
+            "diff": -2.63
           },
           "avg_abs_margin": {
             "value": 16.43,
-            "league": 12.45,
-            "diff": 3.98
+            "league": 12.5,
+            "diff": 3.93
           },
           "home_win_pct": {
             "value": 0.39,
@@ -1623,9 +1623,9 @@
       "n_games": 25,
       "slug": "devin-booker",
       "pts_with_ref": 28.6,
-      "pts_baseline": 24.58,
-      "pts_swing": 4.02,
-      "fta_swing": 1.82,
+      "pts_baseline": 24.59,
+      "pts_swing": 4.01,
+      "fta_swing": 1.81,
       "pf_swing": -0.22
     },
     {
@@ -1640,17 +1640,6 @@
       "pf_swing": -0.16
     },
     {
-      "player_id": "1628378",
-      "name": "Donovan Mitchell",
-      "n_games": 24,
-      "slug": "donovan-mitchell",
-      "pts_with_ref": 28.83,
-      "pts_baseline": 25.34,
-      "pts_swing": 3.49,
-      "fta_swing": 0.78,
-      "pf_swing": 0.33
-    },
-    {
       "player_id": "203095",
       "name": "Evan Fournier",
       "n_games": 26,
@@ -1660,6 +1649,17 @@
       "pts_swing": 3.45,
       "fta_swing": 0.04,
       "pf_swing": -0.03
+    },
+    {
+      "player_id": "1628378",
+      "name": "Donovan Mitchell",
+      "n_games": 24,
+      "slug": "donovan-mitchell",
+      "pts_with_ref": 28.83,
+      "pts_baseline": 25.42,
+      "pts_swing": 3.41,
+      "fta_swing": 0.77,
+      "pf_swing": 0.34
     },
     {
       "player_id": "2225",
@@ -1689,8 +1689,8 @@
       "n_games": 30,
       "slug": "mikal-bridges",
       "pts_with_ref": 18.5,
-      "pts_baseline": 15.42,
-      "pts_swing": 3.08,
+      "pts_baseline": 15.43,
+      "pts_swing": 3.07,
       "fta_swing": 0.45,
       "pf_swing": 0.24
     },
@@ -1821,8 +1821,8 @@
       "n_games": 19,
       "slug": "grayson-allen",
       "pts_with_ref": 13.89,
-      "pts_baseline": 11.35,
-      "pts_swing": 2.54,
+      "pts_baseline": 11.36,
+      "pts_swing": 2.53,
       "fta_swing": -0.06,
       "pf_swing": -0.26
     },
@@ -1981,26 +1981,15 @@
       "pf_swing": 0.08
     },
     {
-      "player_id": "2596112",
-      "name": "Javonte Green",
+      "player_id": "4432158",
+      "name": "Evan Mobley",
       "n_games": 16,
-      "slug": "javonte-green",
-      "pts_with_ref": 8.44,
-      "pts_baseline": 6.46,
-      "pts_swing": 1.98,
-      "fta_swing": 0.32,
-      "pf_swing": 0.12
-    },
-    {
-      "player_id": "4397475",
-      "name": "AJ Green",
-      "n_games": 17,
-      "slug": "aj-green",
-      "pts_with_ref": 5.71,
-      "pts_baseline": 7.72,
-      "pts_swing": -2.01,
-      "fta_swing": -0.03,
-      "pf_swing": 0.4
+      "slug": "evan-mobley",
+      "pts_with_ref": 14.25,
+      "pts_baseline": 16.25,
+      "pts_swing": -2.0,
+      "fta_swing": 0.26,
+      "pf_swing": -0.35
     },
     {
       "player_id": "4396993",
@@ -2012,6 +2001,17 @@
       "pts_swing": -2.03,
       "fta_swing": -0.57,
       "pf_swing": 0.1
+    },
+    {
+      "player_id": "4397475",
+      "name": "AJ Green",
+      "n_games": 17,
+      "slug": "aj-green",
+      "pts_with_ref": 5.71,
+      "pts_baseline": 7.73,
+      "pts_swing": -2.03,
+      "fta_swing": -0.02,
+      "pf_swing": 0.41
     },
     {
       "player_id": "1629130",
@@ -2107,9 +2107,9 @@
       "n_games": 18,
       "slug": "jordan-poole",
       "pts_with_ref": 13.39,
-      "pts_baseline": 16.31,
+      "pts_baseline": 16.3,
       "pts_swing": -2.92,
-      "fta_swing": -1.55,
+      "fta_swing": -1.56,
       "pf_swing": -0.17
     },
     {
@@ -2119,9 +2119,9 @@
       "slug": "moritz-wagner",
       "pts_with_ref": 5.89,
       "pts_baseline": 9.19,
-      "pts_swing": -3.3,
+      "pts_swing": -3.29,
       "fta_swing": -0.47,
-      "pf_swing": -0.62
+      "pf_swing": -0.61
     },
     {
       "player_id": "1629022",

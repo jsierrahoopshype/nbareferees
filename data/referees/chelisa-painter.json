@@ -11,16 +11,16 @@
     ],
     "first_season": "2025-26",
     "last_season": "2026-27",
-    "games_total": 17,
-    "games_rs": 17,
+    "games_total": 18,
+    "games_rs": 18,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 17,
+    "quality_total": 18,
     "seasons_active": 2,
-    "quality_per_season": 8.5,
+    "quality_per_season": 9.0,
     "per_season": {
       "2025-26": {
         "rs": 3,
@@ -29,10 +29,10 @@
         "total": 3
       },
       "2026-27": {
-        "rs": 14,
+        "rs": 15,
         "po": 0,
         "pi": 0,
-        "total": 14
+        "total": 15
       }
     }
   },
@@ -108,6 +108,16 @@
       "avg_margin_for_team": 6.5
     },
     {
+      "team_abbr": "MIL",
+      "games": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_pct": 0.0,
+      "home_games": 1,
+      "home_wins": 0,
+      "avg_margin_for_team": -14.0
+    },
+    {
       "team_abbr": "DEN",
       "games": 2,
       "wins": 1,
@@ -126,6 +136,16 @@
       "home_games": 2,
       "home_wins": 1,
       "avg_margin_for_team": -4.0
+    },
+    {
+      "team_abbr": "ATL",
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_pct": 0.5,
+      "home_games": 1,
+      "home_wins": 1,
+      "avg_margin_for_team": 6.0
     },
     {
       "team_abbr": "WAS",
@@ -188,16 +208,6 @@
       "avg_margin_for_team": 20.0
     },
     {
-      "team_abbr": "MIL",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "win_pct": 0.0,
-      "home_games": 1,
-      "home_wins": 0,
-      "avg_margin_for_team": -11.0
-    },
-    {
       "team_abbr": "BOS",
       "games": 1,
       "wins": 0,
@@ -206,16 +216,6 @@
       "home_games": 0,
       "home_wins": 0,
       "avg_margin_for_team": -4.0
-    },
-    {
-      "team_abbr": "ATL",
-      "games": 1,
-      "wins": 0,
-      "losses": 1,
-      "win_pct": 0.0,
-      "home_games": 0,
-      "home_wins": 0,
-      "avg_margin_for_team": -5.0
     },
     {
       "team_abbr": "MIN",
@@ -270,29 +270,29 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 17,
-      "n_boxscore": 17,
-      "avg_total_points": 220.71,
-      "avg_total_fta": 53.35,
-      "avg_total_pf": 45.24,
-      "home_win_pct": 0.35,
-      "avg_abs_margin": 9.06,
+      "n": 18,
+      "n_boxscore": 18,
+      "avg_total_points": 221.72,
+      "avg_total_fta": 51.94,
+      "avg_total_pf": 44.39,
+      "home_win_pct": 0.39,
+      "avg_abs_margin": 9.5,
       "ot_games": 0,
       "ot_rate": 0.0,
       "expected": {
-        "avg_total_points": 225.78,
-        "avg_total_fta": 47.86,
-        "avg_total_pf": 42.01,
-        "avg_abs_margin": 12.59,
+        "avg_total_points": 225.84,
+        "avg_total_fta": 47.87,
+        "avg_total_pf": 42.03,
+        "avg_abs_margin": 12.62,
         "home_win_pct": 0.52,
         "ot_rate": 0.04
       },
       "differential": {
-        "avg_total_points": -5.07,
-        "avg_total_fta": 5.49,
-        "avg_total_pf": 3.23,
-        "avg_abs_margin": -3.53,
-        "home_win_pct": -0.17,
+        "avg_total_points": -4.12,
+        "avg_total_fta": 4.07,
+        "avg_total_pf": 2.36,
+        "avg_abs_margin": -3.12,
+        "home_win_pct": -0.13,
         "ot_rate": -0.04
       },
       "avg_total_points_qualifying": 128,
@@ -363,35 +363,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 14,
+      "games_rs": 15,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 221.57,
-            "league": 224.77,
-            "diff": -3.2
+            "value": 222.73,
+            "league": 224.91,
+            "diff": -2.18
           },
           "avg_total_fta": {
-            "value": 55.71,
+            "value": 53.87,
             "league": 48.06,
-            "diff": 7.65
+            "diff": 5.81
           },
           "avg_total_pf": {
-            "value": 46.21,
-            "league": 42.51,
-            "diff": 3.7
+            "value": 45.13,
+            "league": 42.5,
+            "diff": 2.63
           },
           "avg_abs_margin": {
-            "value": 7.86,
-            "league": 12.45,
-            "diff": -4.59
+            "value": 8.47,
+            "league": 12.5,
+            "diff": -4.03
           },
           "home_win_pct": {
-            "value": 0.43,
+            "value": 0.47,
             "league": 0.51,
-            "diff": -0.08
+            "diff": -0.04
           },
           "ot_rate": {
             "value": 0.0,
@@ -507,6 +507,15 @@
       "player_slug": "luka-doncic"
     },
     {
+      "player_name": "Nickeil Alexander-Walker",
+      "pts": 32,
+      "team_abbr": "ATL",
+      "opp_abbr": "MIL",
+      "game_date": "2026-12-31",
+      "game_id": "401910227",
+      "player_slug": "nickeil-alexander-walker"
+    },
+    {
       "player_name": "Cooper Flagg",
       "pts": 29,
       "team_abbr": "DAL",
@@ -550,6 +559,15 @@
       "game_date": "2026-12-19",
       "game_id": "401910148",
       "player_slug": "jamal-murray"
+    },
+    {
+      "player_name": "Kel'el Ware",
+      "pts": 29,
+      "team_abbr": "MIL",
+      "opp_abbr": "ATL",
+      "game_date": "2026-12-31",
+      "game_id": "401910227",
+      "player_slug": "kelel-ware"
     },
     {
       "player_name": "Paolo Banchero",
@@ -633,6 +651,15 @@
       "player_slug": "kobe-sanders"
     },
     {
+      "player_name": "Brayden Burries",
+      "pts": 26,
+      "team_abbr": "MIL",
+      "opp_abbr": "ATL",
+      "game_date": "2026-12-31",
+      "game_id": "401910227",
+      "player_slug": "brayden-burries"
+    },
+    {
       "player_name": "Franz Wagner",
       "pts": 25,
       "team_abbr": "ORL",
@@ -640,33 +667,6 @@
       "game_date": "2025-11-01",
       "game_id": "401810000",
       "player_slug": "franz-wagner"
-    },
-    {
-      "player_name": "Deni Avdija",
-      "pts": 25,
-      "team_abbr": "POR",
-      "opp_abbr": "ORL",
-      "game_date": "2025-12-23",
-      "game_id": "401810275",
-      "player_slug": "deni-avdija"
-    },
-    {
-      "player_name": "Jaime Jaquez Jr.",
-      "pts": 25,
-      "team_abbr": "MIL",
-      "opp_abbr": "LAL",
-      "game_date": "2026-11-11",
-      "game_id": "401909971",
-      "player_slug": "jaime-jaquez-jr"
-    },
-    {
-      "player_name": "Quentin Grimes",
-      "pts": 25,
-      "team_abbr": "LAL",
-      "opp_abbr": "DEN",
-      "game_date": "2026-12-19",
-      "game_id": "401910148",
-      "player_slug": "quentin-grimes"
     }
   ],
   "player_swings": [],
@@ -693,8 +693,8 @@
       "games": 2
     },
     {
-      "name": "Mark Lindsay",
-      "slug": "mark-lindsay",
+      "name": "Kevin Scott",
+      "slug": "kevin-scott",
       "games": 2
     }
   ]
