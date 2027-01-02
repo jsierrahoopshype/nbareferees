@@ -13,16 +13,16 @@
     ],
     "first_season": "2018-19",
     "last_season": "2026-27",
-    "games_total": 285,
-    "games_rs": 285,
+    "games_total": 286,
+    "games_rs": 286,
     "games_po": 0,
     "games_pi": 0,
     "finals_games": 0,
     "game7s": 0,
     "active": true,
-    "quality_total": 285,
+    "quality_total": 286,
     "seasons_active": 9,
-    "quality_per_season": 31.67,
+    "quality_per_season": 31.78,
     "per_season": {
       "2018-19": {
         "rs": 28,
@@ -73,10 +73,10 @@
         "total": 42
       },
       "2026-27": {
-        "rs": 21,
+        "rs": 22,
         "po": 0,
         "pi": 0,
-        "total": 21
+        "total": 22
       }
     }
   },
@@ -142,6 +142,16 @@
       "avg_margin_for_team": 7.77
     },
     {
+      "team_abbr": "DAL",
+      "games": 22,
+      "wins": 15,
+      "losses": 7,
+      "win_pct": 0.68,
+      "home_games": 13,
+      "home_wins": 8,
+      "avg_margin_for_team": 7.45
+    },
+    {
       "team_abbr": "CHA",
       "games": 22,
       "wins": 9,
@@ -160,16 +170,6 @@
       "home_games": 7,
       "home_wins": 2,
       "avg_margin_for_team": -2.14
-    },
-    {
-      "team_abbr": "DAL",
-      "games": 21,
-      "wins": 14,
-      "losses": 7,
-      "win_pct": 0.67,
-      "home_games": 13,
-      "home_wins": 8,
-      "avg_margin_for_team": 7.33
     },
     {
       "team_abbr": "WAS",
@@ -200,6 +200,16 @@
       "home_games": 8,
       "home_wins": 2,
       "avg_margin_for_team": -1.7
+    },
+    {
+      "team_abbr": "HOU",
+      "games": 20,
+      "wins": 9,
+      "losses": 11,
+      "win_pct": 0.45,
+      "home_games": 9,
+      "home_wins": 6,
+      "avg_margin_for_team": -0.9
     },
     {
       "team_abbr": "SAC",
@@ -240,16 +250,6 @@
       "home_games": 11,
       "home_wins": 7,
       "avg_margin_for_team": 1.74
-    },
-    {
-      "team_abbr": "HOU",
-      "games": 19,
-      "wins": 9,
-      "losses": 10,
-      "win_pct": 0.47,
-      "home_games": 8,
-      "home_wins": 6,
-      "avg_margin_for_team": -0.42
     },
     {
       "team_abbr": "MIN",
@@ -384,28 +384,28 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 285,
-      "n_boxscore": 285,
-      "avg_total_points": 225.68,
-      "avg_total_fta": 45.09,
-      "avg_total_pf": 38.94,
+      "n": 286,
+      "n_boxscore": 286,
+      "avg_total_points": 225.66,
+      "avg_total_fta": 45.1,
+      "avg_total_pf": 38.96,
       "home_win_pct": 0.54,
-      "avg_abs_margin": 11.94,
+      "avg_abs_margin": 11.93,
       "ot_games": 15,
       "ot_rate": 0.05,
       "expected": {
-        "avg_total_points": 226.75,
-        "avg_total_fta": 45.56,
-        "avg_total_pf": 39.64,
-        "avg_abs_margin": 12.14,
+        "avg_total_points": 226.74,
+        "avg_total_fta": 45.57,
+        "avg_total_pf": 39.65,
+        "avg_abs_margin": 12.15,
         "home_win_pct": 0.55,
         "ot_rate": 0.05
       },
       "differential": {
-        "avg_total_points": -1.07,
+        "avg_total_points": -1.08,
         "avg_total_fta": -0.47,
-        "avg_total_pf": -0.7,
-        "avg_abs_margin": -0.2,
+        "avg_total_pf": -0.69,
+        "avg_abs_margin": -0.22,
         "home_win_pct": -0.01,
         "ot_rate": 0.0
       },
@@ -418,8 +418,8 @@
       "avg_total_pf_pctile": 18.9,
       "avg_total_pf_rank": 104,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 32.28,
-      "avg_abs_margin_rank": 87,
+      "avg_abs_margin_pctile": 30.71,
+      "avg_abs_margin_rank": 89,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 32.28,
       "home_win_pct_rank": 87,
@@ -477,35 +477,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 21,
+      "games_rs": 22,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 218.9,
-            "league": 224.91,
+            "value": 218.86,
+            "league": 224.87,
             "diff": -6.01
           },
           "avg_total_fta": {
-            "value": 47.0,
-            "league": 48.06,
-            "diff": -1.06
+            "value": 46.95,
+            "league": 48.05,
+            "diff": -1.1
           },
           "avg_total_pf": {
-            "value": 41.9,
-            "league": 42.5,
-            "diff": -0.6
+            "value": 41.95,
+            "league": 42.48,
+            "diff": -0.53
           },
           "avg_abs_margin": {
             "value": 10.14,
-            "league": 12.5,
-            "diff": -2.36
+            "league": 12.56,
+            "diff": -2.42
           },
           "home_win_pct": {
-            "value": 0.43,
+            "value": 0.41,
             "league": 0.51,
-            "diff": -0.08
+            "diff": -0.1
           },
           "ot_rate": {
             "value": 0.0,
@@ -1114,10 +1114,10 @@
       "n_games": 18,
       "slug": "lauri-markkanen",
       "pts_with_ref": 21.33,
-      "pts_baseline": 19.11,
-      "pts_swing": 2.23,
-      "fta_swing": 1.24,
-      "pf_swing": -0.0
+      "pts_baseline": 19.07,
+      "pts_swing": 2.27,
+      "fta_swing": 1.26,
+      "pf_swing": -0.01
     },
     {
       "player_id": "203471",
@@ -1158,9 +1158,9 @@
       "n_games": 18,
       "slug": "derrick-white",
       "pts_with_ref": 14.94,
-      "pts_baseline": 12.79,
-      "pts_swing": 2.15,
-      "fta_swing": 0.69,
+      "pts_baseline": 12.82,
+      "pts_swing": 2.13,
+      "fta_swing": 0.68,
       "pf_swing": 0.26
     },
     {
@@ -1307,6 +1307,17 @@
       "pf_swing": 0.11
     },
     {
+      "player_id": "1628436",
+      "name": "Luke Kornet",
+      "n_games": 16,
+      "slug": "luke-kornet",
+      "pts_with_ref": 6.31,
+      "pts_baseline": 5.27,
+      "pts_swing": 1.04,
+      "fta_swing": 0.47,
+      "pf_swing": 0.26
+    },
+    {
       "player_id": "201959",
       "name": "Taj Gibson",
       "n_games": 16,
@@ -1316,17 +1327,6 @@
       "pts_swing": 1.03,
       "fta_swing": 0.51,
       "pf_swing": 0.31
-    },
-    {
-      "player_id": "1628436",
-      "name": "Luke Kornet",
-      "n_games": 16,
-      "slug": "luke-kornet",
-      "pts_with_ref": 6.31,
-      "pts_baseline": 5.28,
-      "pts_swing": 1.03,
-      "fta_swing": 0.47,
-      "pf_swing": 0.26
     },
     {
       "player_id": "1628369",
@@ -1406,17 +1406,6 @@
       "pf_swing": 0.21
     },
     {
-      "player_id": "202696",
-      "name": "Nikola Vucevic",
-      "n_games": 23,
-      "slug": "nikola-vucevic",
-      "pts_with_ref": 16.57,
-      "pts_baseline": 17.65,
-      "pts_swing": -1.09,
-      "fta_swing": -0.23,
-      "pf_swing": 0.07
-    },
-    {
       "player_id": "4432811",
       "name": "Josh Green",
       "n_games": 15,
@@ -1437,6 +1426,17 @@
       "pts_swing": -1.12,
       "fta_swing": 0.19,
       "pf_swing": -0.31
+    },
+    {
+      "player_id": "202696",
+      "name": "Nikola Vucevic",
+      "n_games": 23,
+      "slug": "nikola-vucevic",
+      "pts_with_ref": 16.57,
+      "pts_baseline": 17.68,
+      "pts_swing": -1.12,
+      "fta_swing": -0.23,
+      "pf_swing": 0.07
     },
     {
       "player_id": "1626162",
@@ -1488,10 +1488,10 @@
       "n_games": 16,
       "slug": "josh-okogie",
       "pts_with_ref": 4.62,
-      "pts_baseline": 5.86,
-      "pts_swing": -1.24,
+      "pts_baseline": 5.88,
+      "pts_swing": -1.25,
       "fta_swing": -0.5,
-      "pf_swing": -0.2
+      "pf_swing": -0.21
     },
     {
       "player_id": "3133635",
@@ -1499,8 +1499,8 @@
       "n_games": 15,
       "slug": "jevon-carter",
       "pts_with_ref": 4.07,
-      "pts_baseline": 5.36,
-      "pts_swing": -1.29,
+      "pts_baseline": 5.34,
+      "pts_swing": -1.27,
       "fta_swing": -0.14,
       "pf_swing": -0.44
     },
@@ -1543,10 +1543,10 @@
       "n_games": 18,
       "slug": "brook-lopez",
       "pts_with_ref": 10.33,
-      "pts_baseline": 12.0,
-      "pts_swing": -1.67,
-      "fta_swing": 0.41,
-      "pf_swing": -0.02
+      "pts_baseline": 11.96,
+      "pts_swing": -1.63,
+      "fta_swing": 0.42,
+      "pf_swing": -0.01
     },
     {
       "player_id": "201988",
@@ -1565,9 +1565,9 @@
       "n_games": 18,
       "slug": "trae-young",
       "pts_with_ref": 21.17,
-      "pts_baseline": 23.16,
-      "pts_swing": -1.99,
-      "fta_swing": -0.8,
+      "pts_baseline": 23.15,
+      "pts_swing": -1.98,
+      "fta_swing": -0.79,
       "pf_swing": -0.81
     },
     {
@@ -1609,10 +1609,10 @@
       "n_games": 16,
       "slug": "brandon-ingram",
       "pts_with_ref": 17.12,
-      "pts_baseline": 21.68,
-      "pts_swing": -4.55,
-      "fta_swing": -1.08,
-      "pf_swing": -0.01
+      "pts_baseline": 21.62,
+      "pts_swing": -4.5,
+      "fta_swing": -1.05,
+      "pf_swing": 0.0
     }
   ],
   "notable_games": [],

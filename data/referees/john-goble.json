@@ -13,16 +13,16 @@
     ],
     "first_season": "2007-08",
     "last_season": "2026-27",
-    "games_total": 1219,
-    "games_rs": 1077,
+    "games_total": 1220,
+    "games_rs": 1078,
     "games_po": 142,
     "games_pi": 0,
     "finals_games": 11,
     "game7s": 8,
     "active": true,
-    "quality_total": 1733,
+    "quality_total": 1734,
     "seasons_active": 20,
-    "quality_per_season": 86.65,
+    "quality_per_season": 86.7,
     "per_season": {
       "2007-08": {
         "rs": 59,
@@ -139,23 +139,23 @@
         "total": 72
       },
       "2026-27": {
-        "rs": 20,
+        "rs": 21,
         "po": 0,
         "pi": 0,
-        "total": 20
+        "total": 21
       }
     }
   },
   "team_records": [
     {
       "team_abbr": "BOS",
-      "games": 102,
-      "wins": 62,
+      "games": 103,
+      "wins": 63,
       "losses": 40,
       "win_pct": 0.61,
       "home_games": 53,
       "home_wins": 32,
-      "avg_margin_for_team": 5.02
+      "avg_margin_for_team": 5.11
     },
     {
       "team_abbr": "GSW",
@@ -328,6 +328,16 @@
       "avg_margin_for_team": -1.18
     },
     {
+      "team_abbr": "UTA",
+      "games": 76,
+      "wins": 38,
+      "losses": 38,
+      "win_pct": 0.5,
+      "home_games": 37,
+      "home_wins": 25,
+      "avg_margin_for_team": -0.36
+    },
+    {
       "team_abbr": "NOP",
       "games": 75,
       "wins": 38,
@@ -336,16 +346,6 @@
       "home_games": 36,
       "home_wins": 24,
       "avg_margin_for_team": 0.84
-    },
-    {
-      "team_abbr": "UTA",
-      "games": 75,
-      "wins": 38,
-      "losses": 37,
-      "win_pct": 0.51,
-      "home_games": 36,
-      "home_wins": 25,
-      "avg_margin_for_team": -0.17
     },
     {
       "team_abbr": "DET",
@@ -460,28 +460,28 @@
   ],
   "whistle_profile": {
     "rs": {
-      "n": 1077,
-      "n_boxscore": 1077,
-      "avg_total_points": 210.96,
+      "n": 1078,
+      "n_boxscore": 1078,
+      "avg_total_points": 210.97,
       "avg_total_fta": 45.64,
-      "avg_total_pf": 40.31,
+      "avg_total_pf": 40.32,
       "home_win_pct": 0.59,
       "avg_abs_margin": 11.24,
       "ot_games": 81,
       "ot_rate": 0.08,
       "expected": {
-        "avg_total_points": 211.0,
+        "avg_total_points": 211.01,
         "avg_total_fta": 45.93,
         "avg_total_pf": 39.99,
-        "avg_abs_margin": 11.49,
+        "avg_abs_margin": 11.5,
         "home_win_pct": 0.58,
         "ot_rate": 0.06
       },
       "differential": {
         "avg_total_points": -0.04,
         "avg_total_fta": -0.29,
-        "avg_total_pf": 0.32,
-        "avg_abs_margin": -0.25,
+        "avg_total_pf": 0.33,
+        "avg_abs_margin": -0.26,
         "home_win_pct": 0.01,
         "ot_rate": 0.02
       },
@@ -494,8 +494,8 @@
       "avg_total_pf_pctile": 65.35,
       "avg_total_pf_rank": 45,
       "avg_total_pf_qualifying": 128,
-      "avg_abs_margin_pctile": 25.98,
-      "avg_abs_margin_rank": 95,
+      "avg_abs_margin_pctile": 25.2,
+      "avg_abs_margin_rank": 96,
       "avg_abs_margin_qualifying": 128,
       "home_win_pct_pctile": 62.2,
       "home_win_pct_rank": 49,
@@ -553,35 +553,35 @@
   "season_splits": [
     {
       "season": "2026-27",
-      "games_rs": 20,
+      "games_rs": 21,
       "games_po": 0,
       "games_pi": 0,
       "stats": {
         "rs": {
           "avg_total_points": {
-            "value": 223.85,
-            "league": 224.91,
-            "diff": -1.06
+            "value": 224.05,
+            "league": 224.87,
+            "diff": -0.82
           },
           "avg_total_fta": {
-            "value": 48.05,
-            "league": 48.06,
-            "diff": -0.01
+            "value": 47.9,
+            "league": 48.05,
+            "diff": -0.15
           },
           "avg_total_pf": {
-            "value": 42.85,
-            "league": 42.5,
-            "diff": 0.35
+            "value": 42.95,
+            "league": 42.48,
+            "diff": 0.47
           },
           "avg_abs_margin": {
-            "value": 9.85,
-            "league": 12.5,
-            "diff": -2.65
+            "value": 10.05,
+            "league": 12.56,
+            "diff": -2.51
           },
           "home_win_pct": {
-            "value": 0.55,
+            "value": 0.52,
             "league": 0.51,
-            "diff": 0.04
+            "diff": 0.01
           },
           "ot_rate": {
             "value": 0.1,
@@ -2284,10 +2284,10 @@
       "n_games": 19,
       "slug": "anfernee-simons",
       "pts_with_ref": 14.68,
-      "pts_baseline": 12.42,
-      "pts_swing": 2.27,
+      "pts_baseline": 12.4,
+      "pts_swing": 2.28,
       "fta_swing": 0.07,
-      "pf_swing": -0.09
+      "pf_swing": -0.08
     },
     {
       "player_id": "2748",
@@ -2383,9 +2383,9 @@
       "n_games": 21,
       "slug": "desmond-bane",
       "pts_with_ref": 20.19,
-      "pts_baseline": 18.25,
-      "pts_swing": 1.94,
-      "fta_swing": 0.57,
+      "pts_baseline": 18.26,
+      "pts_swing": 1.93,
+      "fta_swing": 0.55,
       "pf_swing": 0.5
     },
     {
@@ -2603,8 +2603,8 @@
       "n_games": 29,
       "slug": "fred-vanvleet",
       "pts_with_ref": 11.72,
-      "pts_baseline": 14.03,
-      "pts_swing": -2.31,
+      "pts_baseline": 14.02,
+      "pts_swing": -2.29,
       "fta_swing": -0.26,
       "pf_swing": -0.11
     },
@@ -2655,13 +2655,13 @@
     {
       "player_id": "4277951",
       "name": "Luka Garza",
-      "n_games": 15,
+      "n_games": 16,
       "slug": "luka-garza",
-      "pts_with_ref": 2.27,
-      "pts_baseline": 5.45,
-      "pts_swing": -3.19,
-      "fta_swing": -0.61,
-      "pf_swing": -0.46
+      "pts_with_ref": 2.81,
+      "pts_baseline": 5.5,
+      "pts_swing": -2.69,
+      "fta_swing": -0.53,
+      "pf_swing": -0.37
     },
     {
       "player_id": "2545",
